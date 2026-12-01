@@ -159,8 +159,8 @@ for label, drho_val in [
     ("Electroweak (100 GeV)^4", ((100 * 1.602176634e-10) ** 4) / (hbar * c) ** 3),
     ("QCD bag (145 MeV)^4", ((0.145 * 1.602176634e-10) ** 4) / (hbar * c) ** 3),
 ]:
-    R_max_bh = np.sqrt(3 * c**4 / (32 * np.pi * G * drho_val))
-    print(f"No-horizon upper bound ({label}): drho={drho_val:.2e} J/m^3 => R_max = {R_max_bh:.3e} m")
+    R_max_bh = np.sqrt(3 * c**4 / (8 * np.pi * G * drho_val))
+    print(f"No-horizon upper bound ({label}): drho={drho_val:.2e} J/m^3 => exact Schwarzschild R_max (8*pi) = {R_max_bh:.3e} m (earlier conservative 32*pi was 0.5x)")
 
 print("\n=== [5] 保体积球谐形变面积二阶变分与 Rayleigh 导体静电失稳 ===")
 xs, a_amp, R0_s, LQ_s, Q_s, rs = sp.symbols("x a R0 LQ Q r", positive=True)

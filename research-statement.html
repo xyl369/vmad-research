@@ -3,305 +3,194 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Research Statement (26 Nov 2026) | Xiaoyi Li · VMAD</title>
-  <meta name="description" content="Submission-ready VMAD Research Statement (26 Nov 2026): emergent spacetime architecture, 20 physical backgrounds, vacuum metastability &amp; anomalous decoherence functions, 4D Solar-System physical information-node observability bounds, and 5 reproducible consistency suites." />
+  <title>Research Statement (v2026.12.01) | VMAD — Xiaoyi Li</title>
+  <meta name="description" content="Submission-ready 4-page VMAD research statement (v2026.12.01): single W2 primary background, Pillar I local spacetime No-Go bounds, Pillar II embodied FTQC resource limits, Pillar III energy-consistent scalar-noise exclusion, and 6-month Google Stim computational roadmap." />
   <style>
-:root {
-  --ink: #1e293b;
-  --muted: #475569;
-  --line: #dbe3ec;
-  --accent: #1d4e78;
-  --accent-soft: #eef4fa;
-  --soft: #f8fafc;
-}
+:root { --ink:#1e293b; --muted:#475569; --line:#dbe3ec; --accent:#1d4e78; --accent-soft:#eef4fa; --soft:#f8fafc; }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  background: #ffffff;
-  color: var(--ink);
-  font: 15.2px/1.72 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans SC", sans-serif;
-}
-a { color: var(--accent); text-underline-offset: 3px; }
-a:hover { text-decoration-thickness: 2px; }
-.top {
-  max-width: 1140px;
-  margin: 0 auto;
-  padding: 15px 24px;
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 16px;
-  border-bottom: 1px solid var(--line);
-}
-.identity { font-size: 14px; font-weight: 700; color: var(--ink); text-decoration: none; }
-.topnav { display: flex; flex-wrap: wrap; gap: 15px; margin-left: auto; font-size: 13px; }
-.topnav a { text-decoration: none; color: var(--muted); font-weight: 500; }
-.topnav a:hover, .topnav a.active { color: var(--accent); font-weight: 600; }
-.languages { display: flex; gap: 6px; border-left: 1px solid var(--line); padding-left: 12px; }
-.languages button { border: 0; background: none; cursor: pointer; font: inherit; font-size: 12.5px; color: var(--muted); padding: 2px 6px; }
-.languages button[aria-pressed="true"] { color: var(--accent); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
-.wrap { max-width: 1020px; margin: 0 auto; padding: 26px 24px 64px; }
-.eyebrow { font-size: 11.8px; text-transform: uppercase; letter-spacing: 0.7px; color: var(--muted); margin: 0 0 8px; font-weight: 600; }
-h1 { font-size: 29px; line-height: 1.28; margin: 0 0 12px; letter-spacing: -0.4px; color: #0f172a; }
-h2 { font-size: 20.5px; line-height: 1.35; margin: 32px 0 13px; padding-bottom: 6px; border-bottom: 1px solid var(--line); color: #0f172a; }
-h3 { font-size: 16px; line-height: 1.45; margin: 20px 0 8px; color: #0f172a; }
-p { margin: 0 0 13px; }
-ul, ol { margin: 8px 0 15px; padding-left: 22px; }
-li { margin-bottom: 7px; }
-.meta-line { font-size: 13.5px; color: var(--muted); margin-bottom: 18px; }
-.question-box {
-  background: var(--accent-soft);
-  border-left: 4px solid var(--accent);
-  padding: 17px 21px;
-  margin: 18px 0 24px;
-  border-radius: 0 6px 6px 0;
-}
-.question-box p:last-child { margin-bottom: 0; }
-.callout { background: var(--soft); border: 1px solid var(--line); padding: 15px 19px; border-radius: 6px; margin: 16px 0; font-size: 14px; }
-.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin: 16px 0 22px; }
-.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 15px; margin: 16px 0 22px; }
-.card { border: 1px solid var(--line); background: var(--soft); border-radius: 6px; padding: 15px 17px; }
-.card h3 { margin-top: 0; font-size: 15.2px; }
-.card p:last-child { margin-bottom: 0; }
-.table-wrap { overflow-x: auto; margin: 15px 0 22px; }
-table { width: 100%; border-collapse: collapse; font-size: 13px; line-height: 1.56; }
-th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
-th { background: var(--soft); font-weight: 600; color: #0f172a; }
-.badge { display: inline-block; font-size: 11px; font-weight: 600; padding: 2px 6px; border-radius: 4px; white-space: nowrap; }
-.b-ok { background: #dcfce7; color: #166534; }
-.b-no { background: #fee2e2; color: #991b1b; }
-.b-open { background: #fef3c7; color: #92400e; }
-.b-info { background: #e0f2fe; color: #075985; }
-figure { margin: 20px 0; padding: 13px; border: 1px solid var(--line); border-radius: 6px; background: #ffffff; }
-figure img { display: block; width: 100%; height: auto; }
-figcaption { font-size: 12.8px; color: var(--muted); margin-top: 9px; line-height: 1.55; }
-code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.87em; background: #f1f5f9; padding: 1px 4px; border-radius: 3px; }
-footer { max-width: 1020px; margin: 0 auto; padding: 18px 24px 36px; border-top: 1px solid var(--line); font-size: 12.8px; color: var(--muted); }
-html[data-language="en"] [data-lang="zh"] { display: none !important; }
-html[data-language="zh"] [data-lang="en"] { display: none !important; }
-@page { size: letter; margin: 9mm 10.5mm; }
-@media print {
-  .top, .languages, .no-print { display: none !important; }
-  body { font-size: 8.35pt; line-height: 1.33; color: #000; }
-  .wrap { max-width: 100%; padding: 0; }
-  h1 { font-size: 14.2pt; margin-bottom: 3.5pt; }
-  h2 { font-size: 10.4pt; margin: 7.5pt 0 4pt; page-break-after: avoid; }
-  h3 { font-size: 9.2pt; margin: 5pt 0 2.5pt; }
-  p { margin-bottom: 4.2pt; }
-  ul, ol { margin: 3.5pt 0 6pt; }
-  li { margin-bottom: 2.0pt; }
-  .question-box { padding: 7pt 10pt; margin: 6pt 0 8pt; }
-  table { font-size: 7.6pt; line-height: 1.27; }
-  th, td { padding: 2.8pt 4.2pt; }
-  figure { margin: 5pt 0; padding: 4.5pt; }
-  figure img { max-height: 174pt; width: auto; margin: 0 auto; }
-  figcaption { font-size: 7.5pt; margin-top: 3.5pt; }
-  footer { padding: 5pt 0 0; font-size: 7.4pt; }
-  .card, .question-box, figure, tr { page-break-inside: avoid; }
-  a { color: #000; text-decoration: none; }
-}
+body { margin:0; background:#fff; color:var(--ink); font:15.2px/1.72 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans SC",sans-serif; }
+a { color:var(--accent); text-underline-offset:3px; }
+.top { max-width:1140px; margin:0 auto; padding:15px 24px; display:flex; align-items:center; flex-wrap:wrap; gap:14px; border-bottom:1px solid var(--line); }
+.identity { font-size:14px; font-weight:700; color:var(--ink); text-decoration:none; }
+.topnav { display:flex; flex-wrap:wrap; gap:13px; margin-left:auto; font-size:13px; }
+.topnav a { text-decoration:none; color:var(--muted); font-weight:500; }
+.topnav a:hover, .topnav a.active { color:var(--accent); font-weight:600; }
+.languages { display:flex; gap:6px; border-left:1px solid var(--line); padding-left:12px; }
+.languages button { border:0; background:none; cursor:pointer; font:inherit; font-size:12.5px; color:var(--muted); padding:2px 6px; }
+.languages button[aria-pressed="true"] { color:var(--accent); font-weight:700; text-decoration:underline; text-underline-offset:4px; }
+.wrap { max-width:1020px; margin:0 auto; padding:26px 24px 64px; }
+.eyebrow { font-size:11.8px; text-transform:uppercase; letter-spacing:0.7px; color:var(--muted); margin:0 0 8px; font-weight:600; }
+h1 { font-size:27px; line-height:1.28; margin:0 0 12px; color:#0f172a; }
+h2 { font-size:20px; line-height:1.35; margin:30px 0 12px; padding-bottom:6px; border-bottom:1px solid var(--line); color:#0f172a; }
+h3 { font-size:16px; margin:18px 0 8px; color:#0f172a; }
+p { margin:0 0 12px; }
+ul { margin:8px 0 14px; padding-left:22px; }
+li { margin-bottom:6px; }
+.question-box { background:var(--accent-soft); border-left:4px solid var(--accent); padding:16px 20px; margin:16px 0 22px; border-radius:0 6px 6px 0; }
+.question-box p:last-child { margin-bottom:0; }
+.table-wrap { overflow-x:auto; margin:14px 0 20px; }
+table { width:100%; border-collapse:collapse; font-size:13px; line-height:1.54; }
+th, td { text-align:left; vertical-align:top; padding:8px 10px; border-bottom:1px solid var(--line); }
+th { background:var(--soft); font-weight:600; color:#0f172a; }
+.badge { display:inline-block; font-size:11px; font-weight:600; padding:2px 6px; border-radius:4px; white-space:nowrap; }
+.b-ok { background:#dcfce7; color:#166534; }
+.b-no { background:#fee2e2; color:#991b1b; }
+.b-open { background:#fef3c7; color:#92400e; }
+.b-info { background:#e0f2fe; color:#075985; }
+figure { margin:18px 0; padding:13px; border:1px solid var(--line); border-radius:6px; background:#fff; }
+figure img { display:block; width:100%; height:auto; }
+figcaption { font-size:12.8px; color:var(--muted); margin-top:8px; line-height:1.52; }
+code { font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace; font-size:0.87em; background:#f1f5f9; padding:1px 4px; border-radius:3px; }
+.cta { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; padding:8px 15px; border-radius:5px; font-weight:600; font-size:13.5px; margin-right:10px; }
+.cta-sec { display:inline-block; background:var(--soft); color:var(--accent); border:1px solid var(--line); text-decoration:none; padding:7px 14px; border-radius:5px; font-weight:600; font-size:13.5px; }
+footer { max-width:1020px; margin:0 auto; padding:18px 24px 36px; border-top:1px solid var(--line); font-size:12.8px; color:var(--muted); }
+html[data-language="en"] [data-lang="zh"] { display:none !important; }
+html[data-language="zh"] [data-lang="en"] { display:none !important; }
 </style>
 </head>
 <body>
-<header class="top"><a class="identity" href="index.html">Xiaoyi Li · VMAD</a><nav class="topnav"><a href="index.html"><span data-lang="en">Overview</span><span data-lang="zh">总览</span></a><a href="research-statement.html" class="active"><span data-lang="en">Research Statement</span><span data-lang="zh">研究说明</span></a><a href="unified-synthesis.html"><span data-lang="en">Full Theory</span><span data-lang="zh">完整理论</span></a><a href="evolution-and-audit.html"><span data-lang="en">Evolution &amp; Audit</span><span data-lang="zh">演进与审计</span></a><a href="bibliography.html"><span data-lang="en">Bibliography (1,247)</span><span data-lang="zh">文献目录 (1,247)</span></a><a href="VMAD_Research_Statement_2026-11-26.pdf">PDF ↗</a><a href="https://github.com/xyl369/vmad-research" target="_blank" rel="noopener">GitHub ↗</a><a href="https://orcid.org/0009-0000-0482-2376" target="_blank" rel="noopener">ORCID ↗</a></nav><div class="languages"><button type="button" data-language="en" aria-pressed="true">EN</button><button type="button" data-language="zh" aria-pressed="false">中文</button></div></header>
+<header class="top">
+  <a class="identity" href="index.html">Xiaoyi Li · VMAD</a>
+  <nav class="topnav">
+    <a href="index.html"><span data-lang="en">Overview</span><span data-lang="zh">总览</span></a>
+    <a href="research-statement.html" class="active"><span data-lang="en">Research Statement</span><span data-lang="zh">研究说明</span></a>
+    <a href="unified-synthesis.html"><span data-lang="en">Full Theory</span><span data-lang="zh">完整理论</span></a>
+    <a href="evolution-and-audit.html"><span data-lang="en">Evolution &amp; Audit</span><span data-lang="zh">演进与审计</span></a>
+    <a href="frontier-outlook.html"><span data-lang="en">Frontier Outlook</span><span data-lang="zh">前沿展望</span></a>
+    <a href="bibliography.html"><span data-lang="en">Bibliography (1,247)</span><span data-lang="zh">文献目录 (1,247)</span></a>
+    <a href="VMAD_Research_Statement_2026-12-01.pdf">PDF ↗</a>
+    <a href="https://github.com/xyl369/vmad-research" target="_blank" rel="noopener">GitHub ↗</a>
+    <a href="https://orcid.org/0009-0000-0482-2376" target="_blank" rel="noopener">ORCID ↗</a>
+  </nav>
+  <div class="languages">
+    <button type="button" data-language="en" aria-pressed="true">EN</button>
+    <button type="button" data-language="zh" aria-pressed="false">中文</button>
+  </div>
+</header>
 <main class="wrap">
 
-<p class="eyebrow" data-lang="en">Submission-Ready Theoretical Research Statement &amp; Six-Month Plan · 26 November 2026</p>
-<p class="eyebrow" data-lang="zh">提交级完整研究说明与六个月计划 · 2026年11月26日终审定本</p>
+<p class="eyebrow" data-lang="en">Submission-Ready Research Statement · Exact HTML Companion to 4-Page PDF (v2026.12.01)</p>
+<p class="eyebrow" data-lang="zh">提交级研究说明 · 与 4 页定本 PDF 严格同源的双语网页版（v2026.12.01）</p>
 
-<h1 data-lang="en">VMAD: Emergent-Spacetime Architecture, Vacuum Metastability &amp; Anomalous Decoherence Functions, and Solar-System Physical Information-Node Bounds</h1>
-<h1 data-lang="zh">VMAD：时空涌现架构、真空亚稳态与异常退相干功能及太阳系极限物理信息节点权衡与观测边界</h1>
+<h1 data-lang="en">VMAD Research Statement: Local Spacetime No-Go Bounds, Embodied FTQC Resource Limits &amp; Energy-Consistent Scalar-Noise Exclusion</h1>
+<h1 data-lang="zh">VMAD 研究说明：局部时空 No-Go 边界、具身容错量子计算热力学极限与能量自洽标量噪声排除</h1>
 
-<p class="meta-line" data-lang="en"><strong>Xiaoyi Li</strong> · Unaffiliated Independent Theoretical Physics Researcher (Non-Commercial) · ORCID: <a href="https://orcid.org/0009-0000-0482-2376">0009-0000-0482-2376</a> · DOI: <a href="https://doi.org/10.5281/zenodo.24553100">10.5281/zenodo.24553100</a> (Paper) · <a href="https://doi.org/10.5281/zenodo.24553243">10.5281/zenodo.24553243</a> (Code)<span class="no-print"> · <a href="VMAD_Research_Statement_2026-11-26.pdf">PDF Version ↗</a></span></p>
-<p class="meta-line" data-lang="zh"><strong>李小毅</strong> · 无机构隶属独立理论物理研究者（非商业）· ORCID：<a href="https://orcid.org/0009-0000-0482-2376">0009-0000-0482-2376</a> · DOI：<a href="https://doi.org/10.5281/zenodo.24553100">10.5281/zenodo.24553100</a>（工作稿）· <a href="https://doi.org/10.5281/zenodo.24553243">10.5281/zenodo.24553243</a>（软件）<span class="no-print"> · <a href="VMAD_Research_Statement_2026-11-26.pdf">PDF 版本 ↗</a></span></p>
-
-<section id="update-20261126">
-<h2 data-lang="en">1. Scientific Positioning &amp; Core Research Problems</h2>
-<h2 data-lang="zh">一、学术定位与双核科学问题</h2>
+<p style="margin-bottom:18px;">
+  <a class="cta" href="VMAD_Research_Statement_2026-12-01.pdf"><span data-lang="en">Download 4-Page PDF (v2026.12.01) ↗</span><span data-lang="zh">下载 4 页英文定本 PDF (v2026.12.01) ↗</span></a>
+  <a class="cta-sec" href="verification/verification_output_2026-12-01.txt"><span data-lang="en">View Live 6+1 Verification Log</span><span data-lang="zh">查看 6+1 套脚本实机通过日志</span></a>
+</p>
 
 <div class="question-box">
-  <p data-lang="en"><strong>Core Thesis:</strong> Combining emergent-spacetime ("It from Qubit" / Sakharov induced gravity / CLPW observer <code>Type II<sub>1</sub></code> crossed products) with ultimate physical limits to computation and long-lived storage (Landauer, Bekenstein, Lloyd, Sandberg–&Cacute;irkovi&cacute;, Dvali, Wright), this programme investigates: <strong>(I)</strong> what analytic bounds govern local spacetime perturbation, endothermic vacuum-metastable phase cavities, I<sub>h</sub> dynamical quadrupole immunity, and unitary anomalous decoherence; and <strong>(II)</strong> what <strong>4D Pareto trade-off structure and falsifiable geophysical/radiometric observability ceilings</strong> constrain extreme-duration physical information and ultra-stable metrology substrates across Solar-System environments.</p>
-  <p data-lang="zh"><strong>核心命题：</strong>联立涌现时空（It from Qubit / Sakharov 诱导引力 / CLPW 观察者 <code>Type II<sub>1</sub></code> 交叉积）与极限计算及长寿信息存储物理学（Landauer、Bekenstein、Lloyd、Sandberg–&Cacute;irkovi&cacute;、Dvali、Wright），本研究系统分析：<strong>(I)</strong> 局域时空扰动、吸能真空亚稳相腔、I<sub>h</sub> 动态四极免疫与幺正异常退相干的解析控制边界与可检功能；<strong>(II)</strong> 极限物理信息与超稳计量系统在太阳系七类环境下的<strong>四维帕累托权衡结构与可证伪观测上限</strong>。</p>
+  <p data-lang="en"><strong>Single-Background Consolidation (W2):</strong> Following Round-3 auditing (<code>2026-12-01</code>), VMAD enforces a single <strong>&Lambda;&nbsp;&gt;&nbsp;0 de Sitter / closed-universe operator-algebra &amp; QRF</strong> primary background across three strict regimes: <strong>Layer 1</strong> global closed-universe <code>dim H<sub>closed</sub> = 1</code> + non-isometric observer encoding (Harlow–Usatyuk–Zhao, <em>JHEP</em> 02 (2026) 108); <strong>Layer 2</strong> finite-<code>G<sub>N</sub></code> local Type I<sub>n</sub> (tracking unrefereed Chandrasekaran <code>arXiv:2611.34924</code>, excluded from postulates); and <strong>Layer 3</strong> <code>G<sub>N</sub>&rarr;0, t&ll;T<sub>TCC</sub>&approx;2 Tyr</code> semiclassical CLPW Type II<sub>1</sub> crossed product &cong; Page–Wootters &cong; perspective-neutral QRF. <em>Jacobson entanglement equilibrium</em> and the earlier <em>Three-Channel Division</em> are retired (Collins et al., <em>PRL</em> 93, 191301 (2004)); AdS tools (Python's Lunch, holographic QEC) are strictly labeled <strong>[AdS Heuristic Analogy]</strong>.</p>
+  <p data-lang="zh"><strong>单一主背景收口（W2 三层体系）：</strong> 经第三轮红队审计（<code>2026-12-01</code>），VMAD 确立 <strong>&Lambda;&nbsp;&gt;&nbsp;0 de Sitter / 闭合宇宙算子代数与 QRF</strong> 为唯一主背景：<strong>Layer 1</strong> 全局闭合宇宙 <code>dim H<sub>closed</sub>=1</code> + 观察者非等距编码（Harlow–Usatyuk–Zhao, <em>JHEP</em> 02 (2026) 108）；<strong>Layer 2</strong> 有限 <code>G<sub>N</sub></code> 局域 Type I<sub>n</sub>（仅作未审稿前沿追踪，不入公设）；<strong>Layer 3</strong> <code>G<sub>N</sub>&rarr;0, t&ll;T<sub>TCC</sub>&approx;2 Tyr</code> 半经典 CLPW Type II<sub>1</sub> 交叉积 &cong; Page–Wootters &cong; 视角中性 QRF。正式移除 Jacobson 纠缠平衡与“三路同源分工”（Collins 等, <em>PRL</em> 2004）；所有 AdS 工具严格降格标注为 <strong>[AdS 启发式类比]</strong>。</p>
 </div>
 
-<h2 data-lang="en">2. Five-Layer Audit of the 20 Physical Backgrounds &amp; Holographic-to-Planetary Bridges</h2>
-<h2 data-lang="zh">二、二十项物理背景五层审计与全息—行星桥接</h2>
-
-<div class="table-wrap">
-<table>
-  <thead>
-    <tr><th>Layer</th><th>20 Academic Backgrounds</th><th>Primary Literature Anchors &amp; Hard Constraints</th></tr>
-  </thead>
-  <tbody>
-    <tr><td><strong>1. Emergence</strong></td><td>01 Emergent spacetime · 02 Matter/gauge · 03 Many-body · 05 Geometric superpositions · 08 Relational time · 12 Matter–geometry</td><td>Three-Channel Division: finite-cutoff T T&#772; / QEC bulk graviton (evades <strong>Weinberg–Witten</strong>), string-net + 4D &Zopf;<sub>16</sub> SMG chiral matter (evades <strong>Nielsen–Ninomiya</strong>), 2D shell fracton–elasticity duality strictly on &part;&Omega;&simeq;S<sup>2</sup>.</td></tr>
-    <tr><td><strong>2. Unitarity</strong></td><td>07 Global unitarity · 10 Decoherence · 11 Everettianism / Mereology / QRF</td><td>CLPW <code>Type II<sub>1</sub></code> crossed product + Araki relative entropy (eliminating C<sub>0</sub>), which VMAD interprets thermodynamically as <code>W<sub>max</sub>=M<sub>obs</sub>c<sup>2</sup></code>; sub-exponential non-isometric codes prevent superluminal signaling (consistency bound only).</td></tr>
-    <tr><td><strong>3. Phase &amp; EFT</strong></td><td>04 Geometric transitions · 17 Phase nucleation · 18 EFT &amp; RG</td><td>Sakharov 1-loop (l<sub>P</sub>/a)<sup>2</sup>&approx;2.61&times;10<sup>&minus;50</sup>; Rigidity Bounds (UV firewall ~7.49&times;10<sup>80</sup> J heuristic, Dirichlet wall &ge;7.2&times;10<sup>47</sup> J, surface weight &le;0.431 MeV); Palatini &omega;&rarr;&minus;3/2 needs steep pinning &part;<sup>2</sup>U<sub>E</sub>/&part;&delta;<sup>2</sup>&gg;|T<sub>SM</sub>| vs Flanagan/BSM singularities (1-loop survival <code>G01/G03</code>).</td></tr>
-    <tr><td><strong>4. Info Thermo</strong></td><td>06 Controllability · 13 Open systems · 14 Feedback · 15 QECC · 16 Info thermodynamics · 20 Quantum comm</td><td>Landauer + Stefan–Boltzmann 30 K cryogenic wall (0.0459 W/m<sup>2</sup>), Bravyi–Terhal (2D) &amp; Bravyi–Haah (3D bounded finite-T lifetime, forcing periodic QEC even at 18 K), PLOB capacity (4.70&times;10<sup>&minus;70</sup> ocean vs 2.51&times;10<sup>&minus;6</sup> vacuum), Python's Lunch.</td></tr>
-    <tr><td><strong>5. Causality &amp; Data</strong></td><td>09 Bell/no-signaling · 19 Relativistic causality &amp; conservation · Empirical metrology</td><td>c<sub>T</sub>&equiv;c<sub>EM</sub>&equiv;c (GW170817, KM3NeT 220 PeV); MICROSCOPE (&eta;=[-1.5&plusmn;2.3<sub>stat</sub>&plusmn;1.5<sub>syst</sub>]&times;10<sup>&minus;15</sup>, <em>PRL</em> 2022); Cassini (&omega;&ge;40,000); LIGO O3b (<strong>f<sub>UV</sub>&le;1.5 Hz</strong>); IceCube <em>Nat. Phys.</em> 2024 &amp; NGC 1068; LRO Diviner; ICESat-2; GRAIL; LGWA 2025; optical clocks.</td></tr>
-  </tbody>
-</table>
-</div>
-
-<p data-lang="en"><strong>Four Explicit Bridges From Quantum Gravity to Planetary Nodes:</strong> (1) VMAD's thermodynamic work bound (W<sub>max</sub>=Mc<sup>2</sup>, built on CLPW Type II<sub>1</sub>) feeds Landauer thermal partitioning; (2) surface weight ceilings (&le;0.431 MeV) exclude nuclear-density relics from planetary crusts as a necessary condition favoring free-fall orbits; (3) Branch B&prime; anomalous decoherence scales across worlds with parameter-free ratios (R/R<sub>&oplus;</sub>)<sup>2</sup> (&xi;&lt;1.14 AU) or (g/g<sub>&oplus;</sub>)<sup>2</sup> (&xi;&gt;2.11 AU); (4) exact 4D Maxwell decoupling + massive U(1)<sub>D</sub> + I<sub>h</sub> dynamical quadrupole immunity decouple internal phase dynamics from EM opacity and l=2 GW drive.</p>
-
-<h2 data-lang="en">3. Vacuum Metastability, I<sub>h</sub> Immunity &amp; Three Functional Roles of Anomalous Decoherence</h2>
-<h2 data-lang="zh">三、真空亚稳态、I<sub>h</sub> 动态四极免疫与异常退相干三大物理功能</h2>
+<h2 data-lang="en">1. Pillar I — Local Spacetime Uncontrollability No-Go Bounds</h2>
+<h2 data-lang="zh">一、支柱 I：局部时空不可控性 No-Go 边界</h2>
 
 <ul>
-  <li><strong>Endothermic Cavity Attractor &amp; Morphology Phase Diagram:</strong> Reversing vacuum decay (&Delta;&rho;<sub>V</sub>&gt;0) with conserved dark Abelian charge Q<sub>D</sub> yields positive stability curvature E&Prime;(R<sub>*</sub>)=16&pi;&Delta;&rho;<sub>V</sub>R<sub>*</sub>+24&pi;&sigma;&gt;0. While pure gauge-charged fluid shells undergo Rayleigh l=2 fission, mixed radial support opens spherical and toroidal equilibria; long-lived crystalline shells (&gamma;<sub>FvK</sub>&gt;154.8) buckle into <strong>I<sub>h</sub> icosahedra</strong> (12 Euler disclinations, Caspar–Klug economy), whose vanishing l=1..5 harmonics (S<sub>6</sub>=8.09607) eliminate leading l=2 dynamical quadrupolar radiation and internal rotational/breathing excitation of lunar LGWA l=2 normal modes.</li>
-  <li><strong>Function I — Cross-Body Coherence Ratios (Branch B&prime;, 2&omega;+3&gt;0):</strong> Per-body tidal crossovers &xi;<sub>crit</sub>=R<sub>b</sub>&radic;(R<sub>b</sub>/r<sub>s,b</sub>) span <code>1.141 AU</code> (Earth) to <code>2.112 AU</code> (Enceladus). Causal &tau;<sub>c</sub>=1 s (&xi;&le;c&tau;<sub>c</sub>=0.0020 AU) places all four bodies in the universal R<sup>2</sup> regime: Earth : Moon : Europa : Enceladus : Orbit = <code>1 : 0.0744 : 0.0600 : 1.57&times;10<sup>&minus;3</sup> : ~10<sup>&minus;14</sup></code>; &xi;&gt;2.11 AU gives g<sup>2</sup> ratios <code>1 : 0.0275 : 0.0180 : 1.33&times;10<sup>&minus;4</sup> : ~10<sup>&minus;22</sup></code> (vs <code>1:1:1</code> for CSL/DP).</li>
-  <li><strong>Function II — Reversible Control &amp; Conditional Full-Band LIGO O3b Lock:</strong> Hahn spin echo suppresses dephasing by 60–120&times; (T/&tau;<sub>c</sub>=0.1–0.05); 100 kHz oscillator heating is suppressed by <code>2.53&times;10<sup>&minus;12</sup></code>; free-fall PeV neutrinos clear IceCube <em>Nat. Phys.</em> 2024 (&Gamma;<sub>0</sub>&le;1.17&times;10<sup>&minus;15</sup> eV [n=0], &le;9.48&times;10<sup>&minus;18</sup> eV [n=2, 1 TeV]) and KM3NeT. Conditional on BMV calibration (&sigma;<sub>&epsilon;</sub>=1.52&times;10<sup>&minus;17</sup>) and O(1) breathing-mode response, 10–3000 Hz LIGO O3b rules out Lorentzian tails (&gt;1.6&times;10<sup>4</sup>&times;) and 5 Hz Gaussian cutoffs (10–35 Hz), tightening survival to <strong>f<sub>UV</sub> &le; 1.5 Hz</strong>.</li>
-  <li><strong>Function III — Main-Branch (&omega;&rarr;&minus;3/2) Optical-Clock Probe &amp; N1/N2 Thermal Fork:</strong> Non-propagating &delta; gives zero ambient AD; near-field &Delta;&delta;=3&times;10<sup>&minus;16</sup> induces ~1 rad/s phase shift in optical lattice clocks (replacing our retracted qubit-lockup miscalculation). Baryonic (N1, warm anomaly) vs hidden-sector-coupled (N2, cold anomaly) dissipation yields a clean sign-reversing radiometric test.</li>
+  <li data-lang="en"><strong>UV Firewall Heuristic &amp; Dirichlet Gradient Wall:</strong> Planck entanglement severing over <code>100 m<sup>2</sup></code> scales as <code>7.488&times;10<sup>80</sup> J</code> (heuristic). Canonical scalar-tensor gravity (<code>2&omega;+3&gt;0</code>) enforces <code>&delta;<sup>2</sup> &le; (r<sub>s</sub>/R)/(2&omega;<sub>min</sub>+3)</code>: with Cassini (<code>&omega;<sub>min</sub>&ge;40,000</code>), non-BH objects obey <code>&delta;&lt;3.54&times;10<sup>&minus;3</sup></code>, 1-ton 10 m devices obey <code>&delta;&lt;1.36&times;10<sup>&minus;15</sup></code>, and our early soft-shell Nat&aacute;rio scheme is ruled out at <code>E<sub>grad</sub>&ge;7.22&times;10<sup>47</sup> J</code> (<code>1,193&times; E<sub>BH</sub></code>).</li>
+  <li data-lang="zh"><strong>紫外防火墙启发标度与狄利克雷梯度墙：</strong> <code>100 m<sup>2</sup></code> 切断普朗克真空纠缠标度 <code>7.488&times;10<sup>80</sup> J</code>。正则标量-张量引力强制 <code>&delta;<sup>2</sup> &le; (r<sub>s</sub>/R)/(2&omega;<sub>min</sub>+3)</code>，非黑洞物体 <code>&delta;&lt;3.54&times;10<sup>&minus;3</sup></code>、1 吨 10 m 装置 <code>&delta;&lt;1.36&times;10<sup>&minus;15</sup></code>，彻底排除早期软壳方案（<code>E<sub>grad</sub>&ge;7.22&times;10<sup>47</sup> J</code>）。</li>
+  <li data-lang="en"><strong>Exact 8&pi; Schwarzschild No-Horizon Ceiling &amp; Crustal Stress Limits:</strong> Exact <code>R<sub>max</sub>=&radic;[3c<sup>4</sup>/(8&pi;G&Delta;&rho;)]</code> (correcting earlier conservative <code>32&pi;</code> by <code>2&times;</code>) yields <code>5.59&times;10<sup>&minus;36</sup> m</code> (Planck), <code>8.32 cm</code> (EW), and <code>39.59 km</code> (QCD; 10 m mass <code>4.30&times;10<sup>20</sup> kg</code>). Static-weight bounds at <code>R=10 m</code> cap &Lambda;<sub>phase</sub> at <code>8.48 keV</code> (air), <code>45.56 keV</code> (seawater), <strong><code>265–301 keV (0.27–0.30 MeV)</code> for realistic granite (150–250 MPa)</strong>, and <code>430.9 keV</code> at 1 GPa.</li>
+  <li data-lang="zh"><strong>精确 8&pi; Schwarzschild 无视界截断与地壳承压上限：</strong> 精确 <code>8&pi;</code> 系数给出电弱 <code>8.32 cm</code>、QCD <code>39.59 km</code>（10 m 腔体重 <code>4.30&times;10<sup>20</sup> kg</code>）；静力学承压限制大气 <code>8.48 keV</code>、海水 <code>45.56 keV</code>、<strong>真实花岗岩（150–250 MPa）<code>0.27–0.30 MeV</code></strong>、1 GPa 参考上限 <code>0.431 MeV</code>。</li>
+  <li data-lang="en"><strong>Palatini &omega;&rarr;&minus;3/2 Limit &amp; Flanagan (2004) Tree-Level Contact Bound:</strong> SymPy verifies <code>&minus;2(2&omega;+3)&equiv;0</code> at <code>&omega;=&minus;3/2</code> (<code>S<sub>h</sub>(f)&equiv;0</code>), but algebraic elimination induces <code>L<sub>eff</sub>=+(T<sub>SM</sub>)<sup>2</sup>/(2&Lambda;<sub>&delta;</sub><sup>4</sup>)</code> (Flanagan, <em>PRL</em> 92, 071101). Unitary-gauge Higgs quartic shift (<code>16m<sub>H</sub><sup>2</sup>v<sup>2</sup>/&Lambda;<sub>&delta;</sub><sup>4</sup></code>), longitudinal <code>WW/hh</code> unitarity (<code>&radic;s&approx;2.24&Lambda;<sub>&delta;</sub></code>), and 4-top scale (<code>&radic;2&Lambda;<sub>&delta;</sub><sup>2</sup>/m<sub>t</sub></code>) force <strong><code>&Lambda;<sub>&delta;</sub> &ge; 1 TeV</code></strong>, elevating pinning energy density <code>u<sub>pin</sub></code> by <code>10<sup>12</sup>&times;</code> to <code>&ge;1.04&times;10<sup>17</sup> J/m<sup>3</sup></code> even at <code>&delta;<sub>*</sub>=10<sup>&minus;16</sup></code> (tuning ratio <code>1.03&times;10<sup>&minus;16</sup></code>).</li>
+  <li data-lang="zh"><strong>Palatini &omega;&rarr;&minus;3/2 极限定理与 Flanagan (2004) 树图接触算符：</strong> 虽然 <code>&omega;=&minus;3/2</code> 下无传播引力波（<code>S<sub>h</sub>(f)&equiv;0</code>），但消去代数场产生的 <code>(T<sub>SM</sub>)<sup>2</sup>/(2&Lambda;<sub>&delta;</sub><sup>4</sup>)</code> 经幺正规范 LHC 物理（希格斯四次耦合、<code>WW/hh</code> 幺正性、四顶夸克）强制要求 <strong><code>&Lambda;<sub>&delta;</sub> &ge; 1 TeV</code></strong>，使陡曲率钉扎能量密度底板暴涨 <code>10<sup>12</sup>&times;</code>（即使 <code>&delta;<sub>*</sub>=10<sup>&minus;16</sup></code> 亦需 <code>1.04&times;10<sup>17</sup> J/m<sup>3</sup></code>）。</li>
+  <li data-lang="en"><strong>A3 QFT Renormalization Trilemma &amp; I<sub>h</sub> Quadrupole Immunity:</strong> True Weyl invariance is unobservable; fixed Jordan <code>&mu;<sub>J</sub></code> breaks Sakharov cutoffs and leaves <code>e<sup>4&delta;</sup>&Delta;&Lambda;<sub>J</sub></code>; fixed Einstein <code>&mu;<sub>E</sub></code> triggers the QCD trace anomaly (MICROSCOPE &amp; atomic-clock bounds). All-loop protection is retired as a theorem and targeted in Months 1–2. Exact 12-vertex <code>I<sub>h</sub></code> cancellation (<code>l=1..5</code>, <code>&sum;Y<sub>6</sub>=8.0961</code>) suppresses leading <code>l=2</code> dynamical quadrupole coupling.</li>
+  <li data-lang="zh"><strong>A3 重整化三难与 I<sub>h</sub> 动态四极免疫：</strong> 公开披露 Weyl 不可观测 / <code>&mu;<sub>J</sub></code> 破 Sakharov / <code>&mu;<sub>E</sub></code> 触发 QCD 迹反常三难，放弃全圈图保护宣称并列入第 1–2 月单圈 EFT 审计；保留 12 顶点 <code>I<sub>h</sub></code> 抑制 <code>l=2</code> 动态四极辐射的精确代数定理。</li>
 </ul>
 
-<figure>
-  <img src="assets/ligo_o3b_vmad_bounds.png" alt="LIGO O3b Strain Sensitivity vs VMAD Fluctuation Spectra" />
-  <figcaption><strong>Figure 1 (<code>plot_ligo_o3b_bounds.py</code>):</strong> Full-band LIGO H1/L1 O3b benchmark ASD vs. BMV-calibrated stiffness-fluctuation spectra (O(1) breathing-mode response), ruling out Lorentzian 1/f tails and f<sub>UV</sub>=5 Hz cutoffs and conditionally tightening Branch B&prime; to f<sub>UV</sub>&le;1.5 Hz (Main Branch S<sub>h</sub>&equiv;0).</figcaption>
-</figure>
+<h2 data-lang="en">2. Pillar II — Embodied FTQC Three-Stage Bounds &amp; Pure-Physics Solar-System Frontier</h2>
+<h2 data-lang="zh">二、支柱 II：具身容错量子计算三阶段边界与太阳系纯物理前沿（零新物理依赖）</h2>
 
-<h2 data-lang="en">4. Solar-System Physical Information-Node Trade-Off &amp; Observability Analysis (7 Sites)</h2>
-<h2 data-lang="zh">四、太阳系七类极限物理信息节点四维权衡与观测边界分析</h2>
-
-<p data-lang="en"><em>Scope:</em> Anchored to Landauer (1961), Bekenstein (1981), Lloyd (<em>Nature</em> 2000), Sandberg et al. (2017), Dvali &amp; Osmanov (2023), and Wright et al. (<em>ApJ</em> 2014), these coupled envelopes simultaneously govern future ultra-stable planetary metrology/quantum-memory baselines (e.g., LGWA in lunar PSRs) and formal geophysical/radiometric observability ceilings for long-lived physical information substrates (no claim of detected anomalous artifacts).</p>
-
-<figure>
-  <img src="assets/solar_system_node_pareto.png" alt="Solar-System Physical Information Nodes 2D Projection of 4D Trade-Off Space" />
-  <figcaption><strong>Figure 2 (<code>verify_planetary_node_bounds.py</code>):</strong> 2D projection of the 4D node trade-off space. Europa dominates the 2D (Power &times; AD) projection (thermally unfalsifiable), whereas Lunar PSRs dominate Axes 3 &amp; 4 (Arrhenius 10<sup>91</sup>&times; retention + 1.28 s Earth–Moon observability); shaded corner applies to &le;30 K cryogenic radiation.</figcaption>
-</figure>
-
+<p data-lang="en">Externally anchored to <strong>Litinski (<em>Quantum</em> 3, 205 (2019), Table 1)</strong> (verified <code>2&times;39.8&times;49<sup>3</sup>=9.365&times;10<sup>6</sup></code> vs. <code>9.37&times;10<sup>6</sup></code>, <code>&lt;0.05%</code>; conservative envelope <code>63.0 d<sup>3</sup></code> physical qubit-cycles/T-gate) and <strong>Fellous-Asiani et al. (<em>PRX Quantum</em> 2, 040335 (2021))</strong> Carnot–Landauer cooling (<code>E<sub>bit</sub>=k<sub>B</sub>T<sub>env</sub> ln 2/&eta;<sub>C</sub></code>), <code>verify_embodied_observer_bounds.py</code> decomposes embodied T-gate ceilings across 8 real Solar-System sinks (<code>M=10<sup>3</sup> kg, &eta;<sub>C</sub>=0.20, p<sub>phys</sub>=10<sup>&minus;3</sup>, p<sub>th</sub>=10<sup>&minus;2</sup></code>):</p>
+<p data-lang="zh">本支柱完全不依赖任何未证实新物理，直接锚定 <strong>Litinski (<em>Quantum</em> 2019, Table 1)</strong>（复算误差 <code>&lt;0.05%</code>，保守下包络 <code>63.0 d<sup>3</sup></code> 物理量子比特周期/T 门）与 <strong>Fellous-Asiani 等 (<em>PRX Quantum</em> 2021)</strong> Carnot–Landauer 制冷不变性，对太阳系 8 类实测热沉（<code>M=10<sup>3</sup> kg, &eta;<sub>C</sub>=0.20, p<sub>phys</sub>=10<sup>&minus;3</sup></code>）进行三阶段吞吐分解：</p>
 
 <div class="table-wrap">
 <table>
   <thead>
     <tr>
-      <th>Solar-System Site</th>
-      <th data-lang="en">Physical Role &amp; Quantitative Consistency Bounds</th>
-      <th data-lang="zh">数学物理定位与定量一致性边界</th>
-      <th data-lang="en">Academic Verdict &amp; Observability Ceiling</th>
-      <th data-lang="zh">学术裁决与可观测证伪红线</th>
+      <th>Thermal Environment (Explicit Sizing)</th>
+      <th>Stage 1 (Landauer)</th>
+      <th>Stage 2 (<em>O</em>(<em>d</em><sup>3</sup>), <em>c</em>=0)</th>
+      <th>Stage 3a (<em>c</em><sub>dec</sub>=10)</th>
+      <th>Stage 3b (<em>c</em><sub>dec</sub>=1000)</th>
+      <th><em>d</em> (<em>c</em>=10)</th>
+      <th>Cond. &Delta;S<sub>max</sub> (1 yr / 1 Gyr)</th>
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td><strong>1. Earth Abyssal Basalt &amp; Hydrothermal Basins</strong><br><em>(4,000–10,900 m)</em></td>
-      <td data-lang="en"><strong>Sub-ms High-Power Convective Sink &amp; EM-Isolated Anchor.</strong> Convective rejection requires <code>238.1 kg/s/MW</code> (&Delta;T&le;1 K); 100 MW lies within natural hydrothermal cluster output (100–1,000 MW, &Delta;T<sub>surf</sub>&lt;10<sup>&minus;6</sup> K). Seawater (&sigma;=4 S/m) provides EM isolation (&tau;<sub>e</sub>=1.77&times;10<sup>&minus;10</sup> s, ELF 4 km atten <code>4.34&times;10<sup>&minus;121</sup></code>, optical PLOB <code>4.70&times;10<sup>&minus;70</sup></code>); 4 km water cuts &mu;-flux to 8.83&times;10<sup>&minus;7</sup>; basalt anchors recoil (109.6 MPa at 10.9 km); hosts KM3NeT 220 PeV LIV benchmark.</td>
-      <td data-lang="zh"><strong>低延迟高功率热沉与电磁屏蔽锚点。</strong>海水对流每 MW 仅需 <code>238.1 kg/s</code>，百兆瓦落于天然热液集群本底内；海水电荷弛豫 <code>1.77&times;10<sup>&minus;10</sup> s</code>、ELF 衰减 <code>4.34&times;10<sup>&minus;121</sup></code>、4 km &mu; 通量压至 8.83&times;10<sup>&minus;7</sup>；配套 KM3NeT 220 PeV 基准。</td>
-      <td data-lang="en"><span class="badge b-ok">HIGH (Axes 1+4)</span><br><em>Retracted:</em> seabed QCD relics, 275 K hydrate QC, static 28.5 kyr conduction, buoyancy=free-fall.<br><em>Test:</em> non-hydrothermal benthic plumes, altimetry &delta;~10<sup>&minus;16</sup>.</td>
-      <td data-lang="zh"><span class="badge b-ok">高（功率+低延迟）</span><br><em>已撤回：</em>海底核密度遗迹、水合物室温计算、静态导热、浮力降退相干。<br><em>红线：</em>无热液化学示踪热羽流、海面测高。</td>
-    </tr>
-    <tr>
-      <td><strong>2. East Antarctic Gamburtsev Subglacial Craton</strong><br><em>(~4 km Cold-Based Ice)</em></td>
-      <td data-lang="en"><strong>Low-Seismic Passive Cold Archive &amp; Polar Metrology Baseline.</strong> Ancient craton (&delta;z~10<sup>&minus;11</sup> m in quiet seismic bands) suppresses tectonic noise vs active rifts (Thwaites excluded). Two-tier thermal bounds: cold-based zero-melt conduction P<sub>no-melt</sub>=4&pi;&kappa;<sub>eff</sub>R<sub>eff</sub>&Delta;T gives <strong>3.2–32 kW</strong> (R<sub>eff</sub>=10–100 m, &Delta;T=10 K); 100 MW melts <code>9.45 Mt/yr</code> (2.3–36 cm/yr subsidence over R=12–3 km), imposing a <strong>~1–10 MW</strong> ICESat-2 veto. Hosts IceCube (<em>Nat. Phys.</em> 2024: &Gamma;<sub>0</sub>&le;1.17&times;10<sup>&minus;15</sup> eV [n=0], &le;9.48&times;10<sup>&minus;18</sup> eV [n=2, 1 TeV]) &amp; IGETS.</td>
-      <td data-lang="zh"><strong>低震噪被动冷档案与极地计量基准。</strong>古老克拉通位移本底 ~10<sup>&minus;11</sup> m；冷底零融冰传导上限 <strong>3.2–32 kW</strong>（R=10–100 m），百兆瓦年融冰 <code>945 万吨</code>对应 2.3–36 cm/yr 沉降（ICESat-2 否决线 <strong>~1–10 MW</strong>）；配套 IceCube（<em>Nat. Phys.</em> 2024）与 IGETS。</td>
-      <td data-lang="en"><span class="badge b-ok">HIGH (Melt Veto)</span><br><em>Retracted:</em> ANITA upward showers (Auger <em>PRL</em> 134, 121003, 2025: strong disagreement), Wilkes nuclear relic, 100 MW melt pipe.<br><em>Test:</em> radar basal water (&gt;30 kW), ICESat-2 subsidence (&gt;1–10 MW).</td>
-      <td data-lang="zh"><span class="badge b-ok">高（两级融冰界）</span><br><em>已撤回：</em>ANITA 穿地簇射（Auger <em>PRL</em> 2025 强烈冲突）、威尔克斯核遗迹、百兆瓦热管。<br><em>红线：</em>冰底雷达水体、ICESat-2 沉降。</td>
-    </tr>
-    <tr>
-      <td><strong>3. Lunar South Pole PSR (~18–20 K) &amp; Far-Side SPA</strong><br><em>(15–45 m Bedrock)</em></td>
-      <td data-lang="en"><strong>3rd/4th-Axis Optimum: Deep-Time Cryo Seed &amp; Metrology Crucible.</strong> Pumping 100 MW (30&rarr;300 K, 20% Carnot) needs <code>4.50 GW</code> + <code>11.13 km<sup>2</sup></code> rim radiators, locking passive seed operation to <strong>~10 mW</strong> (1.83 m<sup>2</sup> plate at 5.47 mW/m<sup>2</sup>). 18–20 K cold traps suppress Arrhenius diffusion by <code>1.15&times;10<sup>&minus;91</sup></code> vs 250 K and overlap single-crystal Si zero-CTE (<strong>~17–18.1 K</strong>; Lyon 1977; LGWA 2025). 15–45 m rock extinguishes primary GCR hadrons (residual floor: secondary &mu; &amp; rock radioactivity). Branch B&prime; Moon/Earth ratios: <code>0.0744</code> (R<sup>2</sup>, &xi;&lt;1.14 AU) / <code>0.0275</code> (g<sup>2</sup>, &xi;&gt;2.11 AU); Far-side 21 cm &Delta;&alpha;<sub>EM</sub>&equiv;0 test.</td>
-      <td data-lang="zh"><strong>第 3/4 维最优：极寒深时火种与太阳系计量圣殿。</strong>月极泵热百兆瓦需 <code>4.50 GW</code> 与 <code>11.13 km<sup>2</sup></code> 散热翼，被动冷核锁为 <strong>~10 mW</strong>；18–20 K 冷阱压低阿伦尼乌斯扩散 <code>1.15&times;10<sup>&minus;91</sup></code> 倍且重合单晶硅零膨胀区间（<strong>~17–18.1 K</strong>，LGWA 2025）；15–45 m 岩层熄灭初级强子（残余由次级 &mu; 与岩石放射性决定）；月地 AD 比 <code>0.0744/0.0275</code>。</td>
-      <td data-lang="en"><span class="badge b-ok">HIGH (Axes 3+4)</span><br><em>Retracted:</em> SPA nuclear relic (GRAIL), 50 GW heating, unqualified total-GCR 10<sup>&minus;22</sup>.<br><em>Sharp Diviner Test:</em> 240 m pixel &Delta;T=+1 K at <strong>113 W (20 K) – 868 W (40 K)</strong>; <strong>10 kW &rarr; 48.69 K (+8.69 K)</strong>!</td>
-      <td data-lang="zh"><span class="badge b-ok">高（保存+可达极值）</span><br><em>已撤回：</em>SPA 核密度遗迹、50 GW 加热、未区分次级 &mu; 的总 GCR 值。<br><em>Diviner 锐检验：</em>240 m 像元升温 1 K 仅需 <strong>113–868 W</strong>；<strong>10 kW 升温至 48.69 K（+8.69 K）</strong>！</td>
-    </tr>
-    <tr>
-      <td><strong>4. Lunar Near-Side Aristarchus &amp; Schr&ouml;ter Lava Tubes</strong><br><em>(250 K Dual-Temp Partner)</em></td>
-      <td data-lang="en"><strong>Earth-Facing Optical Baseline &amp; Periodic Regeneration Node.</strong> 50 m basalt roof extinguishes primary GCR hadrons (residual dose set by secondary muons ~10<sup>&minus;3</sup>–10<sup>&minus;4</sup> &amp; intrinsic KREEP ~3&times;10<sup>6</sup> Gy/Gyr) and damps diurnal swings by <code>2.53&times;10<sup>&minus;29</sup></code> (l<sub>skin</sub>=0.759 m), locking stable 250 K (conductive cap <code>0.36 W/m<sup>2</sup></code>). KREEP dose forces a split architecture: <strong>18–20 K PSR seed + 250 K ~10<sup>4</sup> yr anneal/lithography partner</strong> (11.50 ms lunar arc). Earth subtends <code>1.8993&deg;</code>; RTT <code>2.564 s</code>; vacuum PLOB <code>2.51&times;10<sup>&minus;6</sup></code>.</td>
-      <td data-lang="zh"><strong>对地光学计量基线与双温区周期再生车间。</strong>50 m 玄武岩拱顶熄灭初级 GCR 强子（总剂量底板由次级 &mu; 与 KREEP 放射性 ~3&times;10<sup>6</sup> Gy/Gyr 决定），昼夜温差压至 <code>2.53&times;10<sup>&minus;29</sup></code>（恒温 250 K）；迫使架构拆为<strong>极区 18 K 种子 + 250 K 万年退火光刻再生</strong>；地月双程 <code>2.564 s</code>。</td>
-      <td data-lang="en"><span class="badge b-info">CONDITIONAL</span><br><em>Retracted:</em> <sup>232</sup>Th WEP violation (MICROSCOPE 2022), TLP cavity outgassing, 1 Gyr passive 250 K dormancy, unqualified total-GCR 10<sup>&minus;41</sup>.<br><em>Test:</em> mid-IR zero excess enthalpy on TLP vents.</td>
-      <td data-lang="zh"><span class="badge b-info">条件推演</span><br><em>已撤回：</em><sup>232</sup>Th WEP 破缺、TLP 相腔排气、250 K 静态休眠、未区分次级 &mu; 的 10<sup>&minus;41</sup>。<br><em>红线：</em>中红外零多余热焓。</td>
-    </tr>
-    <tr>
-      <td><strong>5. Jovian Subsurface Oceans (Europa &amp; Callisto)</strong><br><em>(15–30 km Ice Armor)</em></td>
-      <td data-lang="en"><strong>2D (Power &times; AD) Frontier Corner · Autonomous Backup.</strong> 15–30 km ice shields Jovian radiation belts; global ocean (2–3&times; Earth volume) &amp; <code>10<sup>11</sup>–10<sup>12</sup> W</code> tidal heat accommodate massive Landauer loads; Branch B&prime; coherence gain <strong>16.7&times;</strong> (R<sup>2</sup>) or <strong>55.6&times;</strong> (g<sup>2</sup>, &xi;&gt;2.11 AU); <code>34.9–51.6 min</code> light delay mandates full autonomy.</td>
-      <td data-lang="zh"><strong>二维（功率 &times; 退相干）前沿极角 · 自治灾备方舟。</strong>厚冰抗木星辐射带 + <code>10<sup>11</sup>–10<sup>12</sup> W</code> 潮汐热汇；相干优势 <strong>16.7&times; / 55.6&times;</strong>；<code>35–52 min</code> 光行时强迫完全自治。</td>
-      <td data-lang="en"><span class="badge b-open">UNFALSIFIABLE</span><br><em>Disclosure:</em> ~10<sup>7</sup> yr ice conduction lag renders steady-state dissipation thermally undetectable; retained purely as a 2D Pareto corner.</td>
-      <td data-lang="zh"><span class="badge b-open">热学不可证伪</span><br><em>诚实披露：</em>千万年厚冰导热滞后导致稳态废热不可热测，仅作二维前沿极角保留。</td>
-    </tr>
-    <tr>
-      <td><strong>6. Enceladus &amp; Small Low-g Icy Bodies</strong></td>
-      <td data-lang="en"><strong>High-Coherence Low-g Pareto Bridge.</strong> Branch B&prime; coherence suppression reaches <strong>639&times;</strong> (R<sup>2</sup>: <code>1.57&times;10<sup>&minus;3</sup></code>) or <strong>7,530&times;</strong> (g<sup>2</sup>: <code>1.33&times;10<sup>&minus;4</sup></code>, &xi;&gt;2.11 AU) vs Earth, trading off smaller convective heat-sink capacity (~10<sup>5</sup> W).</td>
-      <td data-lang="zh"><strong>极低重力高相干帕累托桥。</strong>相干压制达 <strong>639&times;</strong>（R<sup>2</sup>）或 <strong>7,530&times;</strong>（g<sup>2</sup>，&xi;&gt;2.11 AU），代价是对流热汇较小。</td>
-      <td data-lang="en"><span class="badge b-info">PARETO BRIDGE</span><br>Bridges heavy planetary oceans and free-fall orbits on Figure 2.</td>
-      <td data-lang="zh"><span class="badge b-info">帕累托桥接</span><br>衔接行星海洋与自由落体轨道。</td>
-    </tr>
-    <tr>
-      <td><strong>7. Sun–Earth Trojan (L4/L5) &amp; Lunar DRO Orbits (+ 600–900 AU SGL)</strong></td>
-      <td data-lang="en"><strong>Zero-AD Limit &amp; Necessary Habitat for Compact Macro Relics.</strong> Surface weight ceilings (&le;0.431 MeV) exclude nuclear-density cavities from planetary crusts; bound residence is permissible <em>only</em> in free-fall orbits (necessary condition; halo capture open). Non-evaporating (r<sub>s</sub>&ll;R<sub>*</sub>) relics sit in the unconstrained <strong>55 g–10<sup>17</sup> g nuclear-density macro DM window</strong> (Jacobs–Starkman–Lynn 2015), with negligible solar radiation pressure (a<sub>rad</sub>&approx;5.5&times;10<sup>&minus;22</sup> m/s<sup>2</sup>; Gyr N-body stability open) and <strong>10<sup>14</sup>–10<sup>22</sup>&times;</strong> free-fall AD suppression.</td>
-      <td data-lang="zh"><strong>零退相干极限与致密宏观遗迹驻留必要条件。</strong>表面重量界把核密度相腔排除出地/月表，太阳系内长期束缚驻留仅允许于自由落体轨道（必要条件，银晕俘获开放）；非蒸发遗迹落入 <strong>55 g–10<sup>17</sup> g 核密度宏观暗物质窗口</strong>（Jacobs–Starkman–Lynn 2015），光压可忽略（Gyr 三体轨道稳定性属开放约束），同时享有 <strong>10<sup>14</sup>–10<sup>22</sup>&times;</strong> 退相干压制。</td>
-      <td data-lang="en"><span class="badge b-ok">HIGH (Necessary)</span><br><em>Corrected:</em> removed &lt;1 &mu;m/10 Gyr &amp; optical microlensing (&lt;10<sup>20</sup> g wave-optics cutoff).<br><em>Test (R5):</em> mica paleo-detectors, seismic transits, pulsar timing &amp; L4/L5 gradiometry (l=0,6,10,12).</td>
-      <td data-lang="zh"><span class="badge b-ok">高（重量界必要条件）</span><br><em>已纠正：</em>撤回 10 Gyr &lt;1 &mu;m 与光学微引力透镜。<br><em>红线（R5）：</em>古云母径迹、地震/月震穿通、脉冲星计时与空间引力梯度仪。</td>
-    </tr>
+    <tr><td>1a. Lunar PSR Passive (10 mW, 18.1 K)</td><td>1.82&times;10<sup>27</sup></td><td>4.40&times;10<sup>21</sup></td><td><strong>3.30&times;10<sup>19</sup></strong></td><td>4.36&times;10<sup>17</sup></td><td>44.3</td><td>129.7 / 186.0 q</td></tr>
+    <tr><td>1b. Lunar PSR Diviner +1 K (112.6 W, 20 K)</td><td>1.86&times;10<sup>31</sup></td><td>2.88&times;10<sup>25</sup></td><td><strong>2.08&times;10<sup>23</sup></strong></td><td>2.63&times;10<sup>21</sup></td><td>52.1</td><td>154.9 / 211.7 q</td></tr>
+    <tr><td>2. East Antarctica Zero-Melt (32 kW, 263 K)</td><td>4.02&times;10<sup>32</sup></td><td>5.44&times;10<sup>26</sup></td><td><strong>3.89&times;10<sup>24</sup></strong></td><td>4.87&times;10<sup>22</sup></td><td>54.7</td><td>163.4 / 213.9 q</td></tr>
+    <tr><td>3. Aristarchus Lava Tube (360 W @ 1,000 m<sup>2</sup>)</td><td>4.75&times;10<sup>30</sup></td><td>7.83&times;10<sup>24</sup></td><td><strong>5.68&times;10<sup>22</sup></strong></td><td>7.23&times;10<sup>20</sup></td><td>50.9</td><td>151.2 / 208.1 q</td></tr>
+    <tr><td>4. Earth Deep Ocean (100 MW, 275 K)</td><td>1.20&times;10<sup>36</sup></td><td>1.17&times;10<sup>30</sup></td><td><strong>8.18&times;10<sup>27</sup></strong></td><td>1.00&times;10<sup>26</sup></td><td>61.4</td><td>185.4 / 214.0 q*</td></tr>
+    <tr><td>5. Europa Ocean* (10 GW, 273 K; unfalsif.)</td><td>1.21&times;10<sup>38</sup></td><td>9.94&times;10<sup>31</sup></td><td><strong>6.85&times;10<sup>29</sup></strong></td><td>8.28&times;10<sup>27</sup></td><td>65.3</td><td>198.2 / 214.0 q*</td></tr>
+    <tr><td>6. Enceladus Ocean (100 kW, 273 K)</td><td>1.21&times;10<sup>33</sup></td><td>1.56&times;10<sup>27</sup></td><td><strong>1.11&times;10<sup>25</sup></strong></td><td>1.39&times;10<sup>23</sup></td><td>55.6</td><td>166.4 / 213.9 q</td></tr>
+    <tr><td>7. L4/L5 &amp; DRO (100 W / 2,178 m<sup>2</sup> 30 K wing)</td><td>1.10&times;10<sup>31</sup></td><td>1.74&times;10<sup>25</sup></td><td><strong>1.26&times;10<sup>23</sup></strong></td><td>1.60&times;10<sup>21</sup></td><td>51.6</td><td>153.5 / 210.4 q</td></tr>
   </tbody>
 </table>
 </div>
 
-
-<h2 data-lang="en">5. Adversarial Self-Falsification, Honest Gap Accounting (<code>G01–G24</code>) &amp; Six Red Lines (<code>R1–R6</code>)</h2>
-<h2 data-lang="zh">五、红队自证伪账本、诚实缺口定级（<code>G01–G24</code>）与六条证伪红线</h2>
-
-<p data-lang="en"><strong>Epistemic Honesty:</strong> Following our 21 Nov 2026 red-team arbitration and 26 Nov primary-literature audit, all 24 proof obligations are graded strictly as <strong>5 closed</strong> (<code>G12, G15, G20, G21, G22</code>), <strong>11 in active progress</strong> (<code>G01, G03–G06, G11, G16–G19, G23</code>), and <strong>8 open/conditional</strong> (<code>G02, G07–G10, G13, G14, G24</code>). Earlier claims overturned by symbolic/empirical checks—including canonical 5/7 soft-shell energy saving, mandatory icosahedral uniqueness, 5 Hz Gaussian LIGO tails, seabed/SPA/Wilkes nuclear relics, ANITA upward showers, 100 MW Antarctic melt pipes, buoyancy=free-fall, <sup>232</sup>Th WEP violation, 10<sup>30</sup>&times; qubit lockup, unqualified total-GCR 10<sup>&minus;41</sup>, and optical microlensing below 10<sup>20</sup> g—have been formally retracted and excluded from active scripts.</p>
-
 <ul>
-  <li><strong>R1 (Unitarity):</strong> Non-unitary spontaneous X-ray heating violating (1+&omega;<sub>0</sub><sup>2</sup>&tau;<sub>c</sub><sup>2</sup>)<sup>&minus;1</sup> falsifies <code>A1, A2</code>.</li>
-  <li><strong>R2 (Dual-Channel AD):</strong> Anomalous decoherence lacking spin-echo suppression or retaining 1:1:1 Earth:Moon:Orbit kills Branch B&prime;; null optical-clock/barometric signals under a verified &delta;&ge;10<sup>&minus;16</sup> event kill Main Branch &Pi;<sub>1</sub>.</li>
-  <li><strong>R3 (Light-Cone &amp; &alpha;<sub>EM</sub>):</strong> Verified c<sub>T</sub>&ne;c<sub>EM</sub> or &alpha;<sub>EM</sub> potential drift (21 cm / quasar) falsifies <code>A3</code>.</li>
-  <li><strong>R4 (Lorentz Invariance):</strong> Linear Planck dispersion in PeV photons/neutrinos (KM3NeT/IceCube/LHAASO) falsifies the holographic QEC substrate.</li>
-  <li><strong>R5 (Compact Macro Relics):</strong> Null ancient-mica paleo-detector, lunar/terrestrial seismic transit, pulsar-timing, and L4/L5 gradiometry searches across 10<sup>12</sup>–10<sup>17</sup> g close the early-universe compact-macro relic branch.</li>
-  <li><strong>R6 (Curved Elastic Shells):</strong> Full GR nonlinear elasticity proving collapse of &gamma;&gt;154.8 shells closes the crystalline I<sub>h</sub> morphology branch.</li>
+  <li data-lang="en"><strong>Symmetric Decoding Audit &amp; Seawater Fix:</strong> By <strong>Bravyi–Suchara–Vargo (<em>PRA</em> 90, 032326, 2014)</strong>, 2D surface-code MLD is polynomial <code>O(n<sup>2</sup>)</code> for independent X/Z noise (Iyer–Poulin 2015 #P-completeness applies to general non-planar/correlated codes). Near-threshold symmetric testing (<code>p<sub>phys</sub>=5&times;10<sup>&minus;3</sup></code>, same <code>c<sub>dec</sub>=10</code>) yields a <code>6.07&times;</code> uplift (still <code>8.42&times;10<sup>8</sup>&times;</code> below Landauer). Williams (STOC 2025) classical workspace is <code>7.73&times;10<sup>9</sup> bits</code> at <code>T=10<sup>18</sup></code>. Exact complex-permittivity seawater 3.3 GHz skin depth is <strong><code>7.30–11.98 mm</code></strong> (<code>tan &delta;=0.27&lt;1</code> invalidating <code>4.38 mm</code>).</li>
+  <li data-lang="zh"><strong>对称解码审计与海水趋肤深度修复：</strong> 严格区分 BSV (2014) 2D 表面码 <code>O(n<sup>2</sup>)</code> 精确解码与 Iyer–Poulin (2015) 非平面/关联码 #P-完全性；近阈值同等 <code>c<sub>dec</sub>=10</code> 检验仅抬升 <code>6.07&times;</code>（仍低于 Landauer 底板 <code>8.42&times;10<sup>8</sup>&times;</code>）。海水 3.3 GHz 损耗角正切 <code>0.27&lt;1</code>，精确复介电常数趋肤深度修正为 <strong><code>7.30–11.98 mm</code></strong>（废止旧版 <code>4.38 mm</code>）。</li>
 </ul>
 
-<h2 data-lang="en">6. Focused Six-Month Computational Plan &amp; Antigravity Adversarial Workflow</h2>
-<h2 data-lang="zh">六、六个月计算计划与 Antigravity 对抗验证工作流</h2>
+<figure>
+  <img src="assets/embodied_observer_complexity_bounds.png" alt="Embodied FTQC Bounds" />
+  <figcaption data-lang="en"><strong>Figure 3.</strong> Three-stage embodied FTQC T-gate ceilings &amp; conditional observer-relative horizon envelopes.</figcaption>
+  <figcaption data-lang="zh"><strong>图 3：</strong> 具身容错量子计算三阶段魔态上限与条件复杂性视界包络。</figcaption>
+</figure>
 
-<p data-lang="en">My methodology pairs Google Antigravity and frontier reasoning models with reproducible Python/SymPy/SciPy consistency suites (<code>verify_nogo_bounds.py</code>, <code>verify_planetary_node_bounds.py</code>, <code>verify_closure_theorems.py</code>, <code>check_Ih_Y6.py</code>, <code>checks_constants_rates.py</code>) as an automated counterexample and multi-physics auditing engine. Over the next six months, advanced Antigravity access will deliver three decisive outputs:</p>
-<ol>
-  <li><strong>Months 1–2 · 1-Loop EFT Survival of Steep-Pinned Palatini &omega;&rarr;&minus;3/2 (<code>G01/G03</code>):</strong> Integrate out the algebraic scale field &delta; and test whether Standard Model 1-loop radiative corrections destabilize the steep normal-phase pinning (&part;<sup>2</sup>U<sub>E</sub>/&part;&delta;<sup>2</sup>&gg;|T<sub>SM</sub>|) needed to evade Flanagan / Barausse–Sotiriou–Miller singularities—yielding either a radiatively stable IR window or a rigorous universal no-go preprint.</li>
-  <li><strong>Months 3–4 · Finite-Qubit Code-Switching Benchmark (N&le;20, <code>G01/G02</code>):</strong> Run <code>Stim</code> / exact-state mutual-information geometry reconstruction tests checking whether local code switching rescales distances while holding angular geometry fixed.</li>
-  <li><strong>Months 5–6 · Multi-Experiment &amp; Planetary-Node Exclusion Package (<code>G16, G17</code>, <code>R1–R5</code>):</strong> Publish an open-source Python exclusion suite coupling full-band LIGO O3b ASD, IceCube <em>Nat. Phys.</em> 2024 &amp; KM3NeT bounds, BMV/MAQRO spin-echo &amp; Moon–Earth ratios, optical-clock matched filters, and LRO Diviner / ICESat-2 / IGETS / paleo-detector / L4–L5 observability contours.</li>
-</ol>
+<h2 data-lang="en">3. Pillar III — Energy-Consistent Scalar-Noise Exclusion &amp; Experimental Benchmarks</h2>
+<h2 data-lang="zh">三、支柱 III：能量自洽标量噪声排除与实测基准</h2>
 
-<h2 data-lang="en">7. Dated Revision History &amp; Audit Trail</h2>
-<h2 data-lang="zh">七、分期修订透明记录与演进溯源</h2>
+<p data-lang="en">Round-3 energy-budget verification proved that our Nov-26 benchmark (<code>&sigma;<sub>&epsilon;</sub>=1.52&times;10<sup>&minus;17</sup></code>) carries <code>716.9–5.74&times;10<sup>7</sup> &rho;<sub>c</sub></code> and miscalibrated <code>g<sup>2</sup></code> vs. the <code>R<sup>2</sup></code> tidal regime at <code>&tau;<sub>c</sub>=1 s</code> (<code>&xi;<sub>crit</sub>=1.1414 AU</code>). That curve is <strong>formally retracted</strong>. The surviving energy- and fifth-force-consistent envelopes are:</p>
+<p data-lang="zh">第三轮能量预算复算确认，旧版 <code>&sigma;<sub>&epsilon;</sub>=1.52&times;10<sup>&minus;17</sup></code> 曲线的能量密度高达 <code>716.9–5.74&times;10<sup>7</sup> &rho;<sub>c</sub></code> 且错配了 <code>R<sup>2</sup></code> 潮汐区，现已<strong>正式撤回</strong>。满足宇宙学/暗物质能量预算与第五力约束的双通道残存包络如下：</p>
+
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>Consistent Channel (&tau;<sub>c</sub>=1 s, R<sup>2</sup> Tidal)</th><th>&sigma;<sub>&epsilon;</sub><sup>max</sup></th><th>Micro Qubit p<sub>AD</sub></th><th>Macro BMV p<sub>AD</sub> (10<sup>&minus;14</sup> kg, 100 &mu;m, 1 ms)</th><th>Next Probe</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>ULDM Halo + LAGEOS/LLR</strong> (u&le;&rho;<sub>DM,loc</sub>, 2&omega;+3&ge;10<sup>10</sup>)</td><td><strong>1.55&times;10<sup>&minus;20</sup></strong></td><td>1.09&times;10<sup>&minus;31</sup> (nil)</td><td>Earth <strong>0.109</strong> &rarr; Moon 8.12&times;10<sup>&minus;3</sup> &rarr; Encel. 1.71&times;10<sup>&minus;4</sup> &rarr; DRO 1.09&times;10<sup>&minus;15</sup></td><td>LVK SGWB scalar cross-corr + BMV</td></tr>
+    <tr><td><strong>Massless DR + Cassini</strong> (&Omega;<sub>DR</sub>&le;10<sup>&minus;5</sup>, 2&omega;+3&ge;80,003)</td><td><strong>5.98&times;10<sup>&minus;23</sup></strong></td><td>1.63&times;10<sup>&minus;36</sup> (nil)</td><td>Earth 1.63&times;10<sup>&minus;6</sup> &rarr; Moon 1.21&times;10<sup>&minus;7</sup></td><td>Next-gen SGWB + space interferometry</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p data-lang="en">Stochastic scalar dephasing is Hahn-echo reversible (<code>60–120&times;</code> suppression) and generates no single-shot Everett branching. Verbatim primary benchmarks: GW170817 <code>&minus;3.0&times;10<sup>&minus;15</sup> &le; (c<sub>T</sub>&minus;c)/c &le; +7.0&times;10<sup>&minus;16</sup></code>; optical clock near-field <code>0.942 rad</code> at <code>&delta;=3&times;10<sup>&minus;16</sup></code>; MICROSCOPE <em>PRL</em> 2022; Auger 2025 (<em>PRL</em> 134, 121003, <em>strong disagreement</em>); IceCube 2024 (<em>Nat. Phys.</em> <code>&Gamma;<sub>0</sub>&le;1.17&times;10<sup>&minus;15</sup> eV</code> for <code>n=0</code>, <code>&le;9.48&times;10<sup>&minus;18</sup> eV</code> for <code>n=2</code>).</p>
+<p data-lang="zh">随机标量退相干可被 Hahn 自旋回波逆转（<code>60–120&times;</code> 抑制），本身不触发单次 Everett 分支。严格采信一手实验公报：GW170817 不对称速度区间 <code>[&minus;3.0&times;10<sup>&minus;15</sup>, +7.0&times;10<sup>&minus;16</sup>]</code>；近场光钟相移 <code>0.942 rad</code>；MICROSCOPE 2022；Auger 2025（<code>strong disagreement</code>）；IceCube 2024。</p>
+
+<figure>
+  <img src="assets/ligo_o3b_vmad_bounds.png" alt="LIGO O3b and Energy Budget Exclusion" />
+  <figcaption data-lang="en"><strong>Figure 1.</strong> Joint LIGO O3b, Round-3 energy-budget retraction, and surviving ULDM+LAGEOS / DR+Cassini envelopes.</figcaption>
+  <figcaption data-lang="zh"><strong>图 1：</strong> LIGO O3b、第三轮能量预算撤回与双通道残存排除包络。</figcaption>
+</figure>
+
+<h2 data-lang="en">4. Verification Suite, Gate Ledger &amp; 6-Month Plan</h2>
+<h2 data-lang="zh">四、验证套件、诚实门控总账与六个月路线</h2>
 <ul>
-  <li><strong>26 Nov 2026 (Current):</strong> Full academicized &amp; primary-literature-audited dossier covering 20 physical backgrounds, 3 functional roles of AD, 4D Solar-System node trade-off &amp; observability bounds (<code>verify_planetary_node_bounds.py</code> + Figure 2), conditional full-band LIGO O3b bound (f<sub>UV</sub>&le;1.5 Hz), 1,247 foundational physics bibliography records, and full <a href="evolution-and-audit.html">Evolution &amp; Audit ledger</a>.</li>
-  <li id="update-20261117"><strong>17 Nov 2026 (Superseded · <a href="https://github.com/xyl369/vmad-research/tree/a7da895" target="_blank" rel="noopener"><code>a7da895</code></a>):</strong> Earlier five-monograph snapshot; superseded by the 21 Nov red-team arbitration and 26 Nov primary-literature audit.</li>
-  <li id="update-20261108"><strong>08 Nov 2026 (<a href="https://github.com/xyl369/vmad-research/tree/8e0865a" target="_blank" rel="noopener"><code>8e0865a</code></a>):</strong> Pre-registered independent geometry-readout failure criterion.</li>
-  <li id="update-20261025"><strong>25 Oct 2026 (<a href="https://github.com/xyl369/vmad-research/tree/ac43b70" target="_blank" rel="noopener"><code>ac43b70</code></a>):</strong> Structured 24 proof obligations (<code>G01–G24</code>) and Ising / Schr&ouml;dinger–Poisson baselines.</li>
-  <li id="update-20261015"><strong>15 Oct 2026 (<a href="https://github.com/xyl369/vmad-research/tree/6a1df58" target="_blank" rel="noopener"><code>6a1df58</code></a>):</strong> Initial interest-form submission and dated baseline publication.</li>
+  <li data-lang="en"><strong>Honest Gate Accounting:</strong> <code>G01–G24</code> downgraded to <strong>3 closed (G12, G15, G20) / 11 active / 10 open-or-conditional</strong> (full table &amp; 3-round audit trail on <a href="evolution-and-audit.html"><code>evolution-and-audit.html</code></a>).</li>
+  <li data-lang="zh"><strong>诚实门控总账：</strong> <code>G01–G24</code> 回调为 <strong>3 闭合（G12, G15, G20）/ 11 推进中 / 10 开放或条件</strong>（详表与三轮撤回溯源见 <a href="evolution-and-audit.html"><code>evolution-and-audit.html</code></a>）。</li>
+  <li data-lang="en"><strong>6-Month Plan:</strong> Months 1–2 Palatini tree-level <code>&Lambda;<sub>&delta;</sub>&ge;1 TeV</code> + 1-loop <code>Z<sub>&delta;</sub></code> EFT audit (Paper #2, <code>gr-qc</code>); Months 3–4 <strong>Google <code>Stim</code></strong> muon/KREEP correlated-burst FTQC + Fellous-Asiani cryostat study (Paper #1 priority preprint, <code>quant-ph</code>); Months 5–6 open-source LVK SGWB + LAGEOS/LLR + CMB + optical-clock/BMV + Diviner/ICESat-2 exclusion package.</li>
+  <li data-lang="zh"><strong>六个月路线：</strong> 1–2 月 Palatini 树图 + 单圈 EFT 审计（论文 #2）；3–4 月 <strong>Google <code>Stim</code></strong> 关联爆发误码具身 FTQC 模拟（论文 #1 优先预印本，<code>quant-ph</code>）；5–6 月开源多实验联合排除套件。</li>
 </ul>
-</section>
 
 </main>
 <footer>
-  <p data-lang="en">Xiaoyi Li · Independent Theoretical Physics Research (Unaffiliated, Non-Commercial) · ORCID: <a href="https://orcid.org/0009-0000-0482-2376">0009-0000-0482-2376</a> · Aligned 26 November 2026 (Unified Arbitration Baseline: 21 November 2026).</p>
-  <p data-lang="zh">李小毅 · 无机构独立基础物理研究（非商业）· ORCID：<a href="https://orcid.org/0009-0000-0482-2376">0009-0000-0482-2376</a> · 2026年11月26日全量对齐（现行统合基线：2026年11月21日）。</p>
+  <p data-lang="en">Xiaoyi Li · ORCID: <a href="https://orcid.org/0009-0000-0482-2376">0009-0000-0482-2376</a> · Companion to <a href="VMAD_Research_Statement_2026-12-01.pdf"><code>VMAD_Research_Statement_2026-12-01.pdf</code></a> · Round-3 Audited <code>v2026.12.01</code>.</p>
+  <p data-lang="zh">李小毅 · ORCID：<a href="https://orcid.org/0009-0000-0482-2376">0009-0000-0482-2376</a> · <a href="VMAD_Research_Statement_2026-12-01.pdf"><code>VMAD_Research_Statement_2026-12-01.pdf</code></a> 同源网页版 · 第三轮审计 <code>v2026.12.01</code>。</p>
 </footer>
-
 <script>
 (function(){
-  const root = document.documentElement;
-  const btns = document.querySelectorAll('.languages button[data-language]');
-  function setLang(lang) {
-    root.setAttribute('data-language', lang);
-    root.setAttribute('lang', lang);
-    btns.forEach(b => b.setAttribute('aria-pressed', b.dataset.language === lang ? 'true' : 'false'));
-    try { localStorage.setItem('vmad_lang', lang); } catch(e) {}
-  }
-  const params = new URLSearchParams(window.location.search);
-  const qLang = params.get('lang');
-  let init = qLang === 'zh' || qLang === 'en' ? qLang : 'en';
-  if (!qLang) {
-    try {
-      const saved = localStorage.getItem('vmad_lang');
-      if (saved === 'zh' || saved === 'en') init = saved;
-    } catch(e) {}
-  }
-  setLang(init);
-  btns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.language)));
+  const root=document.documentElement, btns=document.querySelectorAll('.languages button[data-language]');
+  function setLang(l){ root.setAttribute('data-language',l); root.setAttribute('lang',l); btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.language===l?'true':'false')); try{localStorage.setItem('vmad_lang',l);}catch(e){} }
+  const q=new URLSearchParams(window.location.search).get('lang'); let i=(q==='zh'||q==='en')?q:'en';
+  if(!q){try{const s=localStorage.getItem('vmad_lang'); if(s==='zh'||s==='en') i=s;}catch(e){}}
+  setLang(i); btns.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.language)));
 })();
 </script>
-
-
 </body>
 </html>

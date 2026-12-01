@@ -1,0 +1,200 @@
+VMAD v2026.12.01 — Unified Symbolic & Numerical Verification Output Log
+Generated: 2026-12-01 | Portal: https://xyl369.github.io/vmad-research/
+Suite: 6 core verification scripts + 1 joint LIGO/energy-budget plotting script (all assertions passed)
+
+==============================================================================
+SCRIPT: verification/verify_nogo_bounds.py
+==============================================================================
+=== [1] UV Entanglement Rigidity & Firewall Scale (Order-of-Magnitude Heuristic) ===
+l_P = 1.616255e-35 m | eta_0 = 9.570183e+68 m^-2 | K_0 = 4.815454e+42 N
+E_firewall (A=100 m^2) = 7.488e+80 J
+
+=== [2] Dirichlet Gradient Wall (Canonical Scalar-Tensor Gravity, 2*omega+3 > 0) ===
+1-ton, R=10 m (omega>=40,000): delta_max < 1.363e-15 | Non-BH (r_s/R<1): delta_max < 3.5355e-03
+Retracted soft-shell (eta/eta0=1e-30, R=10 m): E_grad >= 7.219e+47 J (1193x E_BH) => RULED OUT
+
+=== [3] Exact Schwarzschild No-Horizon Truncation (8*pi) & Surface Weight Ceilings ===
+  Planck (1.22e19 GeV)    : exact Schwarzschild R_max (8*pi) = 5.592e-36 m (earlier conservative 32*pi was 0.5x)
+  Electroweak (100 GeV)   : exact Schwarzschild R_max (8*pi) = 8.323e-02 m (earlier conservative 32*pi was 0.5x)
+  QCD (145 MeV)           : exact Schwarzschild R_max (8*pi) = 3.959e+04 m (earlier conservative 32*pi was 0.5x)
+  Air hover (rho <= 1.2 kg/m^3)                           : Lambda_phase <= 8.48 keV (0.0085 MeV)
+  Seawater neutral (rho <= 1e3 kg/m^3)                    : Lambda_phase <= 45.56 keV (0.0456 MeV)
+  Granite realistic compressive (150-250 MPa, R=10 m) low : Lambda_phase <= 265.17 keV (0.2652 MeV)
+  Granite realistic compressive (150-250 MPa, R=10 m) high: Lambda_phase <= 301.30 keV (0.3013 MeV)
+  High-confining reference (1 GPa, rho <= 8e6 kg/m^3)     : Lambda_phase <= 430.92 keV (0.4309 MeV)
+  10 m QCD (145 MeV) cavity mass = 4.30e+20 kg => EXCLUDED from planetary crusts
+
+=== [4] Palatini omega -> -3/2 Exact Check, Steep-Pinning Fine-Tuning & Tree-Level Contact Bound ===
+SymPy check: Einstein-frame kinetic prefactor -2*(2*omega+3) = 0 identically at omega = -3/2.
+Tree-level contact-operator bounds from L_eff = +(T_SM)^2 / (2 Lambda_delta^4) (Flanagan 2004):
+  Lambda_delta=   1.0 GeV | |dh^4/SM|= 1.51e+10 | WW/hh unitarity=   2.2 GeV | 4-top Lam6=   0.01 GeV
+  Lambda_delta=  10.0 GeV | |dh^4/SM|= 1.51e+06 | WW/hh unitarity=  22.4 GeV | 4-top Lam6=   0.82 GeV
+  Lambda_delta= 100.0 GeV | |dh^4/SM|= 1.51e+02 | WW/hh unitarity= 223.9 GeV | 4-top Lam6=  81.75 GeV
+  Lambda_delta= 300.0 GeV | |dh^4/SM|= 1.87e+00 | WW/hh unitarity= 671.7 GeV | 4-top Lam6= 735.72 GeV
+  Lambda_delta=1000.0 GeV | |dh^4/SM|= 1.51e-02 | WW/hh unitarity=2239.0 GeV | 4-top Lam6=8174.64 GeV
+  Pinning floor (Lambda=   1.0 GeV, delta*=1e-16): u_pin=1.04e+05 J/m^3, E_pin(121 m^3)=1.26e+07 J, tuning E_air/E_pin=1.03e-04
+  Pinning floor (Lambda=   1.0 GeV, delta*=1e-13): u_pin=1.04e+11 J/m^3, E_pin(121 m^3)=1.26e+13 J, tuning E_air/E_pin=1.03e-07
+  Pinning floor (Lambda=1000.0 GeV, delta*=1e-16): u_pin=1.04e+17 J/m^3, E_pin(121 m^3)=1.26e+19 J, tuning E_air/E_pin=1.03e-16
+  Pinning floor (Lambda=1000.0 GeV, delta*=1e-13): u_pin=1.04e+23 J/m^3, E_pin(121 m^3)=1.26e+25 J, tuning E_air/E_pin=1.03e-19
+
+=== [5] Tidal Crossovers, Spin-Echo, Heating Suppression & GW170817 Exact Interval ===
+Earth tidal crossover xi_crit = 1.1414 AU | Moon/Earth: R^2=0.0744, g^2=0.0275
+Hahn echo suppression: 60x (T/tau_c=0.1), 120x (0.05) | 100 kHz heating suppression = 2.533e-12
+GW170817 exact asymmetric speed bound: -3.0e-15 <= (c_T - c)/c <= +7.0e-16
+
+=== [6] Optical-Clock Near-Field Sensitivity (Main Branch) ===
+Optical clock (nu=5e14 Hz) phase shift at delta=3e-16 over 1 s = 0.942 rad
+
+=== [7] Round-3 Audit: Branch B' Energy Budget, R^2 Recalibration & LIGO O3b Exclusion ===
+RETRACTED Nov-26 benchmark (sigma_eps=1.52e-17, f_UV=1.5 Hz):
+  Total scalar energy density: 716.9 rho_c (2w+3=1) to 5.74e+07 rho_c (Cassini) => VIOLATES ENERGY BUDGET!
+  Internal mismatch: calibrated via g^2 term while tau_c=1 s lies in R^2 regime (3.25e5x larger tidal amplitude).
+
+Energy-consistent envelope [ULDM halo + LAGEOS/LLR (u<=rho_DM, 2w+3=1e10)]:
+  sigma_eps_max = 1.55e-20 | max(ASD_1.5Hz / L1_O3b) = 1.02e-05 (<1; SGWB cross-corr needed next)
+  Microscopic qubit p_AD(Earth) = 1.09e-31 (negligible) | Macro BMV p_AD: Earth=1.09e-01, Moon=8.12e-03
+
+Energy-consistent envelope [Massless DR + Cassini (Omega<=1e-5, 2w+3=8e4)]:
+  sigma_eps_max = 5.98e-23 | max(ASD_1.5Hz / L1_O3b) = 3.95e-08 (<1; SGWB cross-corr needed next)
+  Microscopic qubit p_AD(Earth) = 1.63e-36 (negligible) | Macro BMV p_AD: Earth=1.63e-06, Moon=1.21e-07
+
+ALL v2026.12.01 NO-GO, TREE-LEVEL FLANAGAN, PINNING & ENERGY-CONSISTENT BRANCH B' ASSERTIONS PASSED.
+
+==============================================================================
+SCRIPT: verification/verify_planetary_node_bounds.py
+==============================================================================
+=== [1] Thermodynamic, Conduction & Radiometric Observability Ceilings ===
+30 K blackbody flux = 0.04593 W/m^2 -> 100 MW requires 2177.2 km^2 (vs 0.2177 km^2 at 300 K)
+18.1 K passive plate (eps=0.9) flux = 5.47 mW/m^2 -> 10 mW requires 1.83 m^2
+Lunar PSR 100 MW heat pump (30->300 K, 20% Carnot): P_elec = 4.50 GW, 300 K rim radiator = 11.13 km^2
+LRO Diviner 240 m pixel dT=+1 K ceiling: 112.6 W (20 K), 868.0 W (40 K) | +10 kW @ 40 K -> 48.69 K
+Seawater convective flow (1 MW, dT=1 K) = 238.1 kg/s; 10.9 km pressure = 109.6 MPa
+Antarctic zero-melt cap: 3.20-32.04 kW | 100 MW melt = 9.45 Mt/yr (2.28-36.4 cm/yr)
+
+=== [2] Shielding (Exact Complex-Permittivity Skin Depth), Arrhenius & PLOB ===
+Seawater tau_e = 1.77e-10 s | 3.3 GHz loss tangent = 0.27 (<1 -> good-conductor 4.38 mm invalid!)
+  Exact complex-permittivity 3.3 GHz skin depth = 7.30 mm (15 C Debye) to 11.98 mm (static eps=80)
+  76 Hz ELF 4 km atten = 4.34e-121 | PLOB 4 km ocean = 4.70e-70 vs Earth-Moon = 2.51e-06 ebits/mode
+50 m basalt: hadronic exp(-X/160) = 1.93e-41 [total floor: muons + KREEP] | thermal skin = 0.759 m
+Arrhenius diffusion ratio (18 K vs 250 K, Ea=0.35 eV) = 1.15e-91
+
+=== [3] Relativistic Light-Time Stratification & Compact Macro Window ===
+Earth-Moon one-way = 1.282 s (RTT = 2.564 s) | Earth dia = 1.8993 deg | Ar-SP = 3447.8 km
+10^17 g macro DM (Jacobs-Starkman-Lynn 2015): R = 6.20 cm, a_rad(1 AU) = 5.489e-22 m/s^2
+
+=== [4] Generating Pure 3D Zero-Conflict Solar-System Frontier Figure (Decoupled from Branch B') ===
+VERIFIED: Generated assets/solar_system_node_pareto.png (391410 bytes)
+
+ALL v2026.12.01 PLANETARY & METROLOGY CONSISTENCY ASSERTIONS PASSED.
+
+==============================================================================
+SCRIPT: verification/verify_embodied_observer_bounds.py
+==============================================================================
+=== [1] Carnot-Landauer Cryogenic Erasure Invariance (Fellous-Asiani et al. 2021) ===
+20 mK -> 275 K: ideal Carnot = 2.6317e-21 J/bit (= k_B*T_env*ln2), real (eta_C=0.20) = 1.3158e-20 J/bit (5.00x)
+
+=== [2] External Literature Benchmark: Litinski (Quantum 3, 205, 2019) Table 1 ===
+Litinski Table 1 (d=49, p_out=4.5e-20): 2*39.8*49^3 = 9.365e+06 vs reported 9.370e+06 (ratio=0.9995)
+
+=== [3] Three-Stage Decomposition Across 7 Solar-System Environments (v2026.12.01) ===
+Site                                |  C_th(1yr) | C_rev(c=0) | C_UF(c=10) | C_CMOS(1k) | d(c=10) | dS_10(q)
+----------------------------------------------------------------------------------------------------------------
+1a. Lunar PSR (Passive 10 mW)       |  1.822e+27 |  4.401e+21 |  3.301e+19 |  4.356e+17 |    44.3 |    129.7
+1b. Lunar PSR (Diviner +1 K)        |  1.857e+31 |  2.877e+25 |  2.076e+23 |  2.631e+21 |    52.1 |    154.9
+2. East Antarctica (Zero-Melt)      |  4.017e+32 |  5.441e+26 |  3.885e+24 |  4.869e+22 |    54.7 |    163.4
+3. Aristarchus Lava Tube (250 K)    |  4.749e+30 |  7.827e+24 |  5.677e+22 |  7.231e+20 |    50.9 |    151.2
+4. Earth Deep Ocean (Hydrothermal)  |  1.199e+36 |  1.173e+30 |  8.177e+27 |  1.000e+26 |    61.4 |    185.4
+5. Europa Subsurface Ocean*         |  1.208e+38 |  9.937e+31 |  6.848e+29 |  8.279e+27 |    65.3 |    198.2
+6. Enceladus Subsurface Ocean       |  1.208e+33 |  1.561e+27 |  1.111e+25 |  1.387e+23 |    55.6 |    166.4
+7. L4/L5 & Lunar DRO (30 K Wing)    |  1.099e+31 |  1.744e+25 |  1.261e+23 |  1.601e+21 |    51.6 |    153.5
+
+=== [4] Symmetric Decoding Audit (BSV 2014 vs Iyer-Poulin 2015) & Williams (2025) ===
+Symmetric near-threshold test (p_phys=5e-3, SAME c_dec=10 bits/q-cyc): d=199.4->109.3, uplift=6.07x
+  Still 8.42e+08x below ambient Landauer-Carnot floor!
+Williams (STOC 2025) at T=10^18: deterministic classical workspace = 7.73e+09 bits (Bekenstein & quantum width intact).
+
+=== [5] Generating Figure 3: assets/embodied_observer_complexity_bounds.png ===
+VERIFIED: Generated assets/embodied_observer_complexity_bounds.png (235268 bytes)
+
+ALL v2026.12.01 EMBODIED FTQC & EXTERNAL-BENCHMARK ASSERTIONS PASSED.
+
+==============================================================================
+SCRIPT: verification/plot_ligo_o3b_bounds.py
+==============================================================================
+VERIFIED: Generated assets/ligo_o3b_vmad_bounds.png (330648 bytes)
+
+==============================================================================
+SCRIPT: verification/verify_closure_theorems.py
+==============================================================================
+=== [1] 基本常数与真空纠缠刚度 ===
+l_P  = 1.616255e-35 m
+eta0 = 9.570183e+68 m^-2
+K0   = 4.815454e+42 N   (check hbar*c*eta0/(2*pi) = 4.815454e+42 N)
+
+=== [2] Jordan <-> Einstein 共形变换与 eta -> 0+ 离心势垒 (SymPy 验证) ===
+VERIFIED: Jordan <-> Einstein conformal action equivalence (kinetic prefactor 2*omega + 3 > 0; U_E = (eta_0/eta)^2 V_eff)
+
+=== [3] Natário 无散度度规 ADM 欧拉投影恒等式 (SymPy 精确验证) ===
+VERIFIED: u^mu u^nu (nabla_mu nabla_nu eta - g_{mu nu} Box eta) === nabla_3D^2 eta
+
+=== [4] Natário 薄壳 C^2 形状函数外曲率剪切能与 Schwarzschild 无视界上界 ===
+int_0^1 (s'')^2 du = 30/7  => prefactor = (1/6)*(30/7) = 5/7  [geometric integral exact; canonical soft-shell saving EXCLUDED by Dirichlet gradient wall, see verify_nogo_bounds.py]
+R1=10m, dr=1m, vs=300m/s: E_shear(eta0) = 2.164e+35 J (equiv mass 2.408e+18 kg)
+No-horizon upper bound (Planck scale): drho=4.63e+113 J/m^3 => exact Schwarzschild R_max (8*pi) = 5.584e-36 m (earlier conservative 32*pi was 0.5x)
+No-horizon upper bound (Electroweak (100 GeV)^4): drho=2.09e+45 J/m^3 => exact Schwarzschild R_max (8*pi) = 8.323e-02 m (earlier conservative 32*pi was 0.5x)
+No-horizon upper bound (QCD bag (145 MeV)^4): drho=9.22e+33 J/m^3 => exact Schwarzschild R_max (8*pi) = 3.959e+04 m (earlier conservative 32*pi was 0.5x)
+
+=== [5] 保体积球谐形变面积二阶变分与 Rayleigh 导体静电失稳 ===
+l=2: dA/(R0^2 a^2) = 2,  dE_Q/a^2 = -LQ*Q**2/(4*pi*R0)
+l=3: dA/(R0^2 a^2) = 5,  dE_Q/a^2 = -LQ*Q**2/(2*pi*R0)
+l=6: dA/(R0^2 a^2) = 20,  dE_Q/a^2 = -5*LQ*Q**2/(4*pi*R0)
+
+=== [6] 正二十面体 Ih 群顶点球谐求和与 Fibonacci 任意子 Verlinde 维数 ===
+l=1: ||sum_{a=1}^12 Y_{lm}(Omega_a)||_2 = 0.0000000000
+l=2: ||sum_{a=1}^12 Y_{lm}(Omega_a)||_2 = 0.0000000000
+l=3: ||sum_{a=1}^12 Y_{lm}(Omega_a)||_2 = 0.0000000000
+l=4: ||sum_{a=1}^12 Y_{lm}(Omega_a)||_2 = 0.0000000000
+l=5: ||sum_{a=1}^12 Y_{lm}(Omega_a)||_2 = 0.0000000000
+l=6: ||sum_{a=1}^12 Y_{lm}(Omega_a)||_2 = 8.0960713783
+sum_{a=1}^12 Y_6^Ih(Omega_a) = 8.0960713783 == 12*sqrt(143/(100*pi)) = 8.0960713783
+Verlinde exact dim(tau^12): S^2 (g=0) = 89 (6.48 qubits), T^2 (g=1) = 322 (8.33 qubits)
+
+ALL SYMBOLIC AND NUMERICAL CHECKS PASSED.
+
+==============================================================================
+SCRIPT: verification/check_Ih_Y6.py
+==============================================================================
+off 0 s 1 vertex spread 0.90676 0.0
+off 0 s -1 vertex spread 0.0 0.0
+off 0 s 1j vertex spread 0.45338 0.45338
+off 0 s (-0-1j) vertex spread 0.45338 0.45338
+off 0.628 s 1 vertex spread 0.0 0.0
+off 0.628 s -1 vertex spread 0.90676 0.0
+off 0.628 s 1j vertex spread 0.45338 0.45338
+off 0.628 s (-0-1j) vertex spread 0.45338 0.45338
+
+==============================================================================
+SCRIPT: verification/checks_constants_rates.py
+==============================================================================
+lP 1.61625502392855e-35 eta0 9.570182792894672e+68 K0 4.815453886722423e+42 check K=hbar c eta/2pi 4.8154538867224235e+42
+2pi/(hbar c eta0) vs 8piG/c^4 2.0766474428449717e-43 2.0766474428449717e-43
+DSW dS BMV 1e-14kg,100um 1.3469127137552696e-151
+DSW dS 1g,1mm 1.3469127137552697e-125
+DSW dS 1kg,1m 1.3469127137552695e-107
+DSW Rindler a=g (formal) 9.755575897299596e-101
+12 tau anyons sphere dim 89 phi^10 122.99186938124426 log2 6.475733430966398 ln 4.48863636973214
+A_I/A_sphere 1.0645935180531956
+delta eta/eta ~ (lP/a)^2 for a= 1e-10 2.6122803023742773e-50
+delta eta/eta ~ (lP/a)^2 for a= 1e-15 2.612280302374277e-40
+delta eta/eta ~ (lP/a)^2 for a= 1e-19 2.612280302374278e-32
+VZ dL ~ sqrt(lP L) 1.0 4.0202674338015744e-18
+VZ dL ~ sqrt(lP L) 4000.0 2.542640378762636e-16
+m g d/hbar [rad/s per unit eps] 9.292871136911866e+16
+Gamma_AD white (pref^2 * S/2) 431787269836.2481
+H0 per yr 6.943199999999999e-11 LLR 1e-13/yr in H0 units 0.0014402580942504898
+n=1 split ratio 2^(-1/3) 0.7937005259840998
+T_GH 2.6744574366554683e-30
+BB exponent ~ Mc^2/kT for 1kg 2.434010417032317e+69
+S_dS ~ pi c^2/(G hbar H^2)...  2.2331924001710845e+122
+TCC T<= 1997.2772796637832 Gyr
+

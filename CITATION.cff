@@ -1,21 +1,20 @@
 cff-version: 1.2.0
 message: "If you use these verification suites or cite the VMAD audited research dossier, please cite it using the metadata below."
 type: software
-title: "VMAD Consistency Suite: Rigidity No-Go Bounds, Solar-System Node Trade-Off Projection, Conformal Closure & LIGO O3b Spectral Exclusion"
-abstract: "Executable Python/SymPy/SciPy numerical and symbolic consistency suites, LIGO O3b full-band spectral exclusion plot, Solar-System 4D physical information-node trade-off projection, and audited theoretical dossier for the VMAD (Vacuum Metastability & Anomalous Decoherence) foundational physics programme."
-version: "2026.11.26"
-date-released: "2026-11-26"
-doi: "10.5281/zenodo.24553243"
+title: "VMAD Verification Suite: Local Spacetime No-Go Bounds, Embodied FTQC Three-Stage Resource Limits, Solar-System Frontier & Energy-Consistent Scalar-Noise Exclusion"
+abstract: "Executable Python/SymPy/SciPy numerical and symbolic verification suites, embodied fault-tolerant quantum computation resource bounds (Litinski Table-1 O(d^3) + Carnot-Landauer cooling), decoupled pure-physics Solar-System frontier, joint LIGO O3b / cosmological energy-budget exclusion plot, and 3-round audited theoretical dossier for the VMAD foundational physics programme."
+version: "2026.12.01"
+date-released: "2026-12-01"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24553243"
-    description: "Zenodo archive for Software Release v2026.11.26"
-  - type: doi
     value: "10.5281/zenodo.24553242"
-    description: "Zenodo Concept DOI (all versions) for the VMAD Consistency Suite"
+    description: "Zenodo Concept DOI (all versions) for the VMAD Verification Suite"
+  - type: doi
+    value: "10.5281/zenodo.24553243"
+    description: "Archived Zenodo Software Release v2026.11.26 baseline"
   - type: doi
     value: "10.5281/zenodo.24553100"
-    description: "Companion Working Paper DOI (VMAD_Research_Statement_2026-11-26.pdf)"
+    description: "Archived Zenodo Working Paper baseline (2026.11.26)"
 authors:
   - family-names: "Li"
     given-names: "Xiaoyi"
@@ -24,8 +23,8 @@ repository-code: "https://github.com/xyl369/vmad-research"
 url: "https://xyl369.github.io/vmad-research/"
 license: "MIT"
 keywords:
-  - "emergent spacetime"
+  - "fault-tolerant quantum computation"
+  - "information thermodynamics"
   - "scalar-tensor gravity"
   - "gravitational decoherence"
-  - "information thermodynamics"
   - "symbolic verification"

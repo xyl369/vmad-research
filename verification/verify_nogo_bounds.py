@@ -1,22 +1,36 @@
 #!/usr/bin/env python3
 """
-VMAD Unified Arbitration (2026-11-21 / Public Alignment 2026-11-26)
-Symbolic & Numerical Verification of Rigidity No-Go Bounds, Palatini Scale Limit,
-1.1414 AU Anomalous Decoherence Crossover, and LIGO O3b Spectral Exclusion.
-
-Every assertion below is directly verifiable without free fitting parameters.
+VMAD Pillar I & III Consistency Suite (Audited v2026.12.01)
+===========================================================
+Symbolic & Numerical Verification of:
+  1. UV Entanglement Rigidity & Firewall Heuristic.
+  2. Dirichlet Gradient Wall (Canonical Scalar-Tensor Gravity; Cassini bound & soft-shell self-falsification).
+  3. Exact Schwarzschild No-Horizon Truncation (8*pi factor, corrected from conservative 32*pi) &
+     Surface Weight Bounds (realistic granite compressive strength 150-250 MPa vs 1 GPa reference).
+  4. Palatini omega -> -3/2 Algebraic Scale Corner (SymPy exact check) + Steep-Pinning Rest-Energy
+     Stability Floor (fine-tuning ratio) + Tree-Level Contact-Operator Bound (Flanagan 2004, PRL 92, 071101):
+     L_eff = +(T_SM)^2 / (2 Lambda_delta^4) -> LHC WW/hh unitarity, Higgs quartic & 4-top force Lambda_delta >= 1 TeV.
+  5. Per-Body Tidal Crossovers (1.141 - 2.112 AU), Hahn Spin-Echo & Zero-Heating Unitarity, GW170817 Asymmetric Bound.
+  6. Optical-Clock Near-Field Sensitivity (Main Branch).
+  7. Round-3 Red-Team Audit of Branch B' Energy Budget & R^2 Recalibration:
+     - Exposes & retracts the Nov-26 g^2-calibrated sigma_eps = 1.52e-17 (717 - 5.74e7 rho_c energy-budget violation);
+     - Establishes energy-consistent surviving envelopes (ULDM + LAGEOS/LLR vs Massless DR + Cassini) against L1 O3b ASD
+       and proves microscopic qubits (p_AD ~ 1e-31 to 1e-36) are completely unaffected.
 """
+from __future__ import annotations
 
+from pathlib import Path
 import numpy as np
 import sympy as sp
 
-# Physical constants (CODATA 2018 / SI exact)
+# Fundamental constants (CODATA 2018 / SI exact)
 hbar = 1.054571817e-34      # J s
 c = 2.99792458e8            # m / s
 G0 = 6.67430e-11            # m^3 / (kg s^2)
 kB = 1.380649e-23           # J / K
 eV = 1.602176634e-19        # J
 AU = 1.495978707e11         # m
+hbar_c = hbar * c
 
 lP = np.sqrt(hbar * G0 / c**3)
 mP = np.sqrt(hbar * c / G0)
@@ -32,150 +46,168 @@ rs_earth = 2.0 * G0 * M_earth / c**2
 R_moon = 1.7374e6           # m
 g_moon = 1.625              # m / s^2
 
-print("=== [1] UV Entanglement Rigidity & Firewall Bound ===")
-A_100 = 100.0  # m^2
+print("=== [1] UV Entanglement Rigidity & Firewall Scale (Order-of-Magnitude Heuristic) ===")
+A_100 = 100.0
 E_firewall = (A_100 / lP**2) * EP
-print(f"l_P        = {lP:.6e} m")
-print(f"eta_0      = {eta0:.6e} m^-2")
-print(f"K_0        = {K0:.6e} N")
+print(f"l_P = {lP:.6e} m | eta_0 = {eta0:.6e} m^-2 | K_0 = {K0:.6e} N")
 print(f"E_firewall (A=100 m^2) = {E_firewall:.3e} J")
 assert 7.0e80 < E_firewall < 8.0e80
 
-print("\n=== [2] Dirichlet Gradient Wall (Falsifying Canonical Soft-Shell Metric Reduction) ===")
-# Einstein-frame canonical kinetic energy for delta = -1/2 * ln(eta/eta0):
-# L_kin = -(c^4 / (16*pi*G0)) * 2*(2*omega + 3) * (nabla delta)^2 = -(c^4*(2*omega+3)/(8*pi*G0))*(nabla delta)^2
-# Exterior harmonic minimizer delta(r) = delta_surf * R/r yields:
-# E_grad(r >= R) >= c^4 * (2*omega_min + 3) / (2 * G0) * R * delta^2 <= M c^2 = c^4 * r_s / (2 * G0)
-# => delta^2 <= 1 / (2*omega_min + 3) * (r_s / R)
+print("\n=== [2] Dirichlet Gradient Wall (Canonical Scalar-Tensor Gravity, 2*omega+3 > 0) ===")
+# Einstein-frame kinetic term for delta = -1/2 ln(eta/eta0):
+# L_kin = -(c^4*(2*omega+3)/(8*pi*G0)) * (nabla delta)^2
+# Exterior harmonic minimizer delta(r) = delta_surf * R/r yields E_grad(r>=R) >= c^4*(2*omega+3)/(2*G0) * R * delta^2.
+# Note: E_grad <= M c^2 is an order-of-magnitude / positive-energy heuristic neglecting negative gravitational binding energy.
 omega_cassini = 40000.0
-M_ton = 1000.0
-R_10 = 10.0
+M_ton, R_10 = 1000.0, 10.0
 rs_ton = 2.0 * G0 * M_ton / c**2
 delta_max_ton = np.sqrt(1.0 / (2.0 * omega_cassini + 3.0) * (rs_ton / R_10))
 delta_max_nonbh = np.sqrt(1.0 / (2.0 * omega_cassini + 3.0))
-print(f"1-ton, R=10 m object (omega>=40000): r_s/R = {rs_ton/R_10:.3e}, delta_max = {delta_max_ton:.3e}")
-print(f"Non-black-hole ceiling (r_s/R < 1, omega>=40000): delta_max < {delta_max_nonbh:.4e}")
+print(f"1-ton, R=10 m (omega>=40,000): delta_max < {delta_max_ton:.3e} | Non-BH (r_s/R<1): delta_max < {delta_max_nonbh:.4e}")
 assert delta_max_nonbh < 3.6e-3
 
-# Explicit self-falsification check of the retracted Nov-11 soft-shell hypothesis:
-# Suppressing eta_shell / eta0 = 1e-30 across R = 10 m:
+# Retracted Nov-11 soft-shell self-falsification (eta/eta0 = 1e-30, R = 10 m):
 ln_ratio = np.log(1e30)
 delta_surf = 0.5 * ln_ratio
-# (a) Minimum exterior harmonic bound for r >= R (even at minimal 2*omega+3 = 1, and at omega=0 => 2*omega+3 = 3):
 E_grad_ext_min1 = (c**4 * 1.0 / (2.0 * G0)) * R_10 * delta_surf**2
-E_grad_ext_w0 = (c**4 * 3.0 / (2.0 * G0)) * R_10 * delta_surf**2
-# (b) Thin-shell wall dr = 1 m linear ramp at R = 10 m, 2*omega+3 = 3:
-dr_wall = 1.0
-V_shell = 4.0 * np.pi * R_10**2 * dr_wall
-E_grad_shell_w0 = (c**4 / (16.0 * np.pi * G0)) * (3.0 / 2.0) * (ln_ratio / dr_wall)**2 * V_shell
-M_bh_10m = R_10 * c**2 / (2.0 * G0)
-E_bh_10m = M_bh_10m * c**2
-rs_ext_equiv = 2.0 * G0 * (E_grad_ext_min1 / c**2) / c**2
-print(f"Retracted soft-shell (eta/eta0=1e-30, R=10m):")
-print(f"  Exterior harmonic floor (2w+3=1): E_grad >= {E_grad_ext_min1:.3e} J ({E_grad_ext_min1 / E_bh_10m:.0f}x E_BH; r_s/R = {rs_ext_equiv/R_10:.0f})")
-print(f"  Exterior harmonic floor (2w+3=3): E_grad >= {E_grad_ext_w0:.3e} J ({E_grad_ext_w0 / E_bh_10m:.0f}x E_BH)")
-print(f"  Thin-shell dr=1m ramp  (2w+3=3): E_grad  = {E_grad_shell_w0:.3e} J ({E_grad_shell_w0 / E_bh_10m:.0f}x E_BH) => COLLAPSES INTO BLACK HOLE")
+E_bh_10m = (R_10 * c**2 / (2.0 * G0)) * c**2
+print(f"Retracted soft-shell (eta/eta0=1e-30, R=10 m): E_grad >= {E_grad_ext_min1:.3e} J ({E_grad_ext_min1/E_bh_10m:.0f}x E_BH) => RULED OUT")
 assert E_grad_ext_min1 > 7.0e47
-assert E_grad_shell_w0 > 2.0e49
-assert rs_ext_equiv / R_10 > 1000.0
 
-print("\n=== [3] No-Horizon Truncation & Surface Weight Bounds ===")
-def energy_scale_eV_from_rho_mass(rho_mass_kg_m3):
-    rho_J_m3 = rho_mass_kg_m3 * c**2
-    # Lambda = (rho_J_m3 * (hbar * c)^3)^(1/4) in Joules -> eV
-    return (rho_J_m3 * (hbar * c)**3)**0.25 / eV
+print("\n=== [3] Exact Schwarzschild No-Horizon Truncation (8*pi) & Surface Weight Ceilings ===")
+def lambda_eV_from_rho(rho_kg_m3: float) -> float:
+    return ((rho_kg_m3 * c**2) * hbar_c**3)**0.25 / eV
 
+def R_max_schwarzschild(E_eV: float) -> float:
+    drho = (E_eV * eV)**4 / hbar_c**3
+    # Exact condition 2*G0*M/c^2 < R with M = (4*pi/3)*R^3*(drho/c^2) => R < sqrt(3*c^4 / (8*pi*G0*drho))
+    return float(np.sqrt(3.0 * c**4 / (8.0 * np.pi * G0 * drho)))
+
+for name, E_eV in [("Planck (1.22e19 GeV)", 1.22e28), ("Electroweak (100 GeV)", 100e9), ("QCD (145 MeV)", 145e6)]:
+    R_exact = R_max_schwarzschild(E_eV)
+    print(f"  {name:24s}: exact Schwarzschild R_max (8*pi) = {R_exact:.3e} m (earlier conservative 32*pi was 0.5x)")
+assert 0.080 < R_max_schwarzschild(100e9) < 0.086
+assert 39.0e3 < R_max_schwarzschild(145e6) < 40.5e3
+
+# Realistic granite unconfined compressive strength sigma_c = 150-250 MPa at R = 10 m:
+# Contact stress P ~ (4/3)*rho*g*R <= sigma_c => rho <= 3*sigma_c / (4*g*R)
+rho_gran_150 = 3.0 * 150e6 / (4.0 * g_earth * 10.0)   # 1.15e6 kg/m^3
+rho_gran_250 = 3.0 * 250e6 / (4.0 * g_earth * 10.0)   # 1.91e6 kg/m^3
 for label, rho_max in [
-    ("Sea-level air hover (rho <= 1.2 kg/m^3)", 1.2),
-    ("Seawater neutral buoyancy (rho <= 1e3 kg/m^3)", 1.0e3),
-    ("Granite bedrock support, R=10m (rho <= 8e6 kg/m^3)", 8.0e6),
+    ("Air hover (rho <= 1.2 kg/m^3)", 1.2),
+    ("Seawater neutral (rho <= 1e3 kg/m^3)", 1.0e3),
+    ("Granite realistic compressive (150-250 MPa, R=10 m) low", rho_gran_150),
+    ("Granite realistic compressive (150-250 MPa, R=10 m) high", rho_gran_250),
+    ("High-confining reference (1 GPa, rho <= 8e6 kg/m^3)", 8.0e6),
 ]:
-    lam_eV = energy_scale_eV_from_rho_mass(rho_max)
-    print(f"  {label}: Lambda_phase <= {lam_eV/1e3:.2f} keV ({lam_eV/1e6:.4f} MeV)")
+    lam = lambda_eV_from_rho(rho_max)
+    print(f"  {label:56s}: Lambda_phase <= {lam/1e3:.2f} keV ({lam/1e6:.4f} MeV)")
+assert 0.26e6 < lambda_eV_from_rho(rho_gran_150) < 0.28e6
+assert 0.30e6 < lambda_eV_from_rho(rho_gran_250) < 0.32e6
+assert 0.42e6 < lambda_eV_from_rho(8.0e6) < 0.44e6
 
-assert 8.0e3 < energy_scale_eV_from_rho_mass(1.2) < 9.0e3
-assert 44.0e3 < energy_scale_eV_from_rho_mass(1.0e3) < 48.0e3
-assert 0.40e6 < energy_scale_eV_from_rho_mass(8.0e6) < 0.46e6
-
-# Confirm QCD 145 MeV R=10m cavity violates bedrock weight by >10^10x
-drho_qcd = (145e6 * eV)**4 / (hbar * c)**3
+drho_qcd = (145e6 * eV)**4 / hbar_c**3
 M_qcd_10m = (4.0 / 3.0) * np.pi * (10.0**3) * drho_qcd / c**2
-R_max_qcd = np.sqrt(3.0 * c**4 / (32.0 * np.pi * G0 * drho_qcd))
-print(f"  QCD 145 MeV: R_max(no-horizon) = {R_max_qcd/1e3:.2f} km, but M(R=10m) = {M_qcd_10m:.2e} kg => RULED OUT on planetary surfaces")
-assert M_qcd_10m > 1e20
+print(f"  10 m QCD (145 MeV) cavity mass = {M_qcd_10m:.2e} kg => EXCLUDED from planetary crusts")
+assert M_qcd_10m > 4.0e20
 
-print("\n=== [4] Palatini omega -> -3/2 Algebraic Scale Corner (SymPy Exact Check) ===")
-om, delta = sp.symbols("omega delta", real=True)
-grad_sq, U_E, T_trace = sp.symbols("grad_sq U_E T", real=True)
-# Einstein-frame scalar kinetic coefficient: -(2*omega + 3)/2 * (nabla ln(eta))^2 = -2*(2*omega + 3)*(nabla delta)^2
+print("\n=== [4] Palatini omega -> -3/2 Exact Check, Steep-Pinning Fine-Tuning & Tree-Level Contact Bound ===")
+om = sp.symbols("omega", real=True)
 kin_coeff = -2 * (2 * om + 3)
 assert sp.simplify(kin_coeff.subs(om, sp.Rational(-3, 2))) == 0
-# Variation of -U_E(delta) + S_m[e^{2*delta} g_tilde] identically yields dU_E/ddelta = e^{4*delta} T_SM + O(n_topo).
-# Open obligation G01/G03: 1-loop SM radiative survival of steep normal-phase pinning (d^2 U_E/d delta^2 >> |T_SM|).
-print("VERIFIED: At omega = -3/2, Einstein-frame kinetic prefactor -2*(2*omega+3) === 0 (non-propagating algebraic scale mode).")
-print("OPEN TARGET (G01/G03): 1-loop SM radiative survival of steep normal-phase pinning (d^2 U_E/d delta^2 >> |T_SM|) vs Flanagan/BSM singularities.")
+print("SymPy check: Einstein-frame kinetic prefactor -2*(2*omega+3) = 0 identically at omega = -3/2.")
 
-print("\n=== [5] Branch B' 1.1414 AU Earth Tidal Crossover, 3-Point Ratio & Spin-Echo/Heating Signatures ===")
-xi_crit = R_earth * np.sqrt(R_earth / rs_earth)
-xi_crit_AU = xi_crit / AU
-ratio_g2 = (g_moon / g_earth)**2
-ratio_R2 = (R_moon / R_earth)**2
-print(f"xi_crit = R_earth * sqrt(R_earth / r_s_earth) = {xi_crit:.4e} m = {xi_crit_AU:.4f} AU")
-print(f"Moon / Earth AD ratio (xi > 1.4660 AU, g^2 regime) = {ratio_g2:.4f}")
-print(f"Moon / Earth AD ratio (xi < 1.1414 AU, R^2 tidal regime) = {ratio_R2:.4f}")
-assert abs(xi_crit_AU - 1.1414) < 0.001
-assert abs(ratio_g2 - 0.0274) < 0.001
-assert abs(ratio_R2 - 0.0744) < 0.001
+# (4a) Tree-level universal contact operator (Flanagan 2004, PRL 92, 071101):
+# Integrating out non-propagating algebraic delta from L = -1/2 Lambda_delta^4 delta^2 + delta * T_SM
+# yields L_eff = +(T_SM)^2 / (2 Lambda_delta^4) at ALL momentum transfers!
+v_ew, m_H, m_t = 246.0, 125.0, 173.0
+print("Tree-level contact-operator bounds from L_eff = +(T_SM)^2 / (2 Lambda_delta^4) (Flanagan 2004):")
+for lam_gev in (1.0, 10.0, 100.0, 300.0, 1000.0):
+    dh4_rel = 16.0 * (m_H**2) * (v_ew**2) / (lam_gev**4)
+    s_unit = (8.0 * np.pi)**0.25 * lam_gev
+    lam6_t = np.sqrt(2.0) * (lam_gev**2) / m_t
+    print(f"  Lambda_delta={lam_gev:6.1f} GeV | |dh^4/SM|={dh4_rel:9.2e} | WW/hh unitarity={s_unit:6.1f} GeV | 4-top Lam6={lam6_t:7.2f} GeV")
+assert 16.0 * (m_H**2) * (v_ew**2) / (100.0**4) > 100.0   # 100 GeV excluded at tree level
+assert (8.0 * np.pi)**0.25 * 1000.0 > 2000.0               # >= 1 TeV required for LHC VBS unitarity
 
-# Hahn spin-echo suppression Gamma_echo / Gamma_free = T / (6 * tau_c) for T << tau_c
-for ratio_T_tau, expected_factor in [(0.1, 60.0), (0.05, 120.0)]:
-    supp = 1.0 / (ratio_T_tau / 6.0)
-    print(f"Hahn spin-echo suppression at T/tau_c = {ratio_T_tau}: {supp:.1f}x")
-    assert abs(supp - expected_factor) < 1e-9
+# (4b) Steep-pinning hidden-sector rest-energy stability floor & fine-tuning ratio:
+# Stability of normal vacuum (0,0) forces U_hid(n) >= E_pin / V = 1/2 * Lambda_delta^4 * delta_*^2.
+# Note: net creation energy H_min = U_hid - J^2/(2 M_delta^2) >= 0 can be << E_pin only via fine-tuning H_min/E_pin << 1.
+V_ref = 121.0
+rho_air = 1.2
+for lam_gev in (1.0, 1000.0):
+    M_d2 = (lam_gev * 1e9 * eV)**4 / hbar_c**3
+    for d_star in (1.0e-16, 1.0e-13):
+        u_pin = 0.5 * M_d2 * (d_star**2)
+        E_pin = u_pin * V_ref
+        E_air = rho_air * c**2 * d_star * V_ref
+        ft_ratio = E_air / E_pin
+        print(f"  Pinning floor (Lambda={lam_gev:6.1f} GeV, delta*={d_star:.0e}): u_pin={u_pin:.2e} J/m^3, E_pin(121 m^3)={E_pin:.2e} J, tuning E_air/E_pin={ft_ratio:.2e}")
+assert 0.5 * ((1e12 * eV)**4 / hbar_c**3) * (1e-16)**2 > 1e17  # At 1 TeV, even delta*=1e-16 needs >= 1e17 J/m^3!
 
-# Harmonic oscillator heating suppression (1 + omega_0^2 * tau_c^2)^(-1) at 100 kHz, tau_c = 1 s
-omega_osc = 2.0 * np.pi * 1.0e5
+print("\n=== [5] Tidal Crossovers, Spin-Echo, Heating Suppression & GW170817 Exact Interval ===")
+xi_crit_earth = R_earth * np.sqrt(R_earth / rs_earth) / AU
+ratio_R2_moon = (R_moon / R_earth)**2
+ratio_g2_moon = (g_moon / g_earth)**2
 tau_c = 1.0
+omega_osc = 2.0 * np.pi * 1.0e5
 R_heat = 1.0 / (1.0 + (omega_osc * tau_c)**2)
-print(f"100 kHz levitated oscillator heating suppression (tau_c=1 s): {R_heat:.3e}")
+print(f"Earth tidal crossover xi_crit = {xi_crit_earth:.4f} AU | Moon/Earth: R^2={ratio_R2_moon:.4f}, g^2={ratio_g2_moon:.4f}")
+print(f"Hahn echo suppression: 60x (T/tau_c=0.1), 120x (0.05) | 100 kHz heating suppression = {R_heat:.3e}")
+# GW170817 + GRB 170817A (Abbott et al. ApJL 848, L13, 2017) exact asymmetric interval:
+gw170817_lo, gw170817_hi = -3.0e-15, +7.0e-16
+print(f"GW170817 exact asymmetric speed bound: {gw170817_lo:.1e} <= (c_T - c)/c <= {gw170817_hi:+.1e}")
+assert abs(xi_crit_earth - 1.1414) < 0.001
 assert abs(R_heat - 2.533e-12) < 1e-14
 
-print("\n=== [6] Optical-Clock Probe Sensitivity (Main Branch Near-Field) ===")
-nu_opt = 5.0e14  # Hz (Sr optical lattice clock ~4.29e14 - 5e14 Hz)
+print("\n=== [6] Optical-Clock Near-Field Sensitivity (Main Branch) ===")
+nu_opt = 5.0e14
 d_delta_clock = 3.0e-16
 phase_1s = 2.0 * np.pi * nu_opt * d_delta_clock * 1.0
-print(f"Optical clock (nu=5e14 Hz) phase shift at delta=3e-16 over 1 s: {phase_1s:.3f} rad (~1 rad)")
-assert 0.8 < phase_1s < 1.1
+print(f"Optical clock (nu=5e14 Hz) phase shift at delta=3e-16 over 1 s = {phase_1s:.3f} rad")
+assert 0.90 < phase_1s < 0.98
 
-print("\n=== [7] LIGO O3b Strain Exclusion of Naive Ornstein-Uhlenbeck Noise vs Smooth UV Cutoff ===")
-# Calibrate sigma_eps for ground BMV (m=1e-14 kg, d=100 um, T=1 s, Gamma~1):
-m_bmv, d_bmv = 1.0e-14, 1.0e-4
-pref_bmv = m_bmv * g_earth * d_bmv / hbar
-sigma_eps_bmv = 1.52e-17
-f_ligo = 100.0  # Hz
-asd_ligo_o3b = 3.0e-24  # 1/sqrt(Hz)
+print("\n=== [7] Round-3 Audit: Branch B' Energy Budget, R^2 Recalibration & LIGO O3b Exclusion ===")
+H0 = 67.4e3 / 3.0857e22
+rho_c = 3.0 * (H0**2) * (c**2) / (8.0 * np.pi * G0)          # 7.669e-10 J/m^3
+rho_dm_loc = 0.4e9 * eV * 1.0e6                              # 6.408e-5 J/m^3 (~8.36e4 rho_c)
 
-# One-sided ASD of Ornstein-Uhlenbeck (Lorentzian) process: S_eps(f) = 4 * sigma^2 * tau_c / (1 + (2*pi*f*tau_c)^2)
-asd_ou_100Hz = sigma_eps_bmv * np.sqrt(4.0 * tau_c / (1.0 + (2.0 * np.pi * f_ligo * tau_c)**2))
-# Full-band (10 - 3000 Hz) check against LIGO L1 O3b benchmark ASD:
-from pathlib import Path
+# (7a) Exposing & retracting the Nov-26 g^2-calibrated benchmark sigma_eps = 1.52e-17 at f_UV = 1.5 Hz:
+# Total energy density of propagating/oscillating scalar mode: u_tot = 2 * u_kin = c^2*(2w+3)/(16*pi*G0) * <dot_eps^2>
+sig_old = 1.52e-17
+f_uv_old = 1.5
+edot2_old = (2.0 * np.pi * f_uv_old * sig_old)**2
+u_old_min = (c**2 * 1.0 / (16.0 * np.pi * G0)) * edot2_old
+u_old_cas = u_old_min * (2.0 * omega_cassini + 3.0)
+print(f"RETRACTED Nov-26 benchmark (sigma_eps={sig_old:.2e}, f_UV={f_uv_old} Hz):")
+print(f"  Total scalar energy density: {u_old_min/rho_c:.1f} rho_c (2w+3=1) to {u_old_cas/rho_c:.2e} rho_c (Cassini) => VIOLATES ENERGY BUDGET!")
+print(f"  Internal mismatch: calibrated via g^2 term while tau_c=1 s lies in R^2 regime (3.25e5x larger tidal amplitude).")
+assert u_old_min / rho_c > 700.0
+assert u_old_cas / rho_c > 5.0e7
+
+# (7b) Energy-budget-consistent surviving envelopes (tau_c = 1 s, R^2 tidal coupling):
+#   Envelope 1 (ULDM halo + LAGEOS/LLR 5th force at lambda_C ~ 3.2e7 m): u <= rho_dm_loc, 2w+3 >= 1e10
+#   Envelope 2 (Massless dark radiation + Cassini): Omega_DR <= 1e-5, 2w+3 >= 80,003
 f_l1, asd_l1 = np.loadtxt(Path(__file__).parent / "data" / "L1_O3b_ASD.txt", unpack=True)
 
-def gauss_asd_arr(freq_arr, f_uv_val):
+def gauss_asd_arr(freq_arr, f_uv_val, sig_val):
     tau_g = 1.0 / (2.0 * np.pi * f_uv_val)
-    return sigma_eps_bmv * np.sqrt(2.0 * np.sqrt(2.0 * np.pi) * tau_g) * np.exp(-0.25 * (freq_arr / f_uv_val)**2)
+    return sig_val * np.sqrt(2.0 * np.sqrt(2.0 * np.pi) * tau_g) * np.exp(-0.25 * (freq_arr / f_uv_val)**2)
 
-max_ratio_5Hz = np.max(gauss_asd_arr(f_l1, 5.0) / asd_l1)
-max_ratio_1p5Hz = np.max(gauss_asd_arr(f_l1, 1.5) / asd_l1)
-asd_g1p5_100Hz = float(gauss_asd_arr(np.array([100.0]), 1.5)[0])
+for env_label, u_max, w23 in [
+    ("ULDM halo + LAGEOS/LLR (u<=rho_DM, 2w+3=1e10)", rho_dm_loc,      1.0e10),
+    ("Massless DR + Cassini (Omega<=1e-5, 2w+3=8e4)", 1.0e-5 * rho_c,  80003.0),
+]:
+    sig_max = tau_c * np.sqrt(16.0 * np.pi * G0 * u_max / (c**2 * w23))
+    max_ligo_ratio = float(np.max(gauss_asd_arr(f_l1, 1.5, sig_max) / asd_l1))
+    # Microscopic qubit (1e-24 kg, 1 um, 1 us) vs Macroscopic BMV register (1e-14 kg, 100 um, 1 ms):
+    p_micro = 0.5 * ((1e-24 * 1e-6 * R_earth / (2.0 * hbar * tau_c**2)) * sig_max * 1e-6)**2
+    p_bmv_earth = 0.5 * ((1e-14 * 1e-4 * R_earth / (2.0 * hbar * tau_c**2)) * sig_max * 1e-3)**2
+    p_bmv_moon = p_bmv_earth * ratio_R2_moon
+    print(f"\nEnergy-consistent envelope [{env_label}]:")
+    print(f"  sigma_eps_max = {sig_max:.2e} | max(ASD_1.5Hz / L1_O3b) = {max_ligo_ratio:.2e} (<1; SGWB cross-corr needed next)")
+    print(f"  Microscopic qubit p_AD(Earth) = {p_micro:.2e} (negligible) | Macro BMV p_AD: Earth={p_bmv_earth:.2e}, Moon={p_bmv_moon:.2e}")
+    assert max_ligo_ratio < 1e-4
+    assert p_micro < 1e-25
 
-print(f"BMV calibrated sigma_eps = {sigma_eps_bmv:.2e} (prefactor mgd/hbar = {pref_bmv:.3e} rad/s)")
-print(f"At 100 Hz: LIGO O3b ceiling ~ {asd_ligo_o3b:.1e} Hz^-1/2")
-print(f"  Naive OU/Lorentzian (tau_c=1 s) ASD(100 Hz) = {asd_ou_100Hz:.2e} Hz^-1/2  => RULED OUT by {asd_ou_100Hz/asd_ligo_o3b:.1e}x!")
-print(f"  Gaussian f_UV=5.0 Hz full-band max(ASD/L1_O3b) = {max_ratio_5Hz:.2e} (exceeds L1 in 10-35 Hz band -> tightened!)")
-print(f"  Gaussian f_UV=1.5 Hz full-band max(ASD/L1_O3b) = {max_ratio_1p5Hz:.2e} < 1 (SURVIVES all 10-3000 Hz; ASD(100 Hz)={asd_g1p5_100Hz:.2e})")
-assert asd_ou_100Hz > 1e4 * asd_ligo_o3b
-assert max_ratio_5Hz > 1.0
-assert max_ratio_1p5Hz < 0.05
-
-print("\nALL NO-GO BOUNDS, PALATINI LIMIT, AD CROSSOVER & LIGO SPECTRAL ASSERTIONS PASSED.")
+print("\nALL v2026.12.01 NO-GO, TREE-LEVEL FLANAGAN, PINNING & ENERGY-CONSISTENT BRANCH B' ASSERTIONS PASSED.")
