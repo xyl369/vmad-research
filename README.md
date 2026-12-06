@@ -10,6 +10,10 @@
 **Active Edition:** `v2026.12.01` (1 December 2026 · Round-3 Adversarial Red-Team & Embodied FTQC Upgrade)  
 **Archived Zenodo Baseline (`v2026.11.26`):** Working Paper [`10.5281/zenodo.24553100`](https://doi.org/10.5281/zenodo.24553100) *(concept `10.5281/zenodo.24553099`)* · Software [`10.5281/zenodo.24553243`](https://doi.org/10.5281/zenodo.24553243) *(concept `10.5281/zenodo.24553242`)* — *next Zenodo DOI reserved for standalone `quant-ph` Paper #1 preprint.*
 
+### Latest Standalone QEC/FTQC Outputs (`2026-12-06`)
+- **Surface-Code Burst Decoding (`v1.3.0`, primary):** *Soft-Halo and Bayesian-Marginalized Decoding of Spatiotemporally Correlated Error Bursts under Imperfect Localization in Rotated Surface Codes* — 8.01M circuit-level Stim trajectories (30.4M PyMatching evaluations, $d = 5$–$15$), Willow/Kurilovich-calibrated $Z$-biased phase bursts, bounded sliding-window updates, quiet-round false alarms, `6/6 pytest` ([GitHub](https://github.com/xyl369/surface-code-burst-decoding) · [DOI: `10.5281/zenodo.24884881`](https://doi.org/10.5281/zenodo.24884881); *submitted for double-anonymous peer review, awaiting initial editorial check*).
+- **Superconducting FTQC Resource Bounds (`v2.2.0`, companion):** *Internal Background Limits, Modular Erasure Overhead, and Cryogenic Power Trade-offs in Superconducting Fault-Tolerant Quantum Computation* — radiation/PCB/mechanical burst benchmarks, stabilizer-valid outer erasure codes, 5-stage cryogenic heat loads, `<15 s` offline reproduction, `7/7 pytest` ([GitHub](https://github.com/xyl369/embodied-ftqc-bounds) · [DOI: `10.5281/zenodo.24885016`](https://doi.org/10.5281/zenodo.24885016)).
+
 ---
 
 ## Overview
