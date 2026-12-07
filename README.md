@@ -44,7 +44,7 @@ Consolidated under a single primary background (**W2: $\Lambda>0$ de Sitter / cl
 
 | Path | Description |
 | :--- | :--- |
-| [`VMAD_Research_Statement_2026-12-01.pdf`](VMAD_Research_Statement_2026-12-01.pdf) | Exact 4-page English submission statement & 6-month Google `Stim` / EFT / SGWB plan |
+| [`VMAD_Research_Statement_2026-12-01.pdf`](VMAD_Research_Statement_2026-12-01.pdf) | Exact 4-page English submission statement & 6-month `Stim` / EFT / SGWB plan |
 | [`index.html`](index.html) / [`research-statement.html`](research-statement.html) | Bilingual (EN/ZH) overview portal & research statement |
 | [`unified-synthesis.html`](unified-synthesis.html) | Single-background `W2` 3-tier architecture, Flanagan bound, embodied FTQC equations & `R1–R6` |
 | [`evolution-and-audit.html`](evolution-and-audit.html) | Chronological evolution (`15 Oct – 1 Dec 2026`), 3-round red-team retraction ledger, honest `G01–G24` (`3 closed / 11 active / 10 open`) & dated GitHub snapshots |
