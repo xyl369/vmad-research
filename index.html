@@ -1,255 +1,295 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" data-language="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>VMAD (v2026.12.01) | Local Spacetime No-Go, Embodied FTQC Bounds &amp; Scalar-Noise Exclusion — Xiaoyi Li</title>
-  <meta name="description" content="Independent foundational physics and quantum-information research by Xiaoyi Li (VMAD v2026.12.01): local spacetime uncontrollability No-Go bounds, standard-physics embodied FTQC three-stage thermodynamic limits, energy-consistent scalar-noise exclusion, and a 3-round self-verification log." />
-  <style>
-:root {
-  --ink: #1e293b;
-  --muted: #475569;
-  --line: #dbe3ec;
-  --accent: #1d4e78;
-  --accent-soft: #eef4fa;
-  --soft: #f8fafc;
-}
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  background: #ffffff;
-  color: var(--ink);
-  font: 15.2px/1.72 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans SC", sans-serif;
-}
-a { color: var(--accent); text-underline-offset: 3px; }
-a:hover { text-decoration-thickness: 2px; }
-.top {
-  max-width: 1140px;
-  margin: 0 auto;
-  padding: 15px 24px;
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 14px;
-  border-bottom: 1px solid var(--line);
-}
-.identity { font-size: 14px; font-weight: 700; color: var(--ink); text-decoration: none; }
-.topnav { display: flex; flex-wrap: wrap; gap: 13px; margin-left: auto; font-size: 13px; }
-.topnav a { text-decoration: none; color: var(--muted); font-weight: 500; }
-.topnav a:hover, .topnav a.active { color: var(--accent); font-weight: 600; }
-.languages { display: flex; gap: 6px; border-left: 1px solid var(--line); padding-left: 12px; }
-.languages button { border: 0; background: none; cursor: pointer; font: inherit; font-size: 12.5px; color: var(--muted); padding: 2px 6px; }
-.languages button[aria-pressed="true"] { color: var(--accent); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
-.wrap { max-width: 1020px; margin: 0 auto; padding: 26px 24px 64px; }
-.eyebrow { font-size: 11.8px; text-transform: uppercase; letter-spacing: 0.7px; color: var(--muted); margin: 0 0 8px; font-weight: 600; }
-h1 { font-size: 28px; line-height: 1.28; margin: 0 0 12px; letter-spacing: -0.4px; color: #0f172a; }
-h2 { font-size: 20.5px; line-height: 1.35; margin: 32px 0 13px; padding-bottom: 6px; border-bottom: 1px solid var(--line); color: #0f172a; }
-h3 { font-size: 16px; line-height: 1.45; margin: 20px 0 8px; color: #0f172a; }
-p { margin: 0 0 13px; }
-ul, ol { margin: 8px 0 15px; padding-left: 22px; }
-li { margin-bottom: 7px; }
-.meta-line { font-size: 13.5px; color: var(--muted); margin-bottom: 18px; }
-.question-box {
-  background: var(--accent-soft);
-  border-left: 4px solid var(--accent);
-  padding: 17px 21px;
-  margin: 18px 0 24px;
-  border-radius: 0 6px 6px 0;
-}
-.question-box p:last-child { margin-bottom: 0; }
-.callout { background: var(--soft); border: 1px solid var(--line); padding: 15px 19px; border-radius: 6px; margin: 16px 0; font-size: 14px; }
-.warn-box { background: #fffbeb; border: 1px solid #fcd34d; border-left: 4px solid #d97706; padding: 14px 18px; border-radius: 6px; margin: 16px 0; font-size: 13.8px; color: #78350f; }
-.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin: 16px 0 22px; }
-.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 15px; margin: 16px 0 22px; }
-.card { border: 1px solid var(--line); background: var(--soft); border-radius: 6px; padding: 15px 17px; }
-.card h3 { margin-top: 0; font-size: 15.2px; }
-.card p:last-child { margin-bottom: 0; }
-.table-wrap { overflow-x: auto; margin: 15px 0 22px; }
-table { width: 100%; border-collapse: collapse; font-size: 13px; line-height: 1.56; }
-th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
-th { background: var(--soft); font-weight: 600; color: #0f172a; }
-.badge { display: inline-block; font-size: 11px; font-weight: 600; padding: 2px 6px; border-radius: 4px; white-space: nowrap; }
-.b-ok { background: #dcfce7; color: #166534; }
-.b-no { background: #fee2e2; color: #991b1b; }
-.b-open { background: #fef3c7; color: #92400e; }
-.b-info { background: #e0f2fe; color: #075985; }
-figure { margin: 20px 0; padding: 13px; border: 1px solid var(--line); border-radius: 6px; background: #ffffff; }
-figure img { display: block; width: 100%; height: auto; }
-figcaption { font-size: 12.8px; color: var(--muted); margin-top: 9px; line-height: 1.55; }
-code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.87em; background: #f1f5f9; padding: 1px 4px; border-radius: 3px; }
-footer { max-width: 1020px; margin: 0 auto; padding: 18px 24px 36px; border-top: 1px solid var(--line); font-size: 12.8px; color: var(--muted); }
-html[data-language="en"] [data-lang="zh"] { display: none !important; }
-html[data-language="zh"] [data-lang="en"] { display: none !important; }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xiaoyi Li | Quantum error correction and fault-tolerant computing</title>
+<meta name="author" content="Xiaoyi Li">
+<meta name="description" content="Paired simulations of surface-code decoders under burst localization error, a model of superconducting quantum computing resources, and the VMAD research archive.">
+<meta name="theme-color" content="#faf9f5">
+<style>
+:root{--bg:#faf9f5;--ink:#142e3d;--soft:#465e68;--sub:#546971;--accent:#08685e;--rust:#99451c;--rule:#cfd8d6;--paper:#fff;--serif:Georgia,"Times New Roman","Songti SC","Noto Serif CJK SC",serif;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+html{scroll-padding:28px}
+html[data-language=en] [data-lang=zh],html[data-language=zh] [data-lang=en]{display:none!important}
+body{background:var(--bg);color:var(--ink);margin:0;font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC","Microsoft Yahei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:.22em;text-decoration-thickness:1px;text-decoration-color:#89aea8}
+a:hover{color:var(--rust);text-decoration-color:currentColor}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #d47d31;outline-offset:4px}
+h1,h2,h3,p,figure,ul{margin:0}
+h1,h2{font:normal clamp(40px,4.1vw,57px)/1.06 var(--serif);letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(31px,3.2vw,44px);line-height:1.12}
+[data-language=zh] :is(h1,h2){letter-spacing:.015em;line-height:1.27;font-weight:600}
+[data-language=zh] h1{font-size:clamp(36px,4vw,51px)}
+[data-language=zh] h2{font-size:clamp(29px,3vw,37px)}
+h3{font-size:17px;line-height:1.35}
+main,header,footer{width:min(1160px,91vw);margin:auto}
+header,nav,.identity,.links,footer,.legend,.picker,.switches,.selection{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+header,footer,.legend,.switches{justify-content:space-between}
+header{padding:23px 0;border-bottom:1px solid var(--rule)}
+.identity{gap:12px;color:var(--ink);text-decoration:none;font:600 23px var(--serif);letter-spacing:-.025em}
+.identity svg{width:33px;height:33px}
+nav{font-size:14px;gap:25px}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer;color:inherit;background:none;border:0}
+#language{border:1px solid #96aaa9;font-size:13px;padding:4px 12px;border-radius:4px}
+button:hover{background:#e1efeb}
+.kicker{font:600 12px/1.55 var(--mono);text-transform:uppercase;color:var(--accent);letter-spacing:.095em}
+.lead,.study,.archive{display:grid;align-items:center;gap:6%;grid-template-columns: .91fr 1.09fr;padding:clamp(44px,5.8vw,82px) 0}
+.lead{padding-bottom:41px}
+.intro>*+*,.text>*+*{margin-top:21px}
+.description{font-size:18px;color:var(--soft);line-height:1.62}
+.links{gap:13px 20px;font-size:14px;font-weight:560}
+.primary{display:inline-flex;align-items:center;background:var(--ink);border-radius:4px;color:white;padding:11px 17px;gap:10px;text-decoration:none;font-weight:550}
+.primary:hover{color:white;background:var(--accent)}
+.meta,.footnote,figcaption,.note{font-size:14px;color:var(--soft)}
+.meta{font-size:13px}
+figure{background:var(--paper);padding:26px 30px 24px;border:1px solid var(--rule);border-top:3px solid var(--accent);border-radius:2px 2px 6px 6px;box-shadow:0 7px 24px #15384906}
+.legend{gap:5px}
+.legend small{font:12px/1.6 var(--mono);color:var(--sub)}
+.switches{gap:11px;margin:19px 0;padding:14px 0;border-block:1px solid #e3e8e5}
+.picker{font-size:13px;gap:9px;color:var(--soft)}
+.selection{gap:1px;background:#f0f3f2;padding:2px;border-radius:4px}
+.selection button{font:500 13px/1.5 var(--mono);border-radius:3px;min-width:41px;padding:5px 7px}
+button[aria-pressed=true]{color:white;background:var(--accent)}
+.bar{display:grid;grid-template-columns:112px 1fr 53px;gap:12px;align-items:center;font-size:14px;margin-top:15px}
+.track{height:13px;background:#f1f4f3;border-radius:1px}
+.fill{display:block;height:100%;background:var(--color);width:var(--fraction);border-radius:1px}
+.count{font:500 15px/1.4 var(--mono);text-align:right}
+.note{font-weight:500;margin:21px 0 6px;color:var(--ink);line-height:1.52}
+figcaption{font-size:13px}
+.figlinks{border-top:1px solid var(--rule);margin-top:19px;padding-top:15px;gap:12px 22px;font-size:13px}
+.methods{padding:0 0 42px;display:grid;grid-template-columns:.91fr 1.09fr;gap:6%;align-items:start}
+.methods h3,.model h3{margin-bottom:9px}
+.methods p,.text p:not(.kicker),.model p{color:var(--soft)}
+.methods p,.model p{font-size:15px}
+.study,.archive,footer{border-top:1px solid var(--rule)}
+.study,.archive{align-items:start}
+.model{border-left:2px solid #abc6c0;padding-left:27px}
+table{width:100%;border-collapse:collapse;margin:14px 0 17px;font-size:15px;text-align:left}
+th,td{padding:10px 0;border-bottom:1px solid var(--rule);vertical-align:baseline}
+th{color:var(--soft);font-weight:500;font-size:13px}
+th:last-child,td:last-child{text-align:right;white-space:nowrap;padding-left:10px}
+td:last-child{font:500 17px var(--mono)}
+.model .links{margin-top:18px}
+.archive{padding:45px 0}
+.archive h2{font-size:32px}
+.archive .text>*+*{margin-top:14px}
+.archive p:not(.kicker){font-size:15px}
+.archive ul{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 24px;margin-bottom:19px;font-size:14px}
+.archive li{border-bottom:1px solid var(--rule);padding:4px 0 9px}
+.archive li a{display:block;text-decoration:none}
+.archive li a:after{content:"↗";float:right}
+.archive .footnote{font-size:14px!important}
+footer{padding:21px 0 33px;color:var(--sub);font-size:13px}
+@media(max-width:1000px){.lead,.study,.methods,.archive{gap:4%;grid-template-columns:.87fr 1.13fr}.links{gap:11px 14px}figure{padding:23px 21px}.bar{grid-template-columns:106px 1fr 51px;gap:8px}.description{font-size:17px}nav{gap:18px}.picker{gap:6px}.selection button{min-width:35px}}
+@media(max-width:820px){main,header,footer{width:min(92vw,640px)}header{padding:18px 0;gap:13px}nav{font-size:13px;gap:14px}.lead,.methods,.study,.archive{grid-template-columns:1fr;gap:29px}.intro>*+*,.text>*+*{margin-top:16px}.lead{padding:35px 0 28px}.model{padding-left:18px}h1{max-width:16em}.archive{padding:34px 0}footer{gap:8px}.methods{gap:20px}}
+@media(max-width:500px){main,header,footer{width:90vw}.identity{font-size:22px}header{display:grid;grid-template-columns:1fr auto}nav{grid-column:1/-1;justify-content:space-between;gap:8px 12px}#language{position:absolute;top:19px;right:5vw}figure{padding:18px 15px}h1{font-size:39px}.description{font-size:16px}.links{gap:10px 14px;font-size:13px}.primary{padding:10px 13px}.bar{font-size:13px;grid-template-columns:98px 1fr 44px;gap:7px}.count{font-size:13px}.switches{margin:13px 0}.picker{gap:5px;font-size:12px}.selection button{min-width:32px;padding:6px 5px}.legend h3{font-size:16px}.archive ul{font-size:13px;gap:6px 13px}.model{border:0;padding:0}.figlinks{gap:8px 13px}.kicker{font-size:11px}.study{padding:34px 0}}
+@media(max-width:380px){.archive ul{grid-template-columns:1fr}.switches{display:grid}.picker{justify-content:space-between}.links{flex-wrap:wrap}}
+@media print{body{background:#fff}header nav,button{display:none}.lead,.study,.archive,.methods{display:block;padding:20px 0}figure,.model{margin-top:15px;break-inside:avoid}.track,.fill{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+noscript{font-size:14px}
 </style>
+<noscript><style>.switches,#language{display:none}</style></noscript>
 </head>
 <body>
-<header class="top">
-  <a class="identity" href="index.html">Xiaoyi Li · VMAD</a>
-  <nav class="topnav">
-    <a href="index.html" class="active"><span data-lang="en">Overview</span><span data-lang="zh">总览</span></a>
-    <a href="research-statement.html"><span data-lang="en">Research Statement</span><span data-lang="zh">研究说明</span></a>
-    <a href="unified-synthesis.html"><span data-lang="en">Full Theory</span><span data-lang="zh">完整理论</span></a>
-    <a href="evolution-and-audit.html"><span data-lang="en">Evolution &amp; Audit</span><span data-lang="zh">演进与审计</span></a>
-    <a href="frontier-outlook.html"><span data-lang="en">Frontier Outlook</span><span data-lang="zh">前沿展望</span></a>
-    <a href="bibliography.html"><span data-lang="en">Bibliography (1,247)</span><span data-lang="zh">文献目录 (1,247)</span></a>
-    <a href="VMAD_Research_Statement_2026-12-01.pdf">PDF ↗</a>
-    <a href="https://github.com/xyl369/vmad-research" target="_blank" rel="noopener">GitHub ↗</a>
-    <a href="https://orcid.org/0009-0000-0482-2376" target="_blank" rel="noopener">ORCID ↗</a>
-  </nav>
-  <div class="languages">
-    <button type="button" data-language="en" aria-pressed="true">EN</button>
-    <button type="button" data-language="zh" aria-pressed="false">中文</button>
-  </div>
+<header>
+<a class="identity" href="index.html" aria-label="Xiaoyi Li">
+<svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M4 4H32V32H4ZM4 18H32M18 4V32" stroke="#6c8f93" stroke-width="1.4"/><path d="M4 18H18V4" stroke="#087e70" stroke-width="3"/><g fill="#133346"><circle cx="4" cy="4" r="2.5"/><circle cx="32" cy="4" r="2.5"/><circle cx="32" cy="32" r="2.5"/><circle cx="4" cy="32" r="2.5"/><circle cx="18" cy="32" r="2.5"/><circle cx="32" cy="18" r="2.5"/></g><g fill="#087e70"><circle cx="4" cy="18" r="3.5"/><circle cx="18" cy="18" r="3.5"/><circle cx="18" cy="4" r="3.5"/></g></svg>
+<span data-lang="en">Xiaoyi Li</span><span data-lang="zh">李小毅 · Xiaoyi Li</span></a>
+<nav>
+<a href="#decoding" data-en="Decoding" data-zh="解码研究">Decoding</a>
+<a href="#resources" data-en="Resource estimates" data-zh="资源估算">Resource estimates</a>
+<a href="#archive" data-en="VMAD archive" data-zh="VMAD 档案">VMAD archive</a>
+<a href="https://orcid.org/0009-0000-0482-2376">ORCID ↗</a>
+<button id="language" type="button">中文</button>
+</nav>
 </header>
-<main class="wrap">
-
-<p class="eyebrow" data-lang="en">Independent Foundational Physics &amp; Quantum Information Programme · Round-3 Verified Edition (v2026.12.01)</p>
-<p class="eyebrow" data-lang="zh">独立基础理论物理与量子信息研究计划 · 第三轮复核修订定本（v2026.12.01）</p>
-
-<h1 data-lang="en">VMAD: Local Spacetime No-Go Bounds, Embodied Fault-Tolerant Quantum Computation Resource Limits, and Energy-Consistent Scalar-Noise Exclusion</h1>
-<h1 data-lang="zh">VMAD：局部时空不可控性 No-Go 边界、具身容错量子计算热力学极限与能量自洽标量噪声排除</h1>
-
-<p class="meta-line" data-lang="en">Author: <strong>Xiaoyi Li</strong> (Unaffiliated Independent Researcher) · <a href="VMAD_Research_Statement_2026-12-01.pdf"><strong>4-Page Submission Statement (PDF)</strong></a> · <a href="verification/verification_output_2026-12-01.txt">6+1 Verification Log (EXIT 0)</a> · Archived Zenodo Baseline (<code>2026.11.26</code>): Paper <a href="https://doi.org/10.5281/zenodo.24553100" target="_blank" rel="noopener"><code>10.5281/zenodo.24553100</code></a> · Software <a href="https://doi.org/10.5281/zenodo.24553243" target="_blank" rel="noopener"><code>10.5281/zenodo.24553243</code></a></p>
-<p class="meta-line" data-lang="zh">作者：<strong>李小毅</strong>（无机构隶属独立研究者）· <a href="VMAD_Research_Statement_2026-12-01.pdf"><strong>4 页提交级研究说明（PDF）</strong></a> · <a href="verification/verification_output_2026-12-01.txt">6+1 复算日志（EXIT 0）</a> · Zenodo 归档基线（<code>2026.11.26</code>）：工作稿 <a href="https://doi.org/10.5281/zenodo.24553100" target="_blank" rel="noopener"><code>10.5281/zenodo.24553100</code></a> · 软件 <a href="https://doi.org/10.5281/zenodo.24553243" target="_blank" rel="noopener"><code>10.5281/zenodo.24553243</code></a></p>
-
-<div style="background:#f0fdf4; border:1px solid #86efac; border-left:4px solid #166534; padding:15px 19px; border-radius:0 6px 6px 0; margin:16px 0 22px; font-size:14px;">
-  <p data-lang="en" style="margin:0 0 8px;"><strong>Latest Standalone QEC/FTQC Outputs (2026-12-06):</strong> Executing the <code>Stim</code> roadmap from Round-3 verification below, two independent, MIT-licensed reproducible preprints have been spun out and archived with Zenodo DOIs:</p>
-  <ul data-lang="en" style="margin:4px 0 0; padding-left:20px;">
-    <li style="margin-bottom:5px;"><strong>Surface-Code Burst Decoding (<code>v1.3.0</code>, primary):</strong> <em>Soft-Halo and Bayesian-Marginalized Decoding of Spatiotemporally Correlated Error Bursts under Imperfect Localization in Rotated Surface Codes</em> &mdash; 8.01M circuit-level Stim trajectories (30.4M PyMatching evaluations, <code>d = 5&ndash;15</code>), Willow-scale <em>Z</em>-biased phase bursts, bounded sliding-window updates, quiet-round false alarms, <code>6/6 pytest</code>. <a href="https://github.com/xyl369/surface-code-burst-decoding" target="_blank" rel="noopener">GitHub</a> &middot; <a href="https://doi.org/10.5281/zenodo.24884881" target="_blank" rel="noopener">DOI: <code>10.5281/zenodo.24884881</code></a> <em>(submitted for double-anonymous peer review; awaiting initial editorial check)</em>.</li>
-    <li style="margin-bottom:0;"><strong>Superconducting FTQC Resource Bounds (<code>v2.2.0</code>, companion):</strong> <em>Internal Background Limits, Modular Erasure Overhead, and Cryogenic Power Trade-offs in Superconducting Fault-Tolerant Quantum Computation</em> &mdash; radiation/PCB/mechanical burst benchmarks, stabilizer-valid outer erasure codes, 5-stage cryogenic heat loads, <code>&lt;15 s</code> offline reproduction, <code>7/7 pytest</code>. <a href="https://github.com/xyl369/embodied-ftqc-bounds" target="_blank" rel="noopener">GitHub</a> &middot; <a href="https://doi.org/10.5281/zenodo.24885016" target="_blank" rel="noopener">DOI: <code>10.5281/zenodo.24885016</code></a>.</li>
-  </ul>
-  <p data-lang="zh" style="margin:0 0 8px;"><strong>最新独立单篇 QEC/FTQC 产出（2026-12-06）：</strong> 基于下方第三轮系统复核收束后的 <code>Stim</code> 路线图，已拆分落地两篇独立可复现（MIT 开源）预印本并完成 Zenodo DOI 归档：</p>
-  <ul data-lang="zh" style="margin:4px 0 0; padding-left:20px;">
-    <li style="margin-bottom:5px;"><strong>表面码关联突发解码（<code>v1.3.0</code> · 主力）：</strong> 801 万条 Stim 电路级轨迹（3,040 万次 PyMatching 评估，<code>d = 5&ndash;15</code>），Willow 尺度 <em>Z</em>-偏置长尾相位突发、有界滑动窗口更新与静默轮误报分析，<code>6/6 pytest</code>。<a href="https://github.com/xyl369/surface-code-burst-decoding" target="_blank" rel="noopener">GitHub</a> &middot; <a href="https://doi.org/10.5281/zenodo.24884881" target="_blank" rel="noopener">DOI: <code>10.5281/zenodo.24884881</code></a><em>（已提交双盲同行评审，待编辑初筛）</em>。</li>
-    <li style="margin-bottom:0;"><strong>超导 FTQC 资源边界（<code>v2.2.0</code> · 配套）：</strong> 耦合辐射/PCB/机械应力突发本底、稳定子有效外层擦除码与五级稀释制冷机功耗预算，<code>&lt;15 s</code> 全离线复现，<code>7/7 pytest</code>。<a href="https://github.com/xyl369/embodied-ftqc-bounds" target="_blank" rel="noopener">GitHub</a> &middot; <a href="https://doi.org/10.5281/zenodo.24885016" target="_blank" rel="noopener">DOI: <code>10.5281/zenodo.24885016</code></a>。</li>
-  </ul>
+<main>
+<section class="lead" id="decoding">
+<div class="intro">
+<p class="kicker" data-en="Quantum error correction  /  Preprint 1.3.0" data-zh="量子纠错  /  预印本 1.3.0">Quantum error correction  /  Preprint 1.3.0</p>
+<h1 data-lang="en">Surface-code decoding with uncertain burst locations</h1>
+<h1 data-lang="zh">突发位置不确定时，怎样解码表面码？</h1>
+<p class="description" data-lang="en">When a burst is mislocated, should a surface-code decoder expand the region it treats as damaged? In paired circuit simulations, the same expansion helps at distance 7 and hurts at distance 9 for a radius of 2.5 qubit spacings.</p>
+<p class="description" data-lang="zh">定位有偏差时，解码器该不该扩大假定受损的区域？在半径为 2.5 个量子比特间距的电路仿真中，同样的硬扩圈在码距 7 时减少了逻辑错误，在码距 9 时却增加了错误。</p>
+<div class="links">
+<a class="primary" title="Soft-Halo and Bayesian-Marginalized Decoding of Spatiotemporally Correlated Error Bursts under Imperfect Localization in Rotated Surface Codes" href="https://zenodo.org/records/24884881/files/SurfaceCode_Burst_Decoding_v1.3.0.pdf"><span data-en="Read paper · PDF" data-zh="预印本 · PDF">Read paper · PDF</span> ↗</a>
+<a href="https://github.com/xyl369/surface-code-burst-decoding" data-en="Code &amp; methods" data-zh="源码与方法">Code &amp; methods</a>
+<a href="https://doi.org/10.5281/zenodo.24884881">Zenodo DOI</a>
 </div>
-
-<div class="question-box">
-  <p data-lang="en"><strong>Core Programme Thesis (v2026.12.01):</strong> Anchored in a single <strong>&Lambda;&nbsp;&gt;&nbsp;0 de Sitter / closed-universe operator-algebra &amp; QRF</strong> primary background and governed by an automated <strong>Python / SymPy / SciPy symbolic and numerical self-verification loop</strong>, VMAD consolidates three conflict-free quantitative pillars: <strong>(I) Local Spacetime Uncontrollability No-Go Bounds</strong> (Dirichlet gradient walls, exact 8&pi; Schwarzschild no-horizon ceilings, realistic granite weight limits of 0.27&ndash;0.30&nbsp;MeV, and Flanagan 2004 tree-level contact bounds &Lambda;<sub>&delta;</sub>&nbsp;&ge;&nbsp;1&nbsp;TeV on Palatini &omega;&rarr;&minus;3/2 modes); <strong>(II) Embodied Fault-Tolerant Quantum Computation (FTQC) Three-Stage Resource Bounds</strong> (standard-physics core: Litinski 2019 Table-1 <em>O</em>(<em>d</em><sup>3</sup>) distillation + Fellous-Asiani Carnot–Landauer cooling + symmetric decoder sweeps, coupled to a decoupled 3D Solar-System information-metrology frontier); and <strong>(III) Energy-Consistent Scalar-Noise Exclusion</strong> (formally retracting our earlier &sigma;<sub>&epsilon;</sub>=1.52&times;10<sup>&minus;17</sup> curve at &ge;717&nbsp;&rho;<sub><em>c</em></sub> and establishing surviving ULDM+LAGEOS and Massless DR+Cassini envelopes).</p>
-  <p data-lang="zh"><strong>核心研究纲领（v2026.12.01）：</strong> 本计划收口至单一的 <strong>&Lambda;&nbsp;&gt;&nbsp;0 de Sitter / 闭合宇宙算子代数与量子参考系（QRF）</strong> 主背景，并以 <strong>Python / SymPy / SciPy 符号与数值自证伪闭环</strong> 约束三大无互斥冲突的定量支柱：<strong>（一）局部时空不可控性 No-Go 边界</strong>（狄利克雷梯度墙、精确 8&pi; Schwarzschild 无视界截断、0.27&ndash;0.30&nbsp;MeV 真实花岗岩承压界与 Flanagan 2004 树图接触算符 &Lambda;<sub>&delta;</sub>&nbsp;&ge;&nbsp;1&nbsp;TeV 约束）；<strong>（二）具身容错量子计算（FTQC）三阶段热力学资源边界</strong>（标准物理框架：Litinski 2019 Table-1 <em>O</em>(<em>d</em><sup>3</sup>) 魔态蒸馏 + Fellous-Asiani Carnot–Landauer 制冷 + 对称解码扫描，衔接与支线 B&prime; 完全解耦的太阳系三维信息-计量前沿）；<strong>（三）能量自洽的标量真空刚度噪声排除</strong>（主动撤回违背能量预算达 &ge;717&nbsp;&rho;<sub><em>c</em></sub> 的旧版 &sigma;<sub>&epsilon;</sub>=1.52&times;10<sup>&minus;17</sup> 曲线，重建 ULDM+LAGEOS 与无质量暗辐射+Cassini 残存包络）。</p>
+<p class="meta" data-en="Xiaoyi Li  ·  Independent researcher  ·  6 Dec 2026" data-zh="李小毅  ·  独立研究者  ·  2026 年 12 月 6 日">Xiaoyi Li  ·  Independent researcher  ·  6 Dec 2026</p>
 </div>
-
-<div class="grid-3">
-  <div class="card">
-    <h3 data-lang="en">Pillar I · Local Spacetime No-Go</h3>
-    <h3 data-lang="zh">支柱 I · 局部时空不可控 No-Go</h3>
-    <p data-lang="en">Dirichlet wall rules out soft-shell (&ge;<code>7.22&times;10<sup>47</sup> J</code>); exact 8&pi; EW <code>8.32 cm</code> / QCD <code>39.59 km</code>; realistic granite <code>0.27–0.30 MeV</code>; Flanagan tree-level <code>(T<sub>SM</sub>)<sup>2</sup>/(2&Lambda;<sub>&delta;</sub><sup>4</sup>)</code> forces <strong>&Lambda;<sub>&delta;</sub> &ge; 1 TeV</strong> (raising pinning floor <code>10<sup>12</sup>&times;</code>).</p>
-    <p data-lang="zh">狄利克雷墙排除软壳省能（&ge;<code>7.22&times;10<sup>47</sup> J</code>）；精确 8&pi; 无视界截断；真实花岗岩 <code>0.27–0.30 MeV</code>；Flanagan 树图接触算符强制 <strong>&Lambda;<sub>&delta;</sub> &ge; 1 TeV</strong>（钉扎能底板提高 <code>10<sup>12</sup>&times;</code>）。</p>
-  </div>
-  <div class="card">
-    <h3 data-lang="en">Pillar II · Embodied FTQC (Standard Physics)</h3>
-    <h3 data-lang="zh">支柱 II · 具身容错量子计算（标准物理）</h3>
-    <p data-lang="en">Litinski (2019) Table-1 verified (<code>&lt;0.05%</code>); 3-stage Landauer &rarr; <em>O</em>(<em>d</em><sup>3</sup>) MSD &rarr; decoder sweep cuts <strong>33.3–41.7 orders</strong> below Lloyd (<code>10<sup>61.2</sup></code>); BSV (2014) <em>O</em>(<em>n</em><sup>2</sup>) MLD vs Iyer–Poulin audit (<code>6.07&times;</code> uplift); decoupled 3D Solar-System frontier &amp; exact <code>7.30–11.98 mm</code> 3.3 GHz seawater skin depth.</p>
-    <p data-lang="zh">对接 Litinski Table 1（误差 <code>&lt;0.05%</code>）；三阶段分解较 Lloyd 上界压低 <strong>33.3–41.7 个数量级</strong>；BSV (2014) <em>O</em>(<em>n</em><sup>2</sup>) 对称解码审计（抬升 <code>6.07&times;</code>）；太阳系纯物理三维前沿与 <code>7.30–11.98 mm</code> 精确海水趋肤深度。</p>
-  </div>
-  <div class="card">
-    <h3 data-lang="en">Pillar III · Energy-Consistent Exclusion &amp; Verification</h3>
-    <h3 data-lang="zh">支柱 III · 能量自洽排除与三轮复核</h3>
-    <p data-lang="en">Round-3 falsified Nov-26 <code>&sigma;<sub>&epsilon;</sub>=1.52&times;10<sup>&minus;17</sup></code> (<code>717–5.7&times;10<sup>7</sup> &rho;<sub>c</sub></code>). Surviving ULDM+LAGEOS (<code>&le;1.55&times;10<sup>&minus;20</sup></code>) &amp; DR+Cassini (<code>&le;5.98&times;10<sup>&minus;23</sup></code>) envelopes yield nil micro-qubit AD (<code>10<sup>&minus;31</sup>–10<sup>&minus;36</sup></code>) &amp; testable macro-BMV gradients; <code>G01–G24</code> honestly <strong>3 closed / 11 active / 10 open</strong>.</p>
-    <p data-lang="zh">第三轮主动证伪并撤回旧版 <code>&sigma;<sub>&epsilon;</sub>=1.52&times;10<sup>&minus;17</sup></code>（违背能量预算 <code>717–5.7&times;10<sup>7</sup> &rho;<sub>c</sub></code>）。残存包络下微观量子比特退相干归零，宏观 BMV 具可检验梯度；<code>G01–G24</code> 诚实降级为 <strong>3 闭合 / 11 活跃 / 10 开放</strong>。</p>
-  </div>
+<figure aria-labelledby="figure-title">
+<div class="legend"><h3 id="figure-title" data-en="Logical failures" data-zh="逻辑失败次数">Logical failures</h3><small data-en="60,000 paired shots" data-zh="60,000 条配对模拟轨迹">60,000 paired shots</small></div>
+<div class="switches">
+<div class="picker" role="group" aria-labelledby="distance-label"><span id="distance-label" data-en="Distance" data-zh="码距">Distance</span><div class="selection">
+<button data-d="7" aria-pressed="false">7</button><button data-d="9" aria-pressed="true">9</button>
+</div></div>
+<div class="picker" role="group" aria-labelledby="radius-label"><span id="radius-label" data-en="Radius (spacings)" data-zh="半径（间距）">Radius (spacings)</span><div class="selection">
+<button data-r="2.0" aria-pressed="false">2.0</button><button data-r="2.5" aria-pressed="true">2.5</button>
+</div></div>
 </div>
-
-<h2 data-lang="en">Key Quantitative Figures (v2026.12.01 Reproducible Suite)</h2>
-<h2 data-lang="zh">核心定量图表（v2026.12.01 一键可复现套件生成）</h2>
-
-<figure>
-  <img src="assets/embodied_observer_complexity_bounds.png" alt="Embodied FTQC Three-Stage Resource Bounds (Figure 3)" />
-  <figcaption data-lang="en"><strong>Figure 3 (Pillar II — Standard-Physics Core).</strong> Three-stage embodied non-Clifford T-gate throughput over 1 yr (<code>M=10<sup>3</sup> kg</code>, <code>&eta;<sub>C</sub>=0.20</code>, <code>p<sub>phys</sub>=10<sup>&minus;3</sup></code>, Litinski 2019 <em>O</em>(<em>d</em><sup>3</sup>) MSD + decoder dissipation sweep <code>c<sub>dec</sub>&isin;{0,10,1000}</code>) across 8 Solar-System thermal environments (Panel A), and conditional Grover/Python's-Lunch horizon envelopes (Panel B, explicitly tagged heuristic). Generated by <code>verification/verify_embodied_observer_bounds.py</code>.</figcaption>
-  <figcaption data-lang="zh"><strong>图 3（支柱 II · 标准物理核心增量）。</strong> 太阳系 8 类热沉环境下 <code>10<sup>3</sup> kg</code> 具身容错量子计算 1 年期三阶段 T 门吞吐上限（左图：Landauer–Carnot 底板 &rarr; Litinski <em>O</em>(<em>d</em><sup>3</sup>) 蒸馏 &rarr; 解码器扫描）与条件性复杂性视界包络（右图，显式标注启发式条件）。由 <code>verification/verify_embodied_observer_bounds.py</code> 直接生成。</figcaption>
+<div aria-live="polite" aria-atomic="true" id="live">
+<div class="bars"><div class="bar"><span data-en="Blind MWPM" data-zh="盲解码">Blind MWPM</span><div class="track" aria-hidden="true"><i class="fill" style="--fraction:28.3751%;--color:#526d81"></i></div><span class="count">578</span></div>
+<div class="bar"><span data-en="Hard halo" data-zh="硬扩圈">Hard halo</span><div class="track" aria-hidden="true"><i class="fill" style="--fraction:100.0000%;--color:#b05a31"></i></div><span class="count">2,037</span></div>
+<div class="bar"><span data-en="Soft halo" data-zh="软扩圈">Soft halo</span><div class="track" aria-hidden="true"><i class="fill" style="--fraction:21.5022%;--color:#529790"></i></div><span class="count">438</span></div>
+<div class="bar"><span data-en="Marginalized" data-zh="圆心边缘化">Marginalized</span><div class="track" aria-hidden="true"><i class="fill" style="--fraction:19.6858%;--color:#00695d"></i></div><span class="count">401</span></div></div>
+<p class="note" id="explain">At d = 9, hard padding gives 2,037 failures. Averaging over possible centers gives 401, compared with 578 for blind matching.</p>
+<figcaption id="ci">Blind / marginalized failure ratio 1.44 · 95% paired bootstrap interval 1.30–1.61.</figcaption>
+</div>
+<div class="links figlinks"><a href="https://github.com/xyl369/surface-code-burst-decoding/blob/9dc247fdeacb43f8d1c0c43805b278d8bc094a93/manuscript/main.tex#L176-L196" data-en="Table II" data-zh="表 II">Table II</a><a id="source" href="https://github.com/xyl369/surface-code-burst-decoding/blob/9dc247fdeacb43f8d1c0c43805b278d8bc094a93/data/paper_a_burst_results.json#L1373-L1461" data-en="Counts · JSON" data-zh="原始计数 · JSON">Counts · JSON</a><a href="https://github.com/xyl369/surface-code-burst-decoding/blob/9dc247fdeacb43f8d1c0c43805b278d8bc094a93/examples/replay_table_ii.py" data-en="Replay four cases ↗" data-zh="复算四组数据 ↗">Replay four cases ↗</a></div>
 </figure>
-
-<figure>
-  <img src="assets/solar_system_node_pareto.png" alt="Pure-Physics Solar-System Extreme Information &amp; Metrology Frontier (Figure 2)" />
-  <figcaption data-lang="en"><strong>Figure 2 (Decoupled Pure-Physics Solar-System Frontier).</strong> Completely decoupled from Branch B&prime;: background-consistent steady-state thermal rejection <code>P<sub>max</sub></code> vs. cryogenic Arrhenius solid-state retention gain <code>log<sub>10</sub>(D<sub>275K</sub>/D<sub>T</sub>)</code> (<code>E<sub>a</sub>=0.35 eV</code>), with light-time causality, LRO Diviner / ICESat-2 veto bars, and &le;30 K radiative wall (<code>2,177 km<sup>2</sup></code> for 100 MW). Generated by <code>verification/verify_planetary_node_bounds.py</code>.</figcaption>
-  <figcaption data-lang="zh"><strong>图 2（与支线 B&prime; 完全解耦的太阳系纯物理前沿）。</strong> 横轴为观测一致热排斥上限 <code>P<sub>max</sub></code>，纵轴为阿伦尼乌斯固态寿命增益，标注光时因果分层、LRO Diviner / ICESat-2 卫星否决区间棒与 &le;30 K 低温辐射壁垒。由 <code>verification/verify_planetary_node_bounds.py</code> 生成。</figcaption>
-</figure>
-
-<figure>
-  <img src="assets/ligo_o3b_vmad_bounds.png" alt="Joint LIGO O3b, Energy-Budget &amp; Fifth-Force Exclusion (Figure 1)" />
-  <figcaption data-lang="en"><strong>Figure 1 (Pillar III — Round-3 Energy-Budget Self-Falsification).</strong> Contrasts the retracted Nov-26 <code>&sigma;<sub>&epsilon;</sub>=1.52&times;10<sup>&minus;17</sup></code> benchmark (excluded at <code>717–5.74&times;10<sup>7</sup> &rho;<sub>c</sub></code>) against energy- and fifth-force-consistent surviving ULDM+LAGEOS (<code>&le;1.55&times;10<sup>&minus;20</sup></code>) and Massless DR+Cassini (<code>&le;5.98&times;10<sup>&minus;23</sup></code>) envelopes alongside LIGO H1/L1 O3b ASD and the main-branch Flanagan <code>&Lambda;<sub>&delta;</sub>&ge;1 TeV</code> bound. Generated by <code>verification/plot_ligo_o3b_bounds.py</code>.</figcaption>
-  <figcaption data-lang="zh"><strong>图 1（支柱 III · 第三轮能量预算自证伪与联合排除）。</strong> 直观对比已撤回的 11-26 基准曲线（<code>&ge;717 &rho;<sub>c</sub></code> 违背宇宙学能量预算）与残存的 ULDM+LAGEOS（<code>&le;1.55&times;10<sup>&minus;20</sup></code>）及无质量暗辐射+Cassini（<code>&le;5.98&times;10<sup>&minus;23</sup></code>）包络，并标出主支线 Flanagan <code>&Lambda;<sub>&delta;</sub>&ge;1 TeV</code> 硬限制。由 <code>verification/plot_ligo_o3b_bounds.py</code> 生成。</figcaption>
-</figure>
-
-<h2 data-lang="en">Updated 6-Month Research Plan (Synced 2026-12-07)</h2>
-<h2 data-lang="zh">更新版六个月研究计划（2026-12-07 同步）</h2>
-
-<div class="table-wrap">
-<table>
-  <thead>
-    <tr>
-      <th style="width:15%">Phase</th>
-      <th data-lang="en">Computational Package</th><th data-lang="zh">计算工作包与工具链</th>
-      <th data-lang="en">Target Deliverable</th><th data-lang="zh">独立可审稿产出</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Done (2026-12)</strong></td>
-      <td data-lang="en">Standalone <code>Stim + PyMatching</code> study of surface-code correlated-burst decoding (<code>v1.3.0</code>, bounded sliding-window reweighting &amp; false-alarm bounds) and superconducting FTQC internal-background / 5-stage cryogenic power limits (<code>v2.2.0</code>), superseding the original <code>v2026.12.01</code> Months 3&ndash;4 row.</td>
-      <td data-lang="zh">完成两项独立 <code>Stim + PyMatching</code> 研究：旋转表面码关联突发解码（<code>v1.3.0</code>，含滑动窗口重加权与静默误报分析）及超导 FTQC 内部本底与五级制冷功耗边界（<code>v2.2.0</code>），替代原 <code>v2026.12.01</code> 第 3–4 月计划条目。</td>
-      <td data-lang="en"><strong>2 Standalone Preprints</strong><br>(<a href="https://doi.org/10.5281/zenodo.24884881" target="_blank" rel="noopener"><code>DOI: 10.5281/zenodo.24884881</code></a>, submitted for double-anonymous peer review; <a href="https://doi.org/10.5281/zenodo.24885016" target="_blank" rel="noopener"><code>DOI: 10.5281/zenodo.24885016</code></a>)</td>
-      <td data-lang="zh"><strong>2 篇独立预印本（MIT 开源）</strong><br>（<a href="https://doi.org/10.5281/zenodo.24884881" target="_blank" rel="noopener"><code>DOI: 10.5281/zenodo.24884881</code></a>，已提交双盲同行评审；<a href="https://doi.org/10.5281/zenodo.24885016" target="_blank" rel="noopener"><code>DOI: 10.5281/zenodo.24885016</code></a>）</td>
-    </tr>
-    <tr>
-      <td><strong>Months 1–2</strong></td>
-      <td data-lang="en">Address peer-review revisions and targeted sensitivity checks for the burst-decoding preprint; prepare and submit the companion FTQC resource-bounds manuscript (<code>v2.2.0</code>) for journal peer review.</td>
-      <td data-lang="zh">跟进关联突发解码预印本的同行评审修改与针对性稳健性复算；推进配套超导 FTQC 资源边界稿（<code>v2.2.0</code>）进入期刊同行评审。</td>
-      <td data-lang="en"><strong>Peer-Review Revision &amp; Companion Journal Submission (<code>quant-ph</code>)</strong></td>
-      <td data-lang="zh"><strong>一审修回定稿与配套稿送审（<code>quant-ph</code>）</strong></td>
-    </tr>
-    <tr>
-      <td><strong>Months 3–4</strong></td>
-      <td data-lang="en">Extend correlated-burst and multi-stage cryogenic bounds to magic-state cultivation (MSC) and qLDPC codes (<code>BP+OSD</code>), and benchmark streaming burst reweighting on public superconducting experimental syndrome datasets.</td>
-      <td data-lang="zh">将关联突发错误与多级低温资源模型扩展至魔术态培育（MSC）及 qLDPC 码（<code>BP+OSD</code>），并在公开超导实验 syndrome 数据集上基准测试流式重加权解码。</td>
-      <td data-lang="en"><strong>Follow-up Preprint &amp; Experimental-Data Benchmark</strong></td>
-      <td data-lang="zh"><strong>后续拓展预印本与实验数据基准</strong></td>
-    </tr>
-    <tr>
-      <td><strong>Months 5–6 (Long-term)</strong></td>
-      <td data-lang="en"><em>Conditional / long-term (pending external field-theory review or collaboration):</em> Palatini &omega;&rarr;&minus;3/2 Flanagan <code>&Lambda;<sub>&delta;</sub>&ge;1 TeV</code> &amp; 1-loop <code>Z<sub>&delta;</sub>(&mu;)</code> EFT audit, plus open-source multi-experiment exclusion suite (LVK SGWB, LAGEOS/LLR, CMB &Delta;N<sub>eff</sub>, optical-clock/BMV, Diviner/ICESat-2).</td>
-      <td data-lang="zh"><em>长期 / 条件项（需外部场论同行评审或合作验证）：</em> Palatini &omega;&rarr;&minus;3/2 Flanagan <code>&Lambda;<sub>&delta;</sub>&ge;1 TeV</code> 与单圈 <code>Z<sub>&delta;</sub>(&mu;)</code> EFT 审计，以及整合 LVK SGWB、LAGEOS/LLR、CMB &Delta;N<sub>eff</sub>、光钟/BMV 与 Diviner/ICESat-2 的开源多实验联合排除套件。</td>
-      <td data-lang="en"><strong>Conditional EFT Audit &amp; Exclusion Suite (Long-Term)</strong></td>
-      <td data-lang="zh"><strong>条件 EFT 审计与联合排除套件（长期项）</strong></td>
-    </tr>
-  </tbody>
-</table>
+</section>
+<div class="methods">
+<div>
+<h3 data-en="What was held fixed?" data-zh="控制了哪些变量？">What was held fixed?</h3>
+<p data-lang="en">A central depolarizing disk hits a rotated surface code during one known round of Z memory. The estimated center is off by one qubit spacing along the +45° diagonal. The core error probability is 0.75 and the background rate is 0.001. Decoders share the same shots at each setting. Bars are rescaled within each setting.</p>
+<p data-lang="zh">旋转表面码执行 Z 存储，中心圆盘在已知的一轮发生退极化突发。估计中心沿 +45° 偏移一个量子比特间距。核心错误概率为 0.75，背景错误概率为 0.001。每组设置中，各解码器使用同一批样本。条形长度按组内最大计数缩放。</p>
 </div>
-
-<div class="warn-box">
-  <span data-lang="en"><strong>Scope Discipline:</strong> Speculative cosmological extrapolations built on W2 (universe-scale phase complexity horizons, black-hole decoding bounds, observer-relative degree-of-freedom stratification) are strictly decoupled from the core 4-page PDF and isolated on <a href="frontier-outlook.html"><code>frontier-outlook.html</code></a>. Full 3-round retraction records live on <a href="evolution-and-audit.html"><code>evolution-and-audit.html</code></a>.</span>
-  <span data-lang="zh"><strong>边界纪律声明：</strong> 基于 W2 展开的条件性宇宙学前沿推演已与 4 页核心 PDF 及首页严格隔离，仅收录于独立低权重专页 <a href="frontier-outlook.html"><code>frontier-outlook.html</code></a>；三轮完整复核撤回与 GitHub 历史快照溯源见 <a href="evolution-and-audit.html"><code>evolution-and-audit.html</code></a>。</span>
+<div>
+<h3 data-en="What changes in the decoder?" data-zh="解码器有什么不同？">What changes in the decoder?</h3>
+<p data-lang="en">Hard and soft halos expand the assumed disk by one spacing, using error probabilities of 0.75 and 0.09 in the added region. The marginalized model weights the graph using a Gaussian distribution over burst centers (σ = 1 spacing). All use minimum-weight perfect matching. Net benefit at low burst rates still depends on errors induced by false alarms in quiet rounds.</p>
+<p data-lang="zh">硬扩圈和软扩圈都向外增加一个间距，新增区域的错误概率分别设为 0.75 和 0.09。边缘化方法对可能的圆心按高斯分布加权，标准差为一个间距。各方法均用最小权完美匹配。仅凭发生突发时的计数，还无法判断计入安静轮误报后的长期净收益。</p>
 </div>
-
+</div>
+<section class="study" id="resources">
+<div class="text">
+<p class="kicker" data-en="Resource estimation  /  Preprint 2.2.0" data-zh="资源估算  /  预印本 2.2.0">Resource estimation  /  Preprint 2.2.0</p>
+<h2 data-lang="en">How many reliable T gates fit into a year?</h2>
+<h2 data-lang="zh">一年内能可靠执行多少个 T 门？</h2>
+<p data-lang="en">This model of a superconducting quantum computer optimizes code distance under a power limit and a 1% total logical failure budget. It uses baseline fits for both memory bases and selected 198 μs phase-burst simulations from the decoding study. The single-round disks above are a separate experiment.</p>
+<p data-lang="zh">这项超导量子计算机建模研究在功率上限和 1% 总逻辑失败预算下优化码距。模型使用解码研究的双基存储基线拟合和部分 198 微秒相位突发数据。上图的单轮圆盘属于另一组实验。</p>
+<div class="links">
+<a title="Internal Background Limits, Modular Erasure Overhead, and Cryogenic Power Trade-offs in Superconducting Fault-Tolerant Quantum Computation" href="https://zenodo.org/records/24885016/files/FTQC_Background_Modular_Cryogenic_Bounds_v2.2.0.pdf" data-en="Read paper · PDF ↗" data-zh="预印本 · PDF ↗">Read paper · PDF ↗</a>
+<a href="https://github.com/xyl369/embodied-ftqc-bounds#reproduce-from-a-clean-checkout" data-en="Reproduction notes" data-zh="复算说明">Reproduction notes</a>
+<a href="https://doi.org/10.5281/zenodo.24885016">Zenodo DOI</a>
+</div>
+</div>
+<div class="model">
+<h3 data-en="A modeled comparison at 10 MW" data-zh="10 MW 下的模型比较">A modeled comparison at 10 MW</h3>
+<p data-lang="en">Deep LNGS shielding, a [[4,1,2]] outer code, 4 K SFQ control and stainless-steel wiring below 4 K. The model treats each burst as a chip erasure.</p>
+<p data-lang="zh">设定深层 LNGS 屏蔽环境、[[4,1,2]] 外码、4 K SFQ 控制与 4 K 以下不锈钢布线。此情形将每次突发都视为整片擦除。</p>
+<table><thead><tr><th scope="col" data-en="Circuit board background" data-zh="电路板本底假设">Circuit board background</th><th scope="col" data-en="T gates / year" data-zh="T 门数 / 年">T gates / year</th></tr></thead>
+<tbody><tr><td data-en="Standard FR408HR" data-zh="标准 FR408HR">Standard FR408HR</td><td>1.64 × 10⁹</td></tr>
+<tr><td data-en="PCB term set to zero" data-zh="电路板本底项设为零">PCB term set to zero</td><td>1.08 × 10¹²</td></tr></tbody></table>
+<p data-lang="en">The second row is a hypothetical control. Other backgrounds remain in the calculation. With all bursts assigned to chip erasures, the local decoder drops out of the burst term. The difference here comes from the background model.</p>
+<p data-lang="zh">第二行是假想对照，保留了其他本底。所有突发都造成整片擦除时，突发项中的局域解码贡献为零。表中的差别来自电路板本底假设。</p>
+<div class="links"><a href="https://github.com/xyl369/embodied-ftqc-bounds/blob/b2a49508f3d7d698475ec6ceb2191a0ab635445a/data/coupled_ftqc_v2_results.json" data-en="Model results" data-zh="模型结果">Model results</a><a href="https://github.com/xyl369/embodied-ftqc-bounds/blob/b2a49508f3d7d698475ec6ceb2191a0ab635445a/data/companion_stim_calibration.json" data-en="Calibration data" data-zh="标定数据">Calibration data</a></div>
+</div>
+</section>
+<section id="archive" class="archive">
+<div class="text">
+<p class="kicker" data-en="Research history  /  2026" data-zh="研究沿革  /  2026">Research history  /  2026</p>
+<h2 data-en="VMAD archive" data-zh="VMAD 研究档案">VMAD archive</h2>
+<p data-lang="en">My earlier work on vacuum metastability and anomalous decoherence led to a question about the physical cost of preserving quantum information. The two studies above address parts of that question within conventional error and resource models. They do not test a vacuum mechanism.</p>
+<p data-lang="zh">早期对真空亚稳态与异常退相干的研究引出了一个问题，保存量子信息需要付出怎样的物理代价？上面两项研究用常规噪声和资源模型回答其中一部分。两项研究都没有检验真空机制。</p>
+</div>
+<div>
+<ul>
+<li><a href="evolution-and-audit.html#corrections" data-en="Corrections &amp; history" data-zh="勘误与沿革">Corrections &amp; history</a></li>
+<li><a href="research-statement.html" data-en="Research statement" data-zh="历史研究说明">Research statement</a></li>
+<li><a href="unified-synthesis.html" data-en="Theoretical framework" data-zh="理论框架存档">Theoretical framework</a></li>
+<li><a href="frontier-outlook.html" data-en="Exploratory notes" data-zh="探索性研究笔记">Exploratory notes</a></li>
+<li><a href="bibliography.html" data-en="Bibliography" data-zh="文献目录">Bibliography</a></li>
+<li><a href="VMAD_Research_Statement_2026-12-01.pdf" data-en="Original PDF · 1 Dec" data-zh="12 月 1 日原版 PDF">Original PDF · 1 Dec</a></li>
+</ul>
+<p class="footnote" data-lang="en"><strong>14 Dec 2026 update.</strong> The earlier Earth estimate of 0.109 and its planetary extrapolations are withdrawn as predictions. The 1.5 Hz cutoff was an illustrative input. The archive preserves the original files and explains these revisions.</p>
+<p class="footnote" data-lang="zh"><strong>2026 年 12 月 14 日勘误。</strong> 地球算例 0.109 及其跨天体外推已撤出定量预测。1.5 Hz 是示例输入参数。档案保留原始文件并说明修订依据。</p>
+</div>
+</section>
 </main>
-<footer>
-  <p data-lang="en">Xiaoyi Li · Independent Theoretical Physics &amp; Quantum Information Research (Unaffiliated, Non-Commercial) · ORCID: <a href="https://orcid.org/0009-0000-0482-2376">0009-0000-0482-2376</a> · Round-3 Verified Edition <code>v2026.12.01</code> (roadmap synced <code>2026-12-09</code>).</p>
-  <p data-lang="zh">李小毅 · 无机构独立理论物理与量子信息研究（非商业）· ORCID：<a href="https://orcid.org/0009-0000-0482-2376">0009-0000-0482-2376</a> · 第三轮复核修订定本 <code>v2026.12.01</code>（路线与状态同步至 <code>2026-12-09</code>）。</p>
-</footer>
-
+<footer><span>Xiaoyi Li · <a href="https://orcid.org/0009-0000-0482-2376">ORCID 0009-0000-0482-2376</a></span><a href="https://github.com/xyl369/vmad-research" data-en="Website source &amp; version history ↗" data-zh="网站源码与版本记录 ↗">Website source &amp; version history ↗</a></footer>
 <script>
-(function(){
-  const root = document.documentElement;
-  const btns = document.querySelectorAll('.languages button[data-language]');
-  function setLang(lang) {
-    root.setAttribute('data-language', lang);
-    root.setAttribute('lang', lang);
-    btns.forEach(b => b.setAttribute('aria-pressed', b.dataset.language === lang ? 'true' : 'false'));
-    try { localStorage.setItem('vmad_lang', lang); } catch(e) {}
+(() => {
+  const cases = {
+  "7/2.0": {
+    "counts": [
+      5044,
+      2857,
+      3073,
+      1732
+    ],
+    "ratio": "2.91",
+    "ci": "2.78–3.05",
+    "lines": "L833-L922"
+  },
+  "9/2.0": {
+    "counts": [
+      278,
+      222,
+      131,
+      147
+    ],
+    "ratio": "1.89",
+    "ci": "1.61–2.25",
+    "lines": "L923-L1012"
+  },
+  "7/2.5": {
+    "counts": [
+      9275,
+      3471,
+      4684,
+      2570
+    ],
+    "ratio": "3.61",
+    "ci": "3.47–3.75",
+    "lines": "L1283-L1372"
+  },
+  "9/2.5": {
+    "counts": [
+      578,
+      2037,
+      438,
+      401
+    ],
+    "ratio": "1.44",
+    "ci": "1.30–1.61",
+    "lines": "L1373-L1462"
   }
-  const params = new URLSearchParams(window.location.search);
-  const qLang = params.get('lang');
-  let init = qLang === 'zh' || qLang === 'en' ? qLang : 'en';
-  if (!qLang) {
-    try {
-      const saved = localStorage.getItem('vmad_lang');
-      if (saved === 'zh' || saved === 'en') init = saved;
-    } catch(e) {}
+};
+  const byId = id => document.getElementById(id);
+  let d = '9', r = '2.5';
+  let lang = new URLSearchParams(location.search).get('lang');
+  try { lang = lang || localStorage.getItem('vmad_lang'); } catch {}
+  const fmt = n => n.toLocaleString('en-US');
+  function draw(){
+    const row = cases[d + '/' + r];
+    const largest = Math.max(...row.counts);
+    const [blind,hard,soft,bayes] = row.counts.map(fmt);
+    const zh = lang === 'zh';
+    document.querySelectorAll('.bar').forEach((el,i) => {
+      el.querySelector('.count').textContent = fmt(row.counts[i]);
+      el.querySelector('.fill').style.setProperty('--fraction', 100 * row.counts[i] / largest + '%');
+    });
+    document.querySelectorAll('button[data-d]').forEach(el => el.setAttribute('aria-pressed', el.dataset.d === d));
+    document.querySelectorAll('button[data-r]').forEach(el => el.setAttribute('aria-pressed', el.dataset.r === r));
+    const intro = zh ? '码距 ' + d + '，半径 ' + r + '。' : 'd = ' + d + ', r = ' + r + '. ';
+    const effect = row.counts[1] > row.counts[0] ? (zh ? '增加' : 'increases') : (zh ? '减少' : 'reduces');
+    const hardText = zh ? '硬扩圈使失败次数从 ' + blind + ' ' + effect + '至 ' + hard + '。' : 'Hard padding ' + effect + ' failures from ' + blind + ' to ' + hard + '. ';
+    const rest = row.counts[2] < row.counts[3]
+      ? (zh ? '软扩圈观测到 ' + soft + ' 次，低于边缘化的 ' + bayes + ' 次。' : 'The soft halo records ' + soft + ' failures and marginalization ' + bayes + '.')
+      : (zh ? '对可能的圆心做边缘化后为 ' + bayes + ' 次。' : 'Averaging over possible centers gives ' + bayes + '.');
+    byId('explain').textContent = intro + hardText + rest;
+    byId('ci').textContent = (zh ? '盲解码与边缘化的失败率之比为 ' : 'Blind / marginalized failure ratio ') + row.ratio + (zh ? '，配对自助法 95% 区间为 ' : ' · 95% paired bootstrap interval ') + row.ci + (zh ? '。' : '.');
+    byId('source').hash = row.lines;
   }
-  setLang(init);
-  btns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.language)));
+  function setLanguage(value) {
+    lang = value === 'zh' ? 'zh' : 'en';
+    document.documentElement.lang = lang;
+    document.documentElement.dataset.language = lang;
+    byId('language').textContent = lang === 'en' ? '中文' : 'English';
+    document.querySelectorAll('[data-en]').forEach(el => el.textContent = el.dataset[lang]);
+    try {localStorage.setItem('vmad_lang',lang);} catch {}
+    draw();
+  }
+  byId('language').onclick = () => {
+    setLanguage(lang === 'en' ? 'zh' : 'en');
+    try {const url = new URL(location.href); url.searchParams.set('lang',lang); history.replaceState(null,'',url.href);} catch {}
+  };
+  document.querySelectorAll('button[data-d]').forEach(el => el.onclick = () => { d = el.dataset.d; draw(); });
+  document.querySelectorAll('button[data-r]').forEach(el => el.onclick = () => { r = el.dataset.r; draw(); });
+  setLanguage(lang);
 })();
 </script>
 </body>

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Conditional Frontier Outlook (Speculative · Decoupled) | VMAD — Xiaoyi Li</title>
-  <meta name="description" content="Strictly isolated conditional speculative extrapolations under W2 closed-universe operator algebras and embodied FTQC horizons — decoupled from VMAD core 4-page statement claims." />
+  <title>Exploratory Hypotheses | VMAD Archive · Xiaoyi Li</title>
+  <meta name="description" content="Four conjectures from the VMAD research archive, separate from the quantum computing studies." />
   <style>
 :root { --ink:#1e293b; --muted:#475569; --line:#dbe3ec; --accent:#1d4e78; --soft:#f8fafc; }
 * { box-sizing: border-box; }
@@ -31,19 +31,23 @@ code { font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace; 
 footer { max-width:980px; margin:0 auto; padding:18px 24px 36px; border-top:1px solid var(--line); font-size:12.8px; color:var(--muted); }
 html[data-language="en"] [data-lang="zh"] { display:none !important; }
 html[data-language="zh"] [data-lang="en"] { display:none !important; }
+.archive-note { padding:15px 18px; margin:0 0 22px; border-left:4px solid #92601c; color:#392e21; background:#fff8e9; font-size:15px; line-height:1.55; }
+.archive-note p { margin:0; color:inherit; }
+.archive-note a { color:#174e75; text-decoration:underline; text-underline-offset:3px; }
+.archive-note strong { color:#704609; }
 </style>
 </head>
 <body>
 <header class="top">
   <a class="identity" href="index.html">Xiaoyi Li · VMAD</a>
   <nav class="topnav">
-    <a href="index.html"><span data-lang="en">Overview</span><span data-lang="zh">总览</span></a>
+    <a href="index.html"><span data-lang="en">Current papers</span><span data-lang="zh">近期论文</span></a>
     <a href="research-statement.html"><span data-lang="en">Research Statement</span><span data-lang="zh">研究说明</span></a>
     <a href="unified-synthesis.html"><span data-lang="en">Full Theory</span><span data-lang="zh">完整理论</span></a>
     <a href="evolution-and-audit.html"><span data-lang="en">Evolution &amp; Audit</span><span data-lang="zh">演进与审计</span></a>
     <a href="frontier-outlook.html" class="active"><span data-lang="en">Frontier Outlook</span><span data-lang="zh">前沿展望</span></a>
     <a href="bibliography.html"><span data-lang="en">Bibliography (1,247)</span><span data-lang="zh">文献目录 (1,247)</span></a>
-    <a href="VMAD_Research_Statement_2026-12-01.pdf">PDF ↗</a>
+    <a href="VMAD_Research_Statement_2026-12-01.pdf">VMAD PDF · 2026-12-01 ↗</a>
     <a href="https://github.com/xyl369/vmad-research" target="_blank" rel="noopener">GitHub ↗</a>
     <a href="https://orcid.org/0009-0000-0482-2376" target="_blank" rel="noopener">ORCID ↗</a>
   </nav>
@@ -53,16 +57,20 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
   </div>
 </header>
 <main class="wrap">
+<aside class="archive-note">
+  <p data-lang="en"><strong>VMAD archive · 14 Dec 2026 update</strong><br>These conjectures are separate from the surface-code simulations and superconducting hardware models.<br><a href="index.html">Current quantum computing papers and code</a> · <a href="evolution-and-audit.html#corrections">Corrections</a></p>
+  <p data-lang="zh"><strong>VMAD 研究档案 · 2026 年 12 月 14 日更新</strong><br>这里保留早期理论猜想。表面码模拟和超导量子计算资源模型均不依赖这些猜想。<br><a href="index.html">查看量子计算论文和代码</a> · <a href="evolution-and-audit.html#corrections">勘误说明</a></p>
+</aside>
 
-<p class="eyebrow" data-lang="en">CONDITIONAL SPECULATIVE OUTLOOK · STRICTLY DECOUPLED FROM CORE 4-PAGE STATEMENT</p>
-<p class="eyebrow" data-lang="zh">条件性前沿推演专页 · 与 4 页核心研究说明及硬物理支柱严格隔离</p>
+<p data-lang="en">Exploratory notes · December 2026</p>
+<p data-lang="zh">探索性笔记 · 2026 年 12 月</p>
 
-<h1 data-lang="en">Frontier Outlook: Paradox-Free Extrapolations Under W2 &amp; Embodied Complexity Horizons</h1>
-<h1 data-lang="zh">前沿展望：W2 闭合宇宙与具身计算视界下的四项无悖论条件推演</h1>
+<h1 data-lang="en">Four conjectures about observers and computational limits</h1>
+<h1 data-lang="zh">关于观察者与计算极限的四项猜想</h1>
 
 <div class="warn-banner">
-  <p data-lang="en"><strong>Epistemic Quarantine Notice:</strong> None of the four exploratory hypotheses below are claimed as proven theorems, nor do they appear in the core 4-page submission PDF (<a href="VMAD_Research_Statement_2026-12-01.pdf"><code>VMAD_Research_Statement_2026-12-01.pdf</code></a>). They are preserved here strictly as <strong>conditional long-horizon conceptual extrapolations</strong> that remain free of theorem-level contradictions (respecting <code>dim H<sub>closed</sub> = 1</code>, global unitarity, exact Lorentz invariance, and Litinski/Carnot–Landauer FTQC ceilings). Readers evaluating VMAD's concrete 6-month deliverables should focus exclusively on <a href="research-statement.html">Pillars I–III</a>.</p>
-  <p data-lang="zh"><strong>认识论隔离声明：</strong> 本页收录的四项前瞻探索均<strong>不属于</strong>已证定理，且已完全移出 4 页提交级 PDF（<a href="VMAD_Research_Statement_2026-12-01.pdf"><code>VMAD_Research_Statement_2026-12-01.pdf</code></a>）。它们仅作为在 W2 闭合宇宙代数与具身容错计算边界约束下、<strong>不触发 Banks 幺正维数悖论与跨体系互斥</strong>的长期概念推演予以独立存留。评估本项目核心定量交付物请直接查阅 <a href="research-statement.html">支柱 I–III</a>。</p>
+<p data-lang="en">These notes explore consequences of the W2 framework under additional assumptions. The <a href="research-statement.html">archived research statement</a> and its <a href="VMAD_Research_Statement_2026-12-01.pdf">original PDF</a> document the narrower model considered at the time.</p>
+<p data-lang="zh">本页在附加假设下讨论 W2 框架的可能推论。<a href="research-statement.html">研究说明存档</a>和<a href="VMAD_Research_Statement_2026-12-01.pdf">原始 PDF</a>保留当时采用的模型范围。</p>
 </div>
 
 <div class="card">

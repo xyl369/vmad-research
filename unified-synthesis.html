@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Full Theory &amp; W2 Architecture (v2026.12.01) | VMAD — Xiaoyi Li</title>
-  <meta name="description" content="Complete W2 three-tier de Sitter / closed-universe theoretical architecture, Pillar I-III derivations, A3 QFT renormalization trilemma, Litinski O(d^3) embodied FTQC bounds, and experimental red lines R1-R6." />
+  <title>Theoretical Framework | VMAD Archive · Xiaoyi Li</title>
+  <meta name="description" content="The 1 December 2026 theoretical framework, its assumptions and subsequent corrections." />
   <style>
 :root { --ink:#1e293b; --muted:#475569; --line:#dbe3ec; --accent:#1d4e78; --accent-soft:#eef4fa; --soft:#f8fafc; }
 * { box-sizing: border-box; }
@@ -40,19 +40,23 @@ code { font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace; 
 footer { max-width:1020px; margin:0 auto; padding:18px 24px 36px; border-top:1px solid var(--line); font-size:12.8px; color:var(--muted); }
 html[data-language="en"] [data-lang="zh"] { display:none !important; }
 html[data-language="zh"] [data-lang="en"] { display:none !important; }
+.archive-note { padding:15px 18px; margin:0 0 22px; border-left:4px solid #92601c; color:#392e21; background:#fff8e9; font-size:15px; line-height:1.55; }
+.archive-note p { margin:0; color:inherit; }
+.archive-note a { color:#174e75; text-decoration:underline; text-underline-offset:3px; }
+.archive-note strong { color:#704609; }
 </style>
 </head>
 <body>
 <header class="top">
   <a class="identity" href="index.html">Xiaoyi Li · VMAD</a>
   <nav class="topnav">
-    <a href="index.html"><span data-lang="en">Overview</span><span data-lang="zh">总览</span></a>
+    <a href="index.html"><span data-lang="en">Current papers</span><span data-lang="zh">近期论文</span></a>
     <a href="research-statement.html"><span data-lang="en">Research Statement</span><span data-lang="zh">研究说明</span></a>
     <a href="unified-synthesis.html" class="active"><span data-lang="en">Full Theory</span><span data-lang="zh">完整理论</span></a>
     <a href="evolution-and-audit.html"><span data-lang="en">Evolution &amp; Audit</span><span data-lang="zh">演进与审计</span></a>
     <a href="frontier-outlook.html"><span data-lang="en">Frontier Outlook</span><span data-lang="zh">前沿展望</span></a>
     <a href="bibliography.html"><span data-lang="en">Bibliography (1,247)</span><span data-lang="zh">文献目录 (1,247)</span></a>
-    <a href="VMAD_Research_Statement_2026-12-01.pdf">PDF ↗</a>
+    <a href="VMAD_Research_Statement_2026-12-01.pdf">VMAD PDF · 2026-12-01 ↗</a>
     <a href="https://github.com/xyl369/vmad-research" target="_blank" rel="noopener">GitHub ↗</a>
     <a href="https://orcid.org/0009-0000-0482-2376" target="_blank" rel="noopener">ORCID ↗</a>
   </nav>
@@ -62,6 +66,10 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
   </div>
 </header>
 <main class="wrap">
+<aside class="archive-note">
+  <p data-lang="en"><strong>VMAD archive · 14 Dec 2026 update</strong><br>The estimated decoherence probability of 0.109 on Earth and the planetary comparisons need a new derivation. The 1.5 Hz cutoff was a model input. The LIGO O3b sensitivity curves alone do not establish that limit.<br><a href="index.html">Current quantum computing papers and code</a> · <a href="evolution-and-audit.html#corrections">Corrections</a></p>
+  <p data-lang="zh"><strong>VMAD 研究档案 · 2026 年 12 月 14 日更新</strong><br>地球退相干概率 0.109 及跨天体比较均需重新推导，现已停用。1.5 Hz 是算例设定的截断频率，单凭 LIGO O3b 灵敏度曲线无法确定这一上限。<br><a href="index.html">查看量子计算论文和代码</a> · <a href="evolution-and-audit.html#corrections">勘误说明</a></p>
+</aside>
 
 <p class="eyebrow" data-lang="en">Unified Theoretical Specification · Single-Background W2 Consolidation (v2026.12.01)</p>
 <p class="eyebrow" data-lang="zh">统一理论定本 · W2 单一主背景收口版（v2026.12.01）</p>
@@ -160,8 +168,8 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
     <tr><th>Red Line</th><th data-lang="en">Experimental Platform &amp; Falsification Observable</th><th data-lang="zh">实验平台与否决判据</th></tr>
   </thead>
   <tbody>
-    <tr><td><code>R1</code></td><td data-lang="en">Terrestrial &amp; lunar optical lattice clocks (<code>&Delta;&phi;=0.942 rad</code> at <code>&delta;=3&times;10<sup>&minus;16</sup></code>) and macroscopic BMV interferometry testing ULDM+LAGEOS Earth-to-Moon tidal ratio (<code>0.109 &rarr; 8.12&times;10<sup>&minus;3</sup></code>).</td><td data-lang="zh">地面/月球光晶格钟近场相移与宏观 BMV 干涉仪检验 ULDM+LAGEOS 月地潮汐梯度比（<code>0.109 &rarr; 8.12&times;10<sup>&minus;3</sup></code>）。</td></tr>
-    <tr><td><code>R2</code></td><td data-lang="en">LVK O3/O4 SGWB scalar-polarization cross-correlation + LAGEOS/LLR fifth-force + CMB &Delta;N<sub>eff</sub> constraining surviving <code>&sigma;<sub>&epsilon;</sub> &le; 1.55&times;10<sup>&minus;20</sup></code> (ULDM) &amp; <code>5.98&times;10<sup>&minus;23</sup></code> (DR).</td><td data-lang="zh">LVK SGWB 标量偏振互相关 + LAGEOS/LLR + CMB &Delta;N<sub>eff</sub> 联合检验双通道残存包络。</td></tr>
+    <tr><td><code>R1</code></td><td data-lang="en">The optical clock example assumes &delta;=3&times;10<sup>&minus;16</sup> and gives &Delta;&phi;=0.942 rad in one second. The separate Earth–Moon BMV comparison starting at 0.109 has been <a href="evolution-and-audit.html#corrections">withdrawn</a>.</td><td data-lang="zh">光钟算例在假定 &delta;=3&times;10<sup>&minus;16</sup> 时得到 1 秒相移 0.942 rad。以 0.109 为起点的地月 BMV 比较已<a href="evolution-and-audit.html#corrections">撤下</a>。</td></tr>
+    <tr><td><code>R2</code></td><td data-lang="en">LVK O3/O4 SGWB scalar-polarization cross-correlation + LAGEOS/LLR fifth-force + CMB &Delta;N<sub>eff</sub> proposed for testing the original model values <code>&sigma;<sub>&epsilon;</sub> &le; 1.55&times;10<sup>&minus;20</sup></code> (ULDM) &amp; <code>5.98&times;10<sup>&minus;23</sup></code> (DR).</td><td data-lang="zh">LVK SGWB 标量偏振互相关 + LAGEOS/LLR + CMB &Delta;N<sub>eff</sub> 拟用于检验原模型的两组参数。</td></tr>
     <tr><td><code>R3</code></td><td data-lang="en">LRO Diviner 240 m thermal radiometry on lunar PSRs (<code>112.6–868.0 W</code> +1 K pixel veto) &amp; LGWA 2025 <code>l=2</code> lunar seismic normal modes.</td><td data-lang="zh">LRO Diviner 月球 PSR 红外量热（<code>112.6–868.0 W</code> 升温 1 K 红线）与 LGWA 月震四极模。</td></tr>
     <tr><td><code>R4</code></td><td data-lang="en">ICESat-2 East Antarctic surface subsidence (<code>~1–10 MW</code> veto vs. <code>3.20–32.04 kW</code> zero-melt floor) &amp; IGETS superconducting gravimeters.</td><td data-lang="zh">ICESat-2 东南极冰面沉降监测与 IGETS 超导重力仪。</td></tr>
     <tr><td><code>R5</code></td><td data-lang="en">Ancient mica paleo-detectors, seismic/lunar-seismic transits, pulsar timing arrays &amp; space gradiometry probing the <code>55 g–10<sup>17</sup> g</code> macro-DM window.</td><td data-lang="zh">古云母径迹、地震/月震穿通、脉冲星计时阵与空间引力梯度仪检验 <code>55 g–10<sup>17</sup> g</code> 宏观暗物质窗口。</td></tr>
