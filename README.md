@@ -10,17 +10,23 @@ How should a decoder use a burst location when that location is uncertain? The s
 
 [Read the preprint](https://github.com/xyl369/surface-code-burst-decoding/blob/main/manuscript/main.pdf) · [Code and reproduction instructions](https://github.com/xyl369/surface-code-burst-decoding) · [Simulation results](https://github.com/xyl369/surface-code-burst-decoding/blob/main/data/paper_a_burst_results.json#L1374-L1460) · [Zenodo 10.5281/zenodo.24884881](https://doi.org/10.5281/zenodo.24884881)
 
-## Superconducting quantum computing resources · v2.2.0
+## Erasure statistics for layout and code selection · Work in progress
+
+Which erasure statistics suffice to rank layouts of a quantum code? How does the answer change when the decision is which code family can meet a fixed workload and deadline at the lowest installed power within a risk budget?
+
+The [seven-site example](https://xyl369.github.io/vmad-research/#code-selection) compares two Steane layouts under synthetic erasure models with identical one-site and pairwise probabilities. The preferred layout reverses. The manuscript is in preparation.
+
+## Earlier resource estimates for superconducting processors · v2.2.0
 
 *Internal Background Limits, Modular Erasure Overhead, and Cryogenic Power Trade-offs in Superconducting Fault-Tolerant Quantum Computation*
 
-This companion study estimates how radiation, mechanical stress, modular error recovery and cryogenic wiring affect reliable computation. The estimates depend on the hardware and environmental assumptions. The archived model records its surface-code calibration as v1.2.0 in the [dataset metadata](https://github.com/xyl369/embodied-ftqc-bounds/blob/main/data/coupled_ftqc_v2_results.json#L1-L47).
+This companion study estimates how radiation, mechanical stress, modular error recovery and cryogenic wiring affect reliable computation. The annual gate counts omit a separate budget for residual magic-state errors and lack a verified supply schedule. They cannot certify an end-to-end failure probability of 1%. The archived model records its surface-code calibration as v1.2.0 in the [dataset metadata](https://github.com/xyl369/embodied-ftqc-bounds/blob/main/data/coupled_ftqc_v2_results.json#L1-L47).
 
 [Read the preprint](https://github.com/xyl369/embodied-ftqc-bounds/blob/main/manuscript/main.pdf) · [Code and reproduction instructions](https://github.com/xyl369/embodied-ftqc-bounds) · [Model results](https://github.com/xyl369/embodied-ftqc-bounds/blob/main/data/coupled_ftqc_v2_results.json) · [Zenodo 10.5281/zenodo.24885016](https://doi.org/10.5281/zenodo.24885016)
 
 ## VMAD research archive
 
-This repository hosts the bilingual website and earlier **Vacuum Metastability and Anomalous Decoherence (VMAD)** material. Each quantum computing study has its own code, data and citation record in the repositories above. Neither study relies on the scalar-noise hypothesis.
+This repository hosts the bilingual website and earlier **Vacuum Metastability and Anomalous Decoherence (VMAD)** material. The two archived quantum computing preprints have separate repositories and citation records. The computing studies do not assume the scalar-noise hypothesis.
 
 **Correction · 14 December 2026**
 

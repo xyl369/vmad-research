@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Xiaoyi Li | Quantum error correction and fault-tolerant computing</title>
 <meta name="author" content="Xiaoyi Li">
-<meta name="description" content="Paired simulations of surface-code decoders under burst localization error, a model of superconducting quantum computing resources, and the VMAD research archive.">
+<meta name="description" content="Xiaoyi Li’s research on surface-code decoding, correlated erasures and code selection, with earlier superconducting resource estimates and the VMAD archive.">
 <meta name="theme-color" content="#faf9f5">
 <style>
 :root{--bg:#faf9f5;--ink:#142e3d;--soft:#465e68;--sub:#546971;--accent:#08685e;--rust:#99451c;--rule:#cfd8d6;--paper:#fff;--serif:Georgia,"Times New Roman","Songti SC","Noto Serif CJK SC",serif;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
@@ -73,6 +73,19 @@ th{color:var(--soft);font-weight:500;font-size:13px}
 th:last-child,td:last-child{text-align:right;white-space:nowrap;padding-left:10px}
 td:last-child{font:500 17px var(--mono)}
 .model .links{margin-top:18px}
+#code-selection figure{min-width:0}
+#code-selection .kicker{letter-spacing:.06em}
+#code-selection table{table-layout:fixed;margin:12px 0 14px}
+#code-selection :is(th,td):not(:first-child){text-align:center;padding-left:0;white-space:normal}
+#code-selection tbody td{font:500 17px var(--mono)}
+#code-selection tbody th{font-size:15px;color:var(--ink)}
+#code-selection .prefer{background:#e5f3ee;color:#07574c;font-weight:700}
+#code-selection summary{cursor:pointer;color:var(--accent);font-weight:550;font-size:14px}
+#code-selection details{border-top:1px solid var(--rule);padding-top:12px;margin-top:15px;font-size:14px}
+#code-selection details p{margin-top:10px;color:var(--soft)}
+#code-selection code{font:13px/1.8 var(--mono);word-spacing:.16em}
+#code-selection .meta{font-size:13px}
+#resources .scope{border-left:2px solid #bcccce;padding-left:14px;font-size:14px}
 .archive{padding:45px 0}
 .archive h2{font-size:32px}
 .archive .text>*+*{margin-top:14px}
@@ -99,6 +112,7 @@ noscript{font-size:14px}
 <span data-lang="en">Xiaoyi Li</span><span data-lang="zh">李小毅 · Xiaoyi Li</span></a>
 <nav>
 <a href="#decoding" data-en="Decoding" data-zh="解码研究">Decoding</a>
+<a href="#code-selection" data-en="Code selection" data-zh="纠错码选择">Code selection</a>
 <a href="#resources" data-en="Resource estimates" data-zh="资源估算">Resource estimates</a>
 <a href="#archive" data-en="VMAD archive" data-zh="VMAD 档案">VMAD archive</a>
 <a href="https://orcid.org/0009-0000-0482-2376">ORCID ↗</a>
@@ -153,13 +167,47 @@ noscript{font-size:14px}
 <p data-lang="zh">硬扩圈和软扩圈都向外增加一个间距，新增区域的错误概率分别设为 0.75 和 0.09。边缘化方法对可能的圆心按高斯分布加权，标准差为一个间距。各方法均用最小权完美匹配。仅凭发生突发时的计数，还无法判断计入安静轮误报后的长期净收益。</p>
 </div>
 </div>
+<section class="study" id="code-selection">
+<div class="text">
+<p class="kicker" data-en="Work in progress  /  16 Dec 2026" data-zh="在研项目  /  2026 年 12 月 16 日">Work in progress  /  16 Dec 2026</p>
+<h2 data-lang="en">Which erasure statistics matter for choosing a code?</h2>
+<h2 data-lang="zh">选择纠错码时，要保留哪些擦除统计量？</h2>
+<p data-lang="en">A burst can erase several modules at once. If a processor records how often each module and each pair are lost, can an engineer still decide where to place the seven qubits of a Steane code?</p>
+<p data-lang="zh">一次突发可能让多个模块同时丢失。如果处理器只记录各模块和每对模块的擦除频率，工程师还能据此决定如何放置 Steane 码的七个量子比特吗？</p>
+<p data-lang="en">I study two decisions. One ranks layouts of the same code. The other selects the lower-power code family for a fixed workload, deadline and risk budget. A loss common to every layout cancels in a ranking but can still put an entire family over budget.</p>
+<p data-lang="zh">我研究两种选择。一种是为同一码挑选布局，另一种是在任务量、期限和风险预算固定时，选择所需装机功率更低的码族。所有布局共有的一项风险在排序时会抵消，却可能让整个码族超出预算。</p>
+<p class="meta" data-lang="en">Theoretical study with synthetic inputs. The manuscript is in preparation. The <a href="#resources">earlier resource study</a> has a separate citation record.</p>
+<p class="meta" data-lang="zh">理论研究采用合成输入，文稿准备中。<a href="#resources">早期资源估算论文</a>有独立的引用记录。</p>
+</div>
+<figure aria-labelledby="example-title">
+<h3 id="example-title" data-en="Same pair rates, opposite layout choices" data-zh="成对擦除率相同，布局选择却相反">Same pair rates, opposite layout choices</h3>
+<p class="footnote" data-lang="en" style="margin-top:10px">In each synthetic model, every site is erased with probability 3/7 and every pair is erased together with probability 1/7. The table gives the probability that perfect recovery fails.</p>
+<p class="footnote" data-lang="zh" style="margin-top:10px">在两种合成模型中，每个站点被擦除的概率都是 3/7，每对站点同时被擦除的概率都是 1/7。表中是无法完美恢复量子态的概率。</p>
+<table aria-labelledby="example-title">
+<thead><tr><th scope="col" data-en="Erasure model" data-zh="擦除模型">Erasure model</th><th scope="col" data-en="Layout I" data-zh="布局 I">Layout I</th><th scope="col" data-en="Layout II" data-zh="布局 II">Layout II</th></tr></thead>
+<tbody><tr><th scope="row">X</th><td>7/7</td><td class="prefer">3/7</td></tr>
+<tr><th scope="row">Y</th><td class="prefer">3/7</td><td>7/7</td></tr></tbody></table>
+<figcaption data-lang="en">Only two equal-cost layouts are compared. With perfectly flagged erasures, layout II has lower loss under X and layout I under Y.</figcaption>
+<figcaption data-lang="zh">只比较两种成本相同的布局，假定擦除位置标记准确。模型 X 下布局 II 更好，模型 Y 下布局 I 更好。</figcaption>
+<details>
+<summary data-en="Check the seven triples" data-zh="展开核对七组三站擦除">Check the seven triples</summary>
+<p data-lang="en">Each trigger erases one of the seven triples in its row, uniformly at random. For example, 123 means sites 1, 2 and 3.</p>
+<p data-lang="zh">每次触发从相应一行等概率抽取一组三站擦除。例如，123 表示站点 1、2、3 同时被擦除。</p>
+<p><code>X &nbsp;123 145 246 356 167 257 347<br>Y &nbsp;124 135 236 456 167 257 347</code></p>
+<p data-lang="en">For the <a href="https://arxiv.org/abs/2610.18905">Steane code</a>, a three-site erasure prevents perfect recovery exactly when it forms a line of the layout’s Fano plane. The lines for layout I are row X. Swapping sites 3 and 4 gives layout II and row Y. Each row contains every pair once. The rows share three triples.</p>
+<p data-lang="zh">对 <a href="https://arxiv.org/abs/2610.18905">Steane 码</a>，恰好擦除三个站点时，只有三点构成该布局的法诺平面直线才无法完美恢复。布局 I 的直线就是 X 行。交换站点 3 和 4 得到布局 II，对应 Y 行。每行中的每对站点都只出现一次，两行恰有三组相同。</p>
+</details>
+</figure>
+</section>
 <section class="study" id="resources">
 <div class="text">
-<p class="kicker" data-en="Resource estimation  /  Preprint 2.2.0" data-zh="资源估算  /  预印本 2.2.0">Resource estimation  /  Preprint 2.2.0</p>
-<h2 data-lang="en">How many reliable T gates fit into a year?</h2>
-<h2 data-lang="zh">一年内能可靠执行多少个 T 门？</h2>
-<p data-lang="en">This model of a superconducting quantum computer optimizes code distance under a power limit and a 1% total logical failure budget. It uses baseline fits for both memory bases and selected 198 μs phase-burst simulations from the decoding study. The single-round disks above are a separate experiment.</p>
-<p data-lang="zh">这项超导量子计算机建模研究在功率上限和 1% 总逻辑失败预算下优化码距。模型使用解码研究的双基存储基线拟合和部分 198 微秒相位突发数据。上图的单轮圆盘属于另一组实验。</p>
+<p class="kicker" data-en="Earlier study  /  Preprint 2.2.0" data-zh="早期研究  /  预印本 2.2.0">Earlier study  /  Preprint 2.2.0</p>
+<h2 data-lang="en">Power and error budgets for superconducting processors</h2>
+<h2 data-lang="zh">超导量子处理器的功率与错误预算</h2>
+<p data-lang="en">This study estimates annual T-gate counts under different background radiation and cooling assumptions. It uses memory fits and selected 198 μs phase-burst simulations from the decoding study.</p>
+<p data-lang="zh">这项研究估算不同辐射本底与制冷条件下的年度 T 门数，使用了解码研究中的存储基线拟合和部分 198 微秒相位突发模拟。</p>
+<p class="scope" data-lang="en">The 1% budget covers the errors counted in this model. The calculation omits a separate allowance for residual magic-state errors and does not verify a factory schedule, so these counts cannot establish end-to-end reliability.</p>
+<p class="scope" data-lang="zh">1% 预算只覆盖模型计入的错误。计算没有单列魔术态输出的残余错误，也未验证工厂供态排程，因此这些门数无法保证整项任务的可靠性。</p>
 <div class="links">
 <a title="Internal Background Limits, Modular Erasure Overhead, and Cryogenic Power Trade-offs in Superconducting Fault-Tolerant Quantum Computation" href="https://zenodo.org/records/24885016/files/FTQC_Background_Modular_Cryogenic_Bounds_v2.2.0.pdf" data-en="Read paper · PDF ↗" data-zh="预印本 · PDF ↗">Read paper · PDF ↗</a>
 <a href="https://github.com/xyl369/embodied-ftqc-bounds#reproduce-from-a-clean-checkout" data-en="Reproduction notes" data-zh="复算说明">Reproduction notes</a>
@@ -167,7 +215,7 @@ noscript{font-size:14px}
 </div>
 </div>
 <div class="model">
-<h3 data-en="A modeled comparison at 10 MW" data-zh="10 MW 下的模型比较">A modeled comparison at 10 MW</h3>
+<h3 data-en="10 MW scenario · v2.2.0" data-zh="10 MW 情景估算 · v2.2.0">10 MW scenario · v2.2.0</h3>
 <p data-lang="en">Deep LNGS shielding, a [[4,1,2]] outer code, 4 K SFQ control and stainless-steel wiring below 4 K. The model treats each burst as a chip erasure.</p>
 <p data-lang="zh">设定深层 LNGS 屏蔽环境、[[4,1,2]] 外码、4 K SFQ 控制与 4 K 以下不锈钢布线。此情形将每次突发都视为整片擦除。</p>
 <table><thead><tr><th scope="col" data-en="Circuit board background" data-zh="电路板本底假设">Circuit board background</th><th scope="col" data-en="T gates / year" data-zh="T 门数 / 年">T gates / year</th></tr></thead>
@@ -182,8 +230,8 @@ noscript{font-size:14px}
 <div class="text">
 <p class="kicker" data-en="Research history  /  2026" data-zh="研究沿革  /  2026">Research history  /  2026</p>
 <h2 data-en="VMAD archive" data-zh="VMAD 研究档案">VMAD archive</h2>
-<p data-lang="en">My earlier work on vacuum metastability and anomalous decoherence led to a question about the physical cost of preserving quantum information. The two studies above address parts of that question within conventional error and resource models. They do not test a vacuum mechanism.</p>
-<p data-lang="zh">早期对真空亚稳态与异常退相干的研究引出了一个问题，保存量子信息需要付出怎样的物理代价？上面两项研究用常规噪声和资源模型回答其中一部分。两项研究都没有检验真空机制。</p>
+<p data-lang="en">My earlier work on vacuum metastability and anomalous decoherence led to a question about the physical cost of preserving quantum information. The studies above use conventional error and resource models. They do not test a vacuum mechanism.</p>
+<p data-lang="zh">早期对真空亚稳态与异常退相干的研究引出了一个问题，保存量子信息需要付出怎样的物理代价？上述研究在常规噪声和资源模型下回答其中一部分，均未检验真空机制。</p>
 </div>
 <div>
 <ul>
