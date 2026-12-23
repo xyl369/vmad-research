@@ -1,20 +1,25 @@
 cff-version: 1.2.0
-message: "If you use these verification suites or cite the VMAD audited research dossier, please cite it using the metadata below."
+message: "Cite the dated VMAD software using this repository snapshot. Use the separate Zenodo records for the November baseline and the QEC papers."
 type: software
-title: "VMAD Verification Suite: Local Spacetime No-Go Bounds, Embodied FTQC Three-Stage Resource Limits, Solar-System Frontier & Energy-Consistent Scalar-Noise Exclusion"
-abstract: "Executable Python/SymPy/SciPy numerical and symbolic verification suites, embodied fault-tolerant quantum computation resource bounds (Litinski Table-1 O(d^3) + Carnot-Landauer cooling), decoupled pure-physics Solar-System frontier, joint LIGO O3b / cosmological energy-budget exclusion plot, and 3-round audited theoretical dossier for the VMAD foundational physics programme."
+title: "VMAD verification programs for conditional scalar-noise and computing-resource examples"
+abstract: "The December archive contains historical models and script outputs. Spectral scales are assumed inputs. The single-detector comparison supplies no statistical exclusion. See the dated corrections and replay instructions in the repository."
 version: "2026.12.01"
 date-released: "2026-12-01"
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.24553242"
-    description: "Zenodo Concept DOI (all versions) for the VMAD Verification Suite"
-  - type: doi
-    value: "10.5281/zenodo.24553243"
-    description: "Archived Zenodo Software Release v2026.11.26 baseline"
-  - type: doi
-    value: "10.5281/zenodo.24553100"
-    description: "Archived Zenodo Working Paper baseline (2026.11.26)"
+commit: "a3d74056eae10a0f1cbd9e3fbe10b94f6d68d378"
+references:
+  - type: software
+    title: "VMAD Consistency Suite: Rigidity No-Go Bounds, Solar-System Node Trade-Off Projection, Conformal Closure & LIGO O3b Spectral Exclusion"
+    authors:
+      - family-names: "Li"
+        given-names: "Xiaoyi"
+    version: "2026.11.26"
+    doi: "10.5281/zenodo.24553243"
+  - type: report
+    title: "VMAD: Emergent-Spacetime Architecture, Vacuum Metastability & Anomalous Decoherence Functions, and Solar-System Physical Information-Node Bounds"
+    authors:
+      - family-names: "Li"
+        given-names: "Xiaoyi"
+    doi: "10.5281/zenodo.24553100"
 authors:
   - family-names: "Li"
     given-names: "Xiaoyi"

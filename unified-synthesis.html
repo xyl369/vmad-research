@@ -44,6 +44,14 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
 .archive-note p { margin:0; color:inherit; }
 .archive-note a { color:#174e75; text-decoration:underline; text-underline-offset:3px; }
 .archive-note strong { color:#704609; }
+.wrap {overflow-wrap:anywhere}
+.table-wrap {max-width:100%}
+.table-wrap table {min-width:min(730px,150vw)}
+.question-box a, .archive-note a {text-underline-offset:3px}
+.question-box code {white-space:normal}
+.bib-controls input,.bib-controls select {min-width:0;max-width:100%}
+details.archive-figure summary {color:#1d4e78;font-weight:600;cursor:pointer}
+:target {scroll-margin-top:15px}
 </style>
 </head>
 <body>
@@ -52,7 +60,7 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
   <nav class="topnav">
     <a href="index.html"><span data-lang="en">Current papers</span><span data-lang="zh">近期论文</span></a>
     <a href="research-statement.html"><span data-lang="en">Research Statement</span><span data-lang="zh">研究说明</span></a>
-    <a href="unified-synthesis.html" class="active"><span data-lang="en">Full Theory</span><span data-lang="zh">完整理论</span></a>
+    <a href="unified-synthesis.html" class="active"><span data-lang="en">Model &amp; scope</span><span data-lang="zh">模型与范围</span></a>
     <a href="evolution-and-audit.html"><span data-lang="en">Evolution &amp; Audit</span><span data-lang="zh">演进与审计</span></a>
     <a href="frontier-outlook.html"><span data-lang="en">Frontier Outlook</span><span data-lang="zh">前沿展望</span></a>
     <a href="bibliography.html"><span data-lang="en">Bibliography (1,247)</span><span data-lang="zh">文献目录 (1,247)</span></a>
@@ -69,19 +77,15 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
 <aside class="archive-note">
   <p data-lang="en"><strong>VMAD archive · 14 Dec 2026 update</strong><br>The estimated decoherence probability of 0.109 on Earth and the planetary comparisons need a new derivation. The 1.5 Hz cutoff was a model input. The LIGO O3b sensitivity curves alone do not establish that limit.<br><a href="index.html">Current quantum computing papers and code</a> · <a href="index.html?lang=en#code-selection">Research on code selection</a> · <a href="evolution-and-audit.html#corrections">Corrections</a></p>
   <p data-lang="zh"><strong>VMAD 研究档案 · 2026 年 12 月 14 日更新</strong><br>地球退相干概率 0.109 及跨天体比较均需重新推导，现已停用。1.5 Hz 是算例设定的截断频率，单凭 LIGO O3b 灵敏度曲线无法确定这一上限。<br><a href="index.html">查看量子计算论文和代码</a> · <a href="index.html?lang=zh#code-selection">纠错码选择研究进展</a> · <a href="evolution-and-audit.html#corrections">勘误说明</a></p>
+<p data-lang="en"><a href="evolution-and-audit.html#scope-20261221">21 Dec 2026 · corrected equations, evidence and reference links</a></p>
+<p data-lang="zh"><a href="evolution-and-audit.html?lang=zh#scope-20261221">2026 年 12 月 21 日 · 方程、证据范围与书目勘误</a></p>
 </aside>
 
-<p class="eyebrow" data-lang="en">Unified Theoretical Specification · Single-Background W2 Consolidation (v2026.12.01)</p>
-<p class="eyebrow" data-lang="zh">统一理论定本 · W2 单一主背景收口版（v2026.12.01）</p>
-
-<h1 data-lang="en">Full Theory Specification: W2 Three-Tier Operator-Algebra Architecture, EFT Obstructions &amp; Embodied FTQC</h1>
-<h1 data-lang="zh">完整理论规范：W2 三层算子代数架构、有效场论硬障碍与具身容错量子计算</h1>
-
-<h2 data-lang="en">1. Resolving Cross-Framework Mutually Exclusive Backgrounds</h2>
-<h2 data-lang="zh">一、消除跨体系物理背景互斥性（W2 单一主背景）</h2>
-
-<p data-lang="en">Round-3 foundational auditing identified two theorem-level tensions and seven framework-level incompatibilities in earlier drafts that drew simultaneously from AdS holography, &Lambda;&gt;0 de Sitter algebras, condensed-matter lattice emergence, and swampland conjectures. To eliminate every structural contradiction, VMAD <code>v2026.12.01</code> locks onto a single primary background (<strong>W2: &Lambda;&gt;0 de Sitter / Closed-Universe Operator Algebras &amp; QRF</strong>) and demotes or retires all incompatible premises:</p>
-<p data-lang="zh">第三轮物理背景互斥性审查指出，早期版本同时征引 AdS 全息、&Lambda;&gt;0 de Sitter 代数、格点凝聚态涌现与沼泽地猜想会产生结构性框架冲突。为此，<code>v2026.12.01</code> 确立唯一主背景（<strong>W2：&Lambda;&gt;0 de Sitter / 闭合宇宙算子代数与 QRF</strong>），并对全部互斥背景逐项处置：</p>
+<p data-lang="en" class="eyebrow">Archive · 1 Dec 2026 model · 21 Dec corrections</p>
+<p data-lang="zh" class="eyebrow">档案 · 2026 年 12 月 1 日模型 · 12 月 21 日勘误</p><h1 data-lang="en">VMAD working model and open assumptions</h1>
+<h1 data-lang="zh">VMAD 工作模型与待验证假设</h1><h2 data-lang="en">1. What W2 assumes</h2>
+<h2 data-lang="zh">一、W2 的假设</h2><p data-lang="en">The three layers below describe different proposed regimes. A common map would have to preserve the accessible observables, state predictions and time evolution in their shared limit. That matching remains open.</p>
+<p data-lang="zh">三层分别描述候选适用区间。要把它们视为同一物理模型，还需给出映射，并在共同极限保持可访问观测量、态的预测和时间演化。</p>
 
 <div class="table-wrap">
 <table>
@@ -92,8 +96,8 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
     <tr>
       <td><strong>W2 Layer 1</strong> (Harlow–Usatyuk–Zhao, <em>JHEP</em> 02 (2026) 108)</td>
       <td><span class="badge b-info">PRIMARY CONTEXT</span></td>
-      <td data-lang="en">Global closed-universe <code>dim H<sub>closed</sub>=1</code> with observer-induced non-isometric encoding map. Prevents Banks-type unitary Hilbert-dimension paradoxes (unitary evolution cannot change dimension).</td>
-      <td data-lang="zh">闭合宇宙全局一维希尔伯特空间 + 观察者非等距映射，从线性代数上彻底杜绝“幺正演化改变维数”的 Banks 悖论。</td>
+<td data-lang="en">The cited closed-universe construction assumes a one-dimensional global space and an observer-dependent non-isometric encoding. Extending this to our Universe requires a separate argument.</td>
+<td data-lang="zh">所引闭合宇宙构造使用一维全局空间和与观察者有关的非等距编码。将其用于现实宇宙还需单独论证。</td>
     </tr>
     <tr>
       <td><strong>W2 Layer 2</strong> (Finite-<code>G<sub>N</sub></code> Type I<sub>n</sub>)</td>
@@ -104,8 +108,8 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
     <tr>
       <td><strong>W2 Layer 3</strong> (CLPW <em>JHEP</em> 02 (2023) 082 &amp; QRF)</td>
       <td><span class="badge b-ok">WORKING LAYER</span></td>
-      <td data-lang="en">Semiclassical <code>G<sub>N</sub>&rarr;0, t&ll;T<sub>TCC</sub>&approx;2 Tyr</code> static-patch Type II<sub>1</sub> crossed product &cong; Page–Wootters relational time &cong; perspective-neutral QRF.</td>
-      <td data-lang="zh">半经典静区工作层，支撑具身观察者时间演化、热力学熵与局域退相干分析。</td>
+<td data-lang="en">The semiclassical static-patch crossed product, Page–Wootters time and quantum reference frames motivate a comparison. Their equivalence in W2 remains to be shown.</td>
+<td data-lang="zh">比较半经典静区交叉积、Page–Wootters 关系时间与量子参考系。三者在 W2 中的等价性仍待证明。</td>
     </tr>
     <tr>
       <td><strong>AdS Holography</strong> (RT, Python's Lunch, QEC)</td>
@@ -116,8 +120,8 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
     <tr>
       <td><strong>Jacobson Equilibrium &amp; Three-Channel Division</strong></td>
       <td><span class="badge b-no">RETIRED</span></td>
-      <td data-lang="en">Causal sets lack spatial lattices; lattice SMG / string-nets require lattices and transmit <code>O(1)</code> radiative Lorentz violation to low energies (Collins et al., <em>PRL</em> 93, 191301 (2004)).</td>
-      <td data-lang="zh">因果集无晶格，格点对称质量生成与弦网必有晶格且经辐射修正破坏低能洛伦兹不变性（Collins 等 <em>PRL</em> 2004），构造互斥，正式退役。</td>
+<td data-lang="en">The December framework set these proposals aside because no common microscopic construction was specified.</td>
+<td data-lang="zh">12 月版本暂不采用这些方案，原因是缺乏统一的微观构造。</td>
     </tr>
   </tbody>
 </table>
@@ -126,54 +130,63 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
 <h2 data-lang="en">2. Pillar I Mathematical Structure: Conformal Action, Flanagan Bound &amp; A3 Trilemma</h2>
 <h2 data-lang="zh">二、支柱 I 数学结构：共形作用量、Flanagan 树图硬约束与 A3 重整化三难</h2>
 
-<div class="callout">
-  <p data-lang="en"><strong>Exact Conformal Decomposition (SymPy Verified):</strong> Under Jordan&ndash;Einstein transformation <code>g<sub>&mu;&nu;</sub><sup>J</sup> = e<sup>2&delta;</sup> g<sub>&mu;&nu;</sub><sup>E</sup></code> with <code>&delta; &equiv; &minus;&frac12; ln(&eta;/&eta;<sub>0</sub>)</code>, the scalar kinetic prefactor is <code>&minus;2(2&omega;+3)</code> and the Einstein-frame potential transforms as <code>U<sub>E</sub> = e<sup>4&delta;</sup> V<sub>eff</sub></code>. For <code>2&omega;+3 &gt; 0</code>, exterior Dirichlet gradient energy obeys <code>E<sub>grad</sub> &ge; [c<sup>4</sup>(2&omega;+3)/(2G<sub>0</sub>)] R &delta;<sup>2</sup></code>, forbidding macroscopic stiffness reduction. At the Palatini boundary <code>&omega; = &minus;3/2</code>, kinetic energy vanishes identically, but algebraic elimination of <code>&delta;</code> with pinning mass <code>&Lambda;<sub>&delta;</sub></code> yields the tree-level dimension-8 contact operator <code>L<sub>eff</sub> = +(T<sub>SM</sub>)<sup>2</sup>/(2&Lambda;<sub>&delta;</sub><sup>4</sup>)</code> (Flanagan 2004).</p>
-  <p data-lang="zh"><strong>精确共形分解（SymPy 核验）：</strong> 在 <code>g<sub>&mu;&nu;</sub><sup>J</sup>=e<sup>2&delta;</sup>g<sub>&mu;&nu;</sub><sup>E</sup></code> 下，标量动能系数为 <code>&minus;2(2&omega;+3)</code>。当 <code>2&omega;+3&gt;0</code> 时，狄利克雷梯度墙封死所有宏观软壳方案；在 Palatini 边界 <code>&omega;=&minus;3/2</code> 处动能项恒为零，但代数消去 <code>&delta;</code> 立即诱导树图 8 维接触算符 <code>L<sub>eff</sub>=+(T<sub>SM</sub>)<sup>2</sup>/(2&Lambda;<sub>&delta;</sub><sup>4</sup>)</code>（Flanagan 2004），由 LHC 希格斯四次耦合、<code>WW/hh</code> 幺正性与四顶夸克强制锁定 <strong><code>&Lambda;<sub>&delta;</sub> &ge; 1 TeV</code></strong>。</p>
+<div class="callout" id="tree">
+<p data-lang="en">In the archived Jordan–Einstein decomposition with g<sup>J</sup> = e<sup>2δ</sup>g<sup>E</sup>, the scalar kinetic coefficient is −2(2ω+3). At ω = −3/2 this coefficient vanishes. The statement applies to that scalar sector only. Eliminating δ in the assumed tree-level pinning model gives the contact term T<sub>SM</sub>²/(2Λ<sub>δ</sub>⁴).</p>
+<p data-lang="zh">在原稿的 Jordan–Einstein 分解 g<sup>J</sup> = e<sup>2δ</sup>g<sup>E</sup> 中，标量动能系数为 −2(2ω+3)。ω = −3/2 时该系数为零，这一结论只涉及该标量项。按给定树级钉扎模型消去 δ 得到接触项 T<sub>SM</sub>²/(2Λ<sub>δ</sub>⁴)。</p><p data-lang="en">The <a href="verification/verify_nogo_bounds.py">script</a> samples discrete scales. Its example criterion (8π)<sup>1/4</sup>Λ<sub>δ</sub> &gt; 2 TeV gives a threshold near 893 GeV. The 1 TeV sample passes. Inferring an LHC limit requires the EFT validity range, channel cross sections and an experimental likelihood.</p>
+<p data-lang="zh"><a href="verification/verify_nogo_bounds.py">脚本</a>扫描离散标度。以 (8π)<sup>1/4</sup>Λ<sub>δ</sub> &gt; 2 TeV 为树级判据，临界值约 893 GeV，1 TeV 样点通过。推断 LHC 实验限值还需要有效场论适用范围、相关通道截面与实验似然。</p>
 </div>
 
 <div class="table-wrap">
 <table>
   <thead>
-    <tr><th>Scale &Lambda;<sub>&delta;</sub></th><th>|&Delta;&lambda;<sub>h4</sub>/&lambda;<sub>SM</sub>|</th><th>WW/hh Unitarity &radic;s</th><th>4-Top &Lambda;<sub>6,t</sub></th><th>Pinning u<sub>pin</sub> (&delta;<sub>*</sub>=10<sup>&minus;16</sup>)</th><th>Tuning E<sub>air</sub>/E<sub>pin</sub> (121 m<sup>3</sup>)</th></tr>
+    <tr><th>Scale &Lambda;<sub>&delta;</sub></th><th>|&Delta;&lambda;<sub>h4</sub>/&lambda;<sub>SM</sub>|</th><th>WW/hh · <span data-lang="en">tree-level test</span><span data-lang="zh">树级判据</span> &radic;s</th><th>4-Top &Lambda;<sub>6,t</sub></th><th>Pinning u<sub>pin</sub> (&delta;<sub>*</sub>=10<sup>&minus;16</sup>)</th><th>Tuning E<sub>air</sub>/E<sub>pin</sub> (121 m<sup>3</sup>)</th></tr>
   </thead>
   <tbody>
-    <tr><td>1.0 GeV</td><td>1.51&times;10<sup>10</sup> <span class="badge b-no">EXCLUDED</span></td><td>2.2 GeV <span class="badge b-no">EXCLUDED</span></td><td>0.01 GeV <span class="badge b-no">EXCLUDED</span></td><td>1.04&times;10<sup>5</sup> J/m<sup>3</sup></td><td>1.03&times;10<sup>&minus;4</sup></td></tr>
-    <tr><td>100.0 GeV</td><td>1.51&times;10<sup>2</sup> <span class="badge b-no">EXCLUDED</span></td><td>223.9 GeV <span class="badge b-no">EXCLUDED</span></td><td>81.8 GeV <span class="badge b-no">EXCLUDED</span></td><td>1.04&times;10<sup>13</sup> J/m<sup>3</sup></td><td>1.03&times;10<sup>&minus;12</sup></td></tr>
-    <tr><td><strong>1,000.0 GeV</strong></td><td><strong>1.51&times;10<sup>&minus;2</sup></strong> <span class="badge b-ok">LHC SAFE</span></td><td><strong>2.24 TeV</strong> <span class="badge b-ok">LHC SAFE</span></td><td><strong>8.17 TeV</strong> <span class="badge b-ok">LHC SAFE</span></td><td><strong>1.04&times;10<sup>17</sup> J/m<sup>3</sup></strong></td><td><strong>1.03&times;10<sup>&minus;16</sup></strong></td></tr>
+    <tr><td>1.0 GeV</td><td>1.51&times;10<sup>10</sup></td><td>2.2 GeV <span data-lang="en">below threshold</span><span data-lang="zh">低于阈值</span></td><td>0.01 GeV</td><td>1.04&times;10<sup>5</sup> J/m<sup>3</sup></td><td>1.03&times;10<sup>&minus;4</sup></td></tr>
+    <tr><td>100.0 GeV</td><td>1.51&times;10<sup>2</sup></td><td>223.9 GeV <span data-lang="en">below threshold</span><span data-lang="zh">低于阈值</span></td><td>81.8 GeV</td><td>1.04&times;10<sup>13</sup> J/m<sup>3</sup></td><td>1.03&times;10<sup>&minus;12</sup></td></tr>
+    <tr><td><strong>1,000.0 GeV</strong></td><td><strong>1.51&times;10<sup>&minus;2</sup></strong></td><td><strong>2.24 TeV</strong> <span data-lang="en">pass</span><span data-lang="zh">通过</span></td><td><strong>8.17 TeV</strong></td><td><strong>1.04&times;10<sup>17</sup> J/m<sup>3</sup></strong></td><td><strong>1.03&times;10<sup>&minus;16</sup></strong></td></tr>
   </tbody>
 </table>
 </div>
 
-<p data-lang="en"><strong>A3 QFT Renormalization Trilemma:</strong> (1) Exact Weyl symmetry renders &delta; unobservable; (2) fixing Jordan cutoff &mu;<sub>J</sub> breaks Sakharov induced gravity and retains <code>e<sup>4&delta;</sup>&Delta;&Lambda;<sub>J</sub></code>; (3) fixing Einstein scale &mu;<sub>E</sub> activates the QCD trace anomaly, inducing WEP violation (MICROSCOPE <em>PRL</em> 2022) and &alpha;<sub>EM</sub> drift. Resolving whether 1-loop <code>Z<sub>&delta;</sub>(&mu;)</code> completes a universal No-Go theorem is deferred as a long-term conditional EFT audit.</p>
-<p data-lang="zh"><strong>A3 量子场论重整化三难：</strong>（1）真 Weyl 标度不变不可观测；（2）固定 Jordan 截断 &mu;<sub>J</sub> 破坏 Sakharov 诱导引力并留存 <code>e<sup>4&delta;</sup>&Delta;&Lambda;<sub>J</sub></code>；（3）固定 Einstein 标度 &mu;<sub>E</sub> 触发 QCD 迹反常，直接受 MICROSCOPE 与原子钟约束。单圈 <code>Z<sub>&delta;</sub>(&mu;)</code> 审计列为长期条件 EFT 开放项。</p>
+<p data-lang="en">The archived analysis discusses a Weyl symmetry and two cutoff prescriptions. Any observable fifth force or drift of coupling constants depends on the loop corrections and the matter coupling. A quantitative prediction for that model remains open.</p>
+<p data-lang="zh">原稿讨论 Weyl 对称性及两种截断方案。第五力或耦合常数漂移能否出现取决于圈修正和物质耦合。仍需针对具体模型推导可观测量。</p>
 
-<h2 data-lang="en">3. Pillar II Mathematical Structure: Embodied FTQC Three-Stage Resource Bounds</h2>
-<h2 data-lang="zh">三、支柱 II 数学结构：具身容错量子计算三阶段资源边界</h2>
+<section id="budgets"><h2 data-lang="en">3. Which equations produced the December table?</h2>
+<h2 data-lang="zh">三、12 月算力表使用了哪组方程？</h2><p data-lang="en">The <a href="research-statement.html#capacity">archived table</a> follows the script. The previous page charged decoding and syndrome disposal differently and used a different failure budget. The two changes partly offset one another.</p>
+<p data-lang="zh"><a href="research-statement.html?lang=zh#capacity">原始算力表</a>采用脚本口径。旧网页对解码和综合征擦除的计价不同，失效预算也不同。两项改动的影响部分抵消。</p><p data-lang="en">Let C count T gates over t = 31,557,600 seconds, T denote ambient temperature, and d denote continuous code distance. h₂ is binary entropy in bits.</p>
+<p data-lang="zh">C 表示 t = 31,557,600 秒内的 T 门总数，T 是环境温度，d 是连续码距，h₂ 为以 2 为底的二元熵。</p><p><code>E = min(Pt, Mc²), M = 1,000 kg, q = k<sub>B</sub>T ln 2, V = 63d³, η = 0.2, c<sub>dec</sub> = 10, p = 0.001, p<sub>L</sub> = 0.1(p/0.01)<sup>(d+1)/2</sup></code></p><div class="table-wrap"><table><thead><tr><th><span data-lang="en">Accounting</span><span data-lang="zh">口径</span></th><th><span data-lang="en">Energy</span><span data-lang="zh">能耗式</span></th><th><span data-lang="en">Failure budget</span><span data-lang="zh">失效预算</span></th></tr></thead><tbody><tr><td><a href="https://github.com/xyl369/vmad-research/blob/55b0ba92c0f6bc4d99b84bcbf92d643748662d2a/unified-synthesis.html#L154-L157"><span data-lang="en">Previous page</span><span data-lang="zh">旧网页</span></a></td><td>C(1+c<sub>dec</sub>)Vq/η = E</td><td>Cp<sub>L</sub> = 0.01</td></tr><tr><td><a href="https://github.com/xyl369/vmad-research/blob/55b0ba92c0f6bc4d99b84bcbf92d643748662d2a/verification/verify_embodied_observer_bounds.py#L54-L103"><span data-lang="en">Archived script</span><span data-lang="zh">历史脚本</span></a></td><td>C[(q/η)(1+Vh₂(p))+qVc<sub>dec</sub>] = E</td><td>31.5d Cp<sub>L</sub> = 0.1</td></tr></tbody></table></div><div class="question-box">
+<p data-lang="en"><strong>100 MW at 275 K.</strong> The earlier page gives 2.013 × 10²⁷ T gates. Changing only the energy equation gives 1.021 × 10²⁸ and changing only the risk equation gives 1.605 × 10²⁷. Changing both gives 8.177 × 10²⁷, a ratio of 4.063 to the earlier calculation. The difference is entirely in the assumptions.</p>
+<p data-lang="zh"><strong>深海算例，100 MW、275 K。</strong> 旧网页得到 2.013 × 10²⁷ 个 T 门，单改能耗式得到 1.021 × 10²⁸，单改风险式得到 1.605 × 10²⁷。两项同时更改得到 8.177 × 10²⁷，约为旧式的 4.063 倍。差异全部来自模型记账方式。</p>
+</div><div class="table-wrap"><table><thead><tr><th><span data-lang="en">Scenario</span><span data-lang="zh">情景</span></th><th>W</th><th>K</th><th><span data-lang="en">Previous C</span><span data-lang="zh">旧网页 C</span></th><th><span data-lang="en">Script C</span><span data-lang="zh">脚本 C</span></th><th><span data-lang="en">Script d</span><span data-lang="zh">脚本 d</span></th><th><span data-lang="en">Ratio</span><span data-lang="zh">比值</span></th></tr></thead><tbody>
+<tr><td><span data-lang="en">Lunar shadow · passive</span><span data-lang="zh">月极永久阴影区·无源</span></td><td>0.01</td><td>18.1</td><td>8.931 × 10<sup>18</sup></td><td>3.301 × 10<sup>19</sup></td><td>44.32735</td><td>3.696466</td></tr>
+<tr><td><span data-lang="en">Lunar shadow · +1 K</span><span data-lang="zh">月极永久阴影区·升温1K</span></td><td>112.6</td><td>20.0</td><td>5.344 × 10<sup>22</sup></td><td>2.076 × 10<sup>23</sup></td><td>52.06425</td><td>3.885013</td></tr>
+<tr><td><span data-lang="en">East Antarctica</span><span data-lang="zh">南极东部</span></td><td>32,040.0</td><td>263.0</td><td>9.862 × 10<sup>23</sup></td><td>3.885 × 10<sup>24</sup></td><td>54.65049</td><td>3.938923</td></tr>
+<tr><td><span data-lang="en">Lunar lava tube</span><span data-lang="zh">月面熔岩管</span></td><td>360.0</td><td>250.0</td><td>1.471 × 10<sup>22</sup></td><td>5.677 × 10<sup>22</sup></td><td>50.91861</td><td>3.859817</td></tr>
+<tr><td><span data-lang="en">Deep ocean</span><span data-lang="zh">地球深海</span></td><td>100,000,000.0</td><td>275.0</td><td>2.013 × 10<sup>27</sup></td><td>8.177 × 10<sup>27</sup></td><td>61.39810</td><td>4.062826</td></tr>
+<tr><td><span data-lang="en">Europa</span><span data-lang="zh">木卫二</span></td><td>10,000,000,000.0</td><td>273.0</td><td>1.660 × 10<sup>29</sup></td><td>6.848 × 10<sup>29</sup></td><td>65.29748</td><td>4.125187</td></tr>
+<tr><td><span data-lang="en">Enceladus</span><span data-lang="zh">土卫二</span></td><td>100,000.0</td><td>273.0</td><td>2.806 × 10<sup>24</sup></td><td>1.111 × 10<sup>25</sup></td><td>55.57747</td><td>3.957309</td></tr>
+<tr><td><span data-lang="en">L4/L5 &amp; lunar DRO</span><span data-lang="zh">L4/L5 与月球远距逆行轨道</span></td><td>100.0</td><td>30.0</td><td>3.254 × 10<sup>22</sup></td><td>1.261 × 10<sup>23</sup></td><td>51.62375</td><td>3.875425</td></tr>
+</tbody></table></div><p data-lang="en"><a href="replay/budgets.csv">Eight scenarios and both partial substitutions · CSV</a> · <a href="replay/budgets.py">Reproduce with Python</a> · <a href="verification/verification_output_2026-12-01.txt">Archived log</a></p>
+<p data-lang="zh"><a href="replay/budgets.csv">八行结果与单项替换 · CSV</a> · <a href="replay/budgets.py">Python 复算</a> · <a href="verification/verification_output_2026-12-01.txt">历史日志</a></p><p data-lang="en">The script treats 63d³ and 31.5d as model inputs. The comment attributing 31.5 to a 10,000-qubit entry should be set aside. Matching a reference volume in <a href="https://arxiv.org/abs/1905.06903">Litinski, Table 1</a> does not establish a universal factory cost or duration. Implementing a design requires discrete distances, timing, factory yield and output errors, cooling and correlated noise.</p>
+<p data-lang="zh">脚本把 63d³ 和 31.5d 作为模型输入。脚本注释将 31.5 归于 10,000 比特条目的说法应停用。还原 <a href="https://arxiv.org/abs/1905.06903">Litinski 表 1</a> 的一个参考体积，无法确立通用工厂成本或耗时。判断可交付门数还需离散码距、调度、工厂产率及输出错误、制冷与关联噪声。</p><p data-lang="en"><a href="https://arxiv.org/abs/1405.4883">Bravyi, Suchara and Vargo</a> obtain quadratic exact decoding for a surface-code setting with independent X and Z errors and noiseless syndrome extraction. <a href="https://arxiv.org/abs/1310.3235">Iyer and Poulin</a> treat a general stabilizer decoding problem. Worst-case hardness does not classify every correlated instance.</p>
+<p data-lang="zh"><a href="https://arxiv.org/abs/1405.4883">Bravyi、Suchara 和 Vargo</a> 的精确二次解码适用于特定表面码、独立 X/Z 错误与无噪综合征提取。<a href="https://arxiv.org/abs/1310.3235">Iyer 和 Poulin</a> 讨论一般稳定子码的解码困难性。最坏情形不能直接推广到每个关联噪声实例。</p></section>
 
-<ul>
-  <li data-lang="en"><strong>Coupled Self-Consistent Equations:</strong> For ambient thermal rejection power <code>P<sub>env</sub></code> over time <code>&tau;</code> (mass-energy capped at <code>E<sub>budget</sub> = min(P<sub>env</sub>&tau;, Mc<sup>2</sup>)</code>) and Carnot–Landauer cost <code>E<sub>bit</sub> = k<sub>B</sub>T<sub>env</sub> ln 2 / &eta;<sub>C</sub></code>, total magic-state T-gate throughput <code>C<sub>T</sub></code> and surface-code distance <code>d</code> satisfy:
-  <br><code>C<sub>T</sub> &middot; (1 + c<sub>dec</sub>) &middot; 63.0 d<sup>3</sup> &middot; E<sub>bit</sub> = E<sub>budget</sub></code> &nbsp; coupled with &nbsp; <code>C<sub>T</sub> &middot; 0.1 (p<sub>phys</sub>/p<sub>th</sub>)<sup>(d+1)/2</sup> = &epsilon;<sub>tot</sub> = 10<sup>&minus;2</sup></code>.</li>
-  <li data-lang="zh"><strong>自洽耦合方程组：</strong> 对环境稳态热排斥功率 <code>P<sub>env</sub></code>、总能量预算 <code>E<sub>budget</sub>=min(P<sub>env</sub>&tau;, Mc<sup>2</sup>)</code> 与 Carnot–Landauer 单比特擦除能耗 <code>E<sub>bit</sub>=k<sub>B</sub>T<sub>env</sub> ln 2/&eta;<sub>C</sub></code>，T 门总吞吐 <code>C<sub>T</sub></code> 与表面码距 <code>d</code> 满足自洽联立方程：
-  <br><code>C<sub>T</sub> &middot; (1 + c<sub>dec</sub>) &middot; 63.0 d<sup>3</sup> &middot; E<sub>bit</sub> = E<sub>budget</sub></code> 且 <code>C<sub>T</sub> &middot; 0.1 (p<sub>phys</sub>/p<sub>th</sub>)<sup>(d+1)/2</sup> = &epsilon;<sub>tot</sub> = 10<sup>&minus;2</sup></code>。</li>
-  <li data-lang="en"><strong>External Benchmark &amp; Decoding Precision:</strong> Anchored to Litinski (<em>Quantum</em> 3, 205 (2019), Table 1: <code>9.365&times;10<sup>6</sup></code> vs. <code>9.37&times;10<sup>6</sup></code> at <code>d=49</code>). Strictly respects Bravyi–Suchara–Vargo (<em>PRA</em> 2014) <code>O(n<sup>2</sup>)</code> exact MLD for 2D surface codes vs. Iyer–Poulin (2015) #P-completeness for general non-planar/correlated codes (symmetric near-threshold test yields <code>6.07&times;</code> uplift, still <code>8.42&times;10<sup>8</sup>&times;</code> below Landauer).</li>
-  <li data-lang="zh"><strong>外部基准与解码复杂度精确界定：</strong> 直接校准 Litinski (2019) Table 1；严格区分 BSV (2014) 2D 表面码 <code>O(n<sup>2</sup>)</code> 精确解码与 Iyer–Poulin (2015) 非平面/关联码 #P-完全性；并核验 Williams (STOC 2025) 经典空间压缩不破坏量子宽度与 Bekenstein 界。</li>
-</ul>
-
-<h2 data-lang="en">4. Pillar III &amp; Six Experimental Red Lines (<code>R1–R6</code>)</h2>
-<h2 data-lang="zh">四、支柱 III 与六条实验观测红线（<code>R1–R6</code>）</h2>
+<h2 data-lang="en">4. Proposed measurements and required calibration</h2>
+<h2 data-lang="zh">四、候选观测与所需标定</h2>
 
 <div class="table-wrap">
 <table>
   <thead>
-    <tr><th>Red Line</th><th data-lang="en">Experimental Platform &amp; Falsification Observable</th><th data-lang="zh">实验平台与否决判据</th></tr>
+<tr><th>ID</th><th><span data-lang="en">Proposed measurement and limits</span><span data-lang="zh">候选观测与适用条件</span></th></tr>
   </thead>
   <tbody>
-    <tr><td><code>R1</code></td><td data-lang="en">The optical clock example assumes &delta;=3&times;10<sup>&minus;16</sup> and gives &Delta;&phi;=0.942 rad in one second. The separate Earth–Moon BMV comparison starting at 0.109 has been <a href="evolution-and-audit.html#corrections">withdrawn</a>.</td><td data-lang="zh">光钟算例在假定 &delta;=3&times;10<sup>&minus;16</sup> 时得到 1 秒相移 0.942 rad。以 0.109 为起点的地月 BMV 比较已<a href="evolution-and-audit.html#corrections">撤下</a>。</td></tr>
-    <tr><td><code>R2</code></td><td data-lang="en">LVK O3/O4 SGWB scalar-polarization cross-correlation + LAGEOS/LLR fifth-force + CMB &Delta;N<sub>eff</sub> proposed for testing the original model values <code>&sigma;<sub>&epsilon;</sub> &le; 1.55&times;10<sup>&minus;20</sup></code> (ULDM) &amp; <code>5.98&times;10<sup>&minus;23</sup></code> (DR).</td><td data-lang="zh">LVK SGWB 标量偏振互相关 + LAGEOS/LLR + CMB &Delta;N<sub>eff</sub> 拟用于检验原模型的两组参数。</td></tr>
-    <tr><td><code>R3</code></td><td data-lang="en">LRO Diviner 240 m thermal radiometry on lunar PSRs (<code>112.6–868.0 W</code> +1 K pixel veto) &amp; LGWA 2025 <code>l=2</code> lunar seismic normal modes.</td><td data-lang="zh">LRO Diviner 月球 PSR 红外量热（<code>112.6–868.0 W</code> 升温 1 K 红线）与 LGWA 月震四极模。</td></tr>
-    <tr><td><code>R4</code></td><td data-lang="en">ICESat-2 East Antarctic surface subsidence (<code>~1–10 MW</code> veto vs. <code>3.20–32.04 kW</code> zero-melt floor) &amp; IGETS superconducting gravimeters.</td><td data-lang="zh">ICESat-2 东南极冰面沉降监测与 IGETS 超导重力仪。</td></tr>
-    <tr><td><code>R5</code></td><td data-lang="en">Ancient mica paleo-detectors, seismic/lunar-seismic transits, pulsar timing arrays &amp; space gradiometry probing the <code>55 g–10<sup>17</sup> g</code> macro-DM window.</td><td data-lang="zh">古云母径迹、地震/月震穿通、脉冲星计时阵与空间引力梯度仪检验 <code>55 g–10<sup>17</sup> g</code> 宏观暗物质窗口。</td></tr>
-    <tr><td><code>R6</code></td><td data-lang="en">Cryogenic superconducting surface-code experiments measuring secondary cosmic-ray muon correlated burst errors &amp; multi-stage cryostat heat-leak budgets (<code>Stim</code> benchmark).</td><td data-lang="zh">低温超导表面码实验测量宇宙线次级 &mu; 子关联突发错误与多级制冷机热漏（对接 <code>Stim</code> 模拟基准）。</td></tr>
+<tr><td>R1</td><td><span data-lang="en">For a 500 THz clock and assumed fractional shift 3 × 10⁻¹⁶, Δφ = 2πνtδ = 0.942 rad in one second. The Earth estimate of 0.109 and its extrapolations are withdrawn.</span><span data-lang="zh">设光钟频率 500 THz、相对频偏 3 × 10⁻¹⁶，1 秒相移 Δφ = 2πνtδ = 0.942 rad。地球 0.109 及跨天体外推已撤回。</span></td></tr>
+<tr><td>R2</td><td><span data-lang="en">A scalar-polarization search requires a response model, background and cross-detector statistic. The <a href="research-statement.html#spectrum">1.5 Hz example</a> assumed a spectral scale.</span><span data-lang="zh">标量偏振搜索需要响应模型、背景和跨探测器统计量。<a href="research-statement.html?lang=zh#spectrum">1.5 Hz 示例</a>预设了频谱尺度。</span></td></tr>
+<tr><td>R3</td><td><span data-lang="en">Lunar polar shadow is a thermal environment. A 1 K increase in a nominal 240 m pixel gives 112.6–868 W in the example, conditional on emissivity, background and filling fraction.</span><span data-lang="zh">月极永久阴影区与月背地理范围不同。假设 240 米像元升温 1 K，算例为 112.6–868 W，结果取决于发射率、背景及填充因子。</span></td></tr>
+<tr><td>R4</td><td><span data-lang="en">East Antarctic ice. The 3.20–32.04 kW zero-melt scenario and the approximate 1–10 MW subsidence scenario require different calibration of heat transport and ice motion.</span><span data-lang="zh">东南极算例中，3.20–32.04 kW 来自零融化假设，约 1–10 MW 对应沉降情景。两者分别需要热输运与冰流标定。</span></td></tr>
+<tr><td>R5</td><td><span data-lang="en">The 55 g to 10¹⁷ g illustrative macro dark-matter interval needs a speed distribution, interaction cross section, exposure and detector efficiency for an abundance test.</span><span data-lang="zh">宏观暗物质的 55 g 至 10¹⁷ g 为示例质量范围。检验丰度还要给出速度分布、截面、曝光与探测效率。</span></td></tr>
+<tr><td>R6</td><td><span data-lang="en">Radiation bursts and cooling loads provide a conventional baseline. The author’s Stim results are simulations. Comparisons with measurements from the literature require a shared calibration and uncertainty model.</span><span data-lang="zh">辐射突发与制冷热漏提供常规物理基线。作者的 Stim 结果来自仿真。与文献实测比较还需共同的标定方法及不确定度模型。</span></td></tr>
   </tbody>
 </table>
 </div>
@@ -189,7 +202,16 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
   function setLang(l){ root.setAttribute('data-language',l); root.setAttribute('lang',l); btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.language===l?'true':'false')); try{localStorage.setItem('vmad_lang',l);}catch(e){} }
   const q=new URLSearchParams(window.location.search).get('lang'); let i=(q==='zh'||q==='en')?q:'en';
   if(!q){try{const s=localStorage.getItem('vmad_lang'); if(s==='zh'||s==='en') i=s;}catch(e){}}
-  setLang(i); btns.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.language)));
+  setLang(i); btns.forEach(b=>b.addEventListener('click',()=>changeLanguage(b.dataset.language)));
+  function changeLanguage(next) {
+    setLang(next);
+    try {
+      const url = new URL(location.href);
+      url.searchParams.set('lang',next);
+      history.replaceState(null,'',url.href);
+    } catch (_) {}
+    document.dispatchEvent(new Event('vmad-language'));
+  }
 })();
 </script>
 </body>

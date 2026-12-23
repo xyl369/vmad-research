@@ -35,6 +35,14 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
 .archive-note p { margin:0; color:inherit; }
 .archive-note a { color:#174e75; text-decoration:underline; text-underline-offset:3px; }
 .archive-note strong { color:#704609; }
+.wrap {overflow-wrap:anywhere}
+.table-wrap {max-width:100%}
+.table-wrap table {min-width:min(730px,150vw)}
+.question-box a, .archive-note a {text-underline-offset:3px}
+.question-box code {white-space:normal}
+.bib-controls input,.bib-controls select {min-width:0;max-width:100%}
+details.archive-figure summary {color:#1d4e78;font-weight:600;cursor:pointer}
+:target {scroll-margin-top:15px}
 </style>
 </head>
 <body>
@@ -43,7 +51,7 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
   <nav class="topnav">
     <a href="index.html"><span data-lang="en">Current papers</span><span data-lang="zh">近期论文</span></a>
     <a href="research-statement.html"><span data-lang="en">Research Statement</span><span data-lang="zh">研究说明</span></a>
-    <a href="unified-synthesis.html"><span data-lang="en">Full Theory</span><span data-lang="zh">完整理论</span></a>
+    <a href="unified-synthesis.html"><span data-lang="en">Model &amp; scope</span><span data-lang="zh">模型与范围</span></a>
     <a href="evolution-and-audit.html"><span data-lang="en">Evolution &amp; Audit</span><span data-lang="zh">演进与审计</span></a>
     <a href="frontier-outlook.html" class="active"><span data-lang="en">Frontier Outlook</span><span data-lang="zh">前沿展望</span></a>
     <a href="bibliography.html"><span data-lang="en">Bibliography (1,247)</span><span data-lang="zh">文献目录 (1,247)</span></a>
@@ -60,6 +68,8 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
 <aside class="archive-note">
   <p data-lang="en"><strong>VMAD archive · 14 Dec 2026 update</strong><br>These conjectures are separate from the surface-code simulations and superconducting hardware models.<br><a href="index.html">Current quantum computing papers and code</a> · <a href="index.html?lang=en#code-selection">Research on code selection</a> · <a href="evolution-and-audit.html#corrections">Corrections</a></p>
   <p data-lang="zh"><strong>VMAD 研究档案 · 2026 年 12 月 14 日更新</strong><br>这里保留早期理论猜想。表面码模拟和超导量子计算资源模型均不依赖这些猜想。<br><a href="index.html">查看量子计算论文和代码</a> · <a href="index.html?lang=zh#code-selection">纠错码选择研究进展</a> · <a href="evolution-and-audit.html#corrections">勘误说明</a></p>
+<p data-lang="en"><a href="evolution-and-audit.html#scope-20261221">21 Dec 2026 · corrected equations, evidence and reference links</a></p>
+<p data-lang="zh"><a href="evolution-and-audit.html?lang=zh#scope-20261221">2026 年 12 月 21 日 · 方程、证据范围与书目勘误</a></p>
 </aside>
 
 <p data-lang="en">Exploratory notes · December 2026</p>
@@ -75,34 +85,30 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
 
 <div class="card">
   <span class="badge">EXTRAPOLATION 1 · CONDITIONAL ON W2 + NON-ISOMETRIC ENCODING</span>
-  <h2 style="margin-top:4px;" data-lang="en">1. Observer-Relative Phase-Transition Horizon Without Banks' Paradox</h2>
-  <h2 style="margin-top:4px;" data-lang="zh">一、无 Banks 悖论的观察者相对相变计算视界</h2>
-  <p data-lang="en">Unitary evolution cannot change the dimension of a Hilbert space (Banks' argument). Under W2 Layer 1 (Harlow–Usatyuk–Zhao, <em>JHEP</em> 02 (2026) 108), the global closed-universe state has fixed <code>dim H<sub>closed</sub> = 1</code>, while the apparent semiclassical effective Hilbert space seen by an embodied observer arises through a <em>non-isometric code map</em> conditioned on the observer's accessible algebra. Consequently, a vacuum phase transition (e.g., from a &Lambda;&gt;0 de Sitter patch toward a lower-&Lambda; bubble) never alters global unitary dimension; instead, it shifts the <strong>effective observer-relative accessible entropy and fault-tolerant decoding horizon</strong> within the observer's causal diamond.</p>
-  <p data-lang="zh">幺正演化在数学上绝不能改变希尔伯特空间总维数（Banks 论证）。在 W2 Layer 1（Harlow–Usatyuk–Zhao, <em>JHEP</em> 2026）框架下，闭合宇宙全局始终维持 <code>dim H<sub>closed</sub>=1</code>，具身观察者所见的半经典有效态空间源自依赖观察者代数的<em>非等距编码映射</em>。因此，真空相变不会引发全局维数跳变，而是改变观察者因果菱形内的<strong>有效可及熵与具身容错解码视界</strong>。</p>
+<h2 data-lang="en" style="margin-top:4px">1. Accessible states in an observer model</h2>
+<h2 data-lang="zh" style="margin-top:4px">一、观察者模型中的可访问态</h2><p data-lang="en">The one-dimensional global space is a condition of the cited closed-universe construction. A proposed observer encoding can only support claims about records if it preserves the distinguishability required by an explicit readout task. A counterexample would be two predicted distinct records with identical readout distributions.</p>
+<p data-lang="zh">一维全局空间是所引闭合宇宙构造的条件。要从观察者编码推论记录，需验证编码能保留指定读出任务要求的可分辨性。若预期不同的两份记录给出相同的读出分布，就会推翻相应判断。</p>
 </div>
 
 <div class="card">
   <span class="badge">EXTRAPOLATION 2 · AdS HEURISTIC ANALOGY APPLIED TO EMBODIED FTQC</span>
-  <h2 style="margin-top:4px;" data-lang="en">2. Embodied Operational Horizon vs. Abstract Black-Hole &amp; Cosmological Decoding</h2>
-  <h2 style="margin-top:4px;" data-lang="zh">二、具身操作视界与黑洞 / 宇宙学辐射解码边界</h2>
-  <p data-lang="en">If exponential complexity barriers analogous to AdS Python's Lunch (<code>C<sub>dec</sub> ~ 2<sup>&Delta;S/2</sup></code>, strictly labeled an <strong>AdS Heuristic Analogy</strong>) extend qualitatively to finite-temperature gravitational horizons, Pillar II shows that an embodied <code>10<sup>3</sup> kg</code> FTQC operating in realistic Solar-System sinks hits its 1 yr ceiling at <code>&Delta;S<sub>max</sub>/ln 2 &approx; 130–198 qubits</code> (<code>214 qubits</code> at 1 Gyr mass-energy exhaustion)—less than half the abstract Lloyd limit (<code>407 / 467 qubits</code>). Thus, finite-resource physical observers experience a strictly tighter <em>operational complexity horizon</em> than abstract unitary quantum gravity suggests, turning many formally unitary reconstructions into operationally inaccessible sectors.</p>
-  <p data-lang="zh">若类似 AdS Python's Lunch 的指数解码壁垒（严格标注为 <strong>AdS 启发式类比</strong>）在定性上延拓至有限温度引力视界，支柱 II 表明 <code>10<sup>3</sup> kg</code> 具身容错计算机在 1 年期即触顶于 <code>130–198 qubits</code>（1 Gyr 静质能上限 <code>214 qubits</code>），不足抽象 Lloyd 上限的一半。这意味有限热力学资源的实体观察者面临远比抽象幺正引力更收紧的<em>操作复杂性视界</em>。</p>
+<h2 data-lang="en" style="margin-top:4px">2. Assumed decoding cost</h2>
+<h2 data-lang="zh" style="margin-top:4px">二、假设的解码成本</h2><p data-lang="en">The relation n = 2 log₂ C follows if a task costs C = 2<sup>n/2</sup>. A cheaper measurement protocol for the same states, access and error tolerance would invalidate the proposed cost floor. <a href="unified-synthesis.html#budgets">Budget assumptions</a>.</p>
+<p data-lang="zh">只有预设任务成本 C = 2<sup>n/2</sup> 时，才能换算 n = 2 log₂ C。在相同输入态、操作权限和容错率下，若有更廉价的测量协议，相应成本下界就不成立。<a href="unified-synthesis.html?lang=zh#budgets">预算假设</a>。</p>
 </div>
 
 <div class="card">
   <span class="badge">EXTRAPOLATION 3 · PERSPECTIVE-NEUTRAL QRF STRATIFICATION</span>
-  <h2 style="margin-top:4px;" data-lang="en">3. Perspective-Relative Degree-of-Freedom Stratification (Memory vs. Compute Corners)</h2>
-  <h2 style="margin-top:4px;" data-lang="zh">三、视角相对自由度分层（深时存储角 vs 高功算力角）</h2>
-  <p data-lang="en">Coupling Pillar II's pure-physics Solar-System frontier (Figure 2) with perspective-neutral Quantum Reference Frames highlights an unavoidable physical bifurcation for any long-lived physical information system: ultra-cold passive radiative sinks (e.g., 18 K lunar PSRs) achieve <code>~10<sup>91</sup>&times;</code> Arrhenius solid-state preservation at the cost of a <code>2.48&times;10<sup>8</sup>&times;</code> slower FTQC clock than 100 MW convective deep-ocean sinks, separated by a <code>2.564 s</code> relativistic light-time causal gap. Long-baseline physical observability therefore stratifies naturally across thermal, cryogenic, and light-time axes rather than collapsing onto a single optimal habitat.</p>
-  <p data-lang="zh">将支柱 II 的太阳系纯物理前沿（图 2）与视角中性 QRF 结合，揭示了任何长寿命物理信息系统都无法规避的物理分叉：极寒被动辐射热沉（如 18 K 月球 PSR）以 <code>2.48&times;10<sup>8</sup>&times;</code> 的算力降速换取 <code>10<sup>91</sup>&times;</code> 的固态阿伦尼乌斯寿命增益，并与深海百兆瓦对流角隔着 <code>2.564 s</code> 的相对论光时鸿沟。</p>
+<h2 data-lang="en" style="margin-top:4px">3. Storage and computation under thermal constraints</h2>
+<h2 data-lang="zh" style="margin-top:4px">三、热约束下的存储和计算</h2><p data-lang="en">The locations in the <a href="research-statement.html#capacity">historical table</a> specify power and cooling conditions. No computing devices were observed there. A change in the assumed heat-removal area or supply schedule could reverse a ranking.</p>
+<p data-lang="zh"><a href="research-statement.html?lang=zh#capacity">历史表格</a>中的地点代表供能和散热条件。没有在这些地点观测到相应的计算设备。改变散热面积或供能时序，可能改变排序。</p>
 </div>
 
 <div class="card">
   <span class="badge">EXTRAPOLATION 4 · STRICT DISTINCTION BETWEEN DEPHASING &amp; BRANCHING</span>
-  <h2 style="margin-top:4px;" data-lang="en">4. Irreversible Record Formation vs. Reversible Stochastic Dephasing</h2>
-  <h2 style="margin-top:4px;" data-lang="zh">四、不可逆宏观记录形成与可逆随机退相干的严格界分</h2>
-  <p data-lang="en">Round-3 verification sharpened a crucial conceptual distinction: classical stochastic scalar-stiffness fluctuations (Pillar III) produce <strong>Hahn-echo reversible phase diffusion</strong> (60–120&times; echo suppression) and therefore do <em>not</em> generate irreversible single-shot macroscopic branching. True operational record formation requires entropic export to an ambient thermal bath constrained by the Carnot–Landauer floor (Pillar II)—linking observer-relative classicality directly to thermodynamics rather than ad-hoc collapse parameters.</p>
-  <p data-lang="zh">第三轮系统复核厘清了一项核心界分：经典随机标量刚度涨落（支柱 III）仅产生可被 <strong>Hahn 自旋回波逆转</strong>（60–120&times; 抑制）的随机相位扩散，本身绝不触发不可逆的单次 Everett 分支；真正的宏观记录形成必须依赖受 Carnot–Landauer 底板约束的环境熵排斥（支柱 II），将观察者相对经典性直接锚定在热力学而非特设坍缩参数之上。</p>
+<h2 data-lang="en" style="margin-top:4px">4. Echoes and records</h2>
+<h2 data-lang="zh" style="margin-top:4px">四、回波与记录</h2><p data-lang="en">An echo can test for reversible components of dephasing. It cannot settle whether a macroscopic record is irreversible or whether branches exist. Compare the pulse-spacing dependence with an independently calibrated noise spectrum before invoking a new source. <a href="research-statement.html#spectrum">Conditional echo example</a>.</p>
+<p data-lang="zh">回波可以检验退相干中的可逆成分。仅凭回波无法判定宏观记录不可逆或分支存在。先用独立标定的噪声谱预报不同脉冲间隔下的衰减，再检验残差。<a href="research-statement.html?lang=zh#spectrum">条件回波算例</a>。</p>
 </div>
 
 </main>
@@ -116,7 +122,16 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
   function setLang(l){ root.setAttribute('data-language',l); root.setAttribute('lang',l); btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.language===l?'true':'false')); try{localStorage.setItem('vmad_lang',l);}catch(e){} }
   const q=new URLSearchParams(window.location.search).get('lang'); let i=(q==='zh'||q==='en')?q:'en';
   if(!q){try{const s=localStorage.getItem('vmad_lang'); if(s==='zh'||s==='en') i=s;}catch(e){}}
-  setLang(i); btns.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.language)));
+  setLang(i); btns.forEach(b=>b.addEventListener('click',()=>changeLanguage(b.dataset.language)));
+  function changeLanguage(next) {
+    setLang(next);
+    try {
+      const url = new URL(location.href);
+      url.searchParams.set('lang',next);
+      history.replaceState(null,'',url.href);
+    } catch (_) {}
+    document.dispatchEvent(new Event('vmad-language'));
+  }
 })();
 </script>
 </body>

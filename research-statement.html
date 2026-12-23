@@ -50,6 +50,14 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
 .archive-note p { margin:0; color:inherit; }
 .archive-note a { color:#174e75; text-decoration:underline; text-underline-offset:3px; }
 .archive-note strong { color:#704609; }
+.wrap {overflow-wrap:anywhere}
+.table-wrap {max-width:100%}
+.table-wrap table {min-width:min(730px,150vw)}
+.question-box a, .archive-note a {text-underline-offset:3px}
+.question-box code {white-space:normal}
+.bib-controls input,.bib-controls select {min-width:0;max-width:100%}
+details.archive-figure summary {color:#1d4e78;font-weight:600;cursor:pointer}
+:target {scroll-margin-top:15px}
 </style>
 </head>
 <body>
@@ -58,7 +66,7 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
   <nav class="topnav">
     <a href="index.html"><span data-lang="en">Current papers</span><span data-lang="zh">近期论文</span></a>
     <a href="research-statement.html" class="active"><span data-lang="en">Research Statement</span><span data-lang="zh">研究说明</span></a>
-    <a href="unified-synthesis.html"><span data-lang="en">Full Theory</span><span data-lang="zh">完整理论</span></a>
+    <a href="unified-synthesis.html"><span data-lang="en">Model &amp; scope</span><span data-lang="zh">模型与范围</span></a>
     <a href="evolution-and-audit.html"><span data-lang="en">Evolution &amp; Audit</span><span data-lang="zh">演进与审计</span></a>
     <a href="frontier-outlook.html"><span data-lang="en">Frontier Outlook</span><span data-lang="zh">前沿展望</span></a>
     <a href="bibliography.html"><span data-lang="en">Bibliography (1,247)</span><span data-lang="zh">文献目录 (1,247)</span></a>
@@ -75,6 +83,8 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
 <aside class="archive-note">
   <p data-lang="en"><strong>VMAD archive · Correction of 14 Dec 2026</strong><br>The estimated decoherence probability of 0.109 on Earth and the planetary comparisons need a new derivation. The 1.5 Hz cutoff was a model input. The LIGO O3b sensitivity curves alone do not establish that limit.<br><a href="index.html">Current quantum computing papers and code</a> · <a href="index.html?lang=en#code-selection">Code selection preprint</a> · <a href="evolution-and-audit.html#corrections">Corrections</a></p>
   <p data-lang="zh"><strong>VMAD 研究档案 · 2026 年 12 月 14 日勘误</strong><br>地球退相干概率 0.109 及跨天体比较均需重新推导，现已停用。1.5 Hz 是算例设定的截断频率，单凭 LIGO O3b 灵敏度曲线无法确定这一上限。<br><a href="index.html">查看量子计算论文和代码</a> · <a href="index.html?lang=zh#code-selection">纠错码选择预印本</a> · <a href="evolution-and-audit.html#corrections">勘误说明</a></p>
+<p data-lang="en"><a href="evolution-and-audit.html#scope-20261221">21 Dec 2026 · corrected equations, evidence and reference links</a></p>
+<p data-lang="zh"><a href="evolution-and-audit.html?lang=zh#scope-20261221">2026 年 12 月 21 日 · 方程、证据范围与书目勘误</a></p>
 </aside>
 
 <p data-lang="en">Archived statement · 1 December 2026</p>
@@ -99,29 +109,30 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
 </p>
 
 <div class="question-box">
-  <p data-lang="en"><strong>Single-Background Consolidation (W2):</strong> Following Round-3 verification (<code>2026-12-01</code>), VMAD enforces a single <strong>&Lambda;&nbsp;&gt;&nbsp;0 de Sitter / closed-universe operator-algebra &amp; QRF</strong> primary background across three strict regimes: <strong>Layer 1</strong> global closed-universe <code>dim H<sub>closed</sub> = 1</code> + non-isometric observer encoding (Harlow–Usatyuk–Zhao, <em>JHEP</em> 02 (2026) 108); <strong>Layer 2</strong> finite-<code>G<sub>N</sub></code> local Type I<sub>n</sub> (tracking unrefereed Chandrasekaran <code>arXiv:2611.34924</code>, excluded from postulates); and <strong>Layer 3</strong> <code>G<sub>N</sub>&rarr;0, t&ll;T<sub>TCC</sub>&approx;2 Tyr</code> semiclassical CLPW Type II<sub>1</sub> crossed product &cong; Page–Wootters &cong; perspective-neutral QRF. <em>Jacobson entanglement equilibrium</em> and the earlier <em>Three-Channel Division</em> are retired (Collins et al., <em>PRL</em> 93, 191301 (2004)); AdS tools (Python's Lunch, holographic QEC) are strictly labeled <strong>[AdS Heuristic Analogy]</strong>.</p>
-  <p data-lang="zh"><strong>单一主背景收口（W2 三层体系）：</strong> 经第三轮系统复核（<code>2026-12-01</code>），VMAD 确立 <strong>&Lambda;&nbsp;&gt;&nbsp;0 de Sitter / 闭合宇宙算子代数与 QRF</strong> 为唯一主背景：<strong>Layer 1</strong> 全局闭合宇宙 <code>dim H<sub>closed</sub>=1</code> + 观察者非等距编码（Harlow–Usatyuk–Zhao, <em>JHEP</em> 02 (2026) 108）；<strong>Layer 2</strong> 有限 <code>G<sub>N</sub></code> 局域 Type I<sub>n</sub>（仅作未审稿前沿追踪，不入公设）；<strong>Layer 3</strong> <code>G<sub>N</sub>&rarr;0, t&ll;T<sub>TCC</sub>&approx;2 Tyr</code> 半经典 CLPW Type II<sub>1</sub> 交叉积 &cong; Page–Wootters &cong; 视角中性 QRF。正式移除 Jacobson 纠缠平衡与“三路同源分工”（Collins 等, <em>PRL</em> 2004）；所有 AdS 工具严格降格标注为 <strong>[AdS 启发式类比]</strong>。</p>
+<p data-lang="en"><strong>W2 working assumptions.</strong> The archived model compares a closed-universe encoding, a proposed finite-gravity observer algebra and a semiclassical static patch. Their mathematical relation is a research question. The <a href="unified-synthesis.html">model notes</a> distinguish assumptions from derivations.</p>
+<p data-lang="zh"><strong>W2 工作假设。</strong> 历史模型比较闭合宇宙编码、有限引力下的候选观察者代数与半经典静区。三者间的数学关系仍是研究问题。<a href="unified-synthesis.html?lang=zh">模型说明</a>列出假定与推导范围。</p>
 </div>
 
-<h2 data-lang="en">1. Pillar I — Local Spacetime Uncontrollability No-Go Bounds</h2>
-<h2 data-lang="zh">一、支柱 I：局部时空不可控性 No-Go 边界</h2>
+<h2 data-lang="en">1. Local control under the assumed action and couplings</h2>
+<h2 data-lang="zh">一、给定作用量与耦合下的局部控制限制</h2>
 
 <ul>
   <li data-lang="en"><strong>UV Firewall Heuristic &amp; Dirichlet Gradient Wall:</strong> Planck entanglement severing over <code>100 m<sup>2</sup></code> scales as <code>7.488&times;10<sup>80</sup> J</code> (heuristic). Canonical scalar-tensor gravity (<code>2&omega;+3&gt;0</code>) enforces <code>&delta;<sup>2</sup> &le; (r<sub>s</sub>/R)/(2&omega;<sub>min</sub>+3)</code>: with Cassini (<code>&omega;<sub>min</sub>&ge;40,000</code>), non-BH objects obey <code>&delta;&lt;3.54&times;10<sup>&minus;3</sup></code>, 1-ton 10 m devices obey <code>&delta;&lt;1.36&times;10<sup>&minus;15</sup></code>, and our early soft-shell Nat&aacute;rio scheme is ruled out at <code>E<sub>grad</sub>&ge;7.22&times;10<sup>47</sup> J</code> (<code>1,193&times; E<sub>BH</sub></code>).</li>
   <li data-lang="zh"><strong>紫外防火墙启发标度与狄利克雷梯度墙：</strong> <code>100 m<sup>2</sup></code> 切断普朗克真空纠缠标度 <code>7.488&times;10<sup>80</sup> J</code>。正则标量-张量引力强制 <code>&delta;<sup>2</sup> &le; (r<sub>s</sub>/R)/(2&omega;<sub>min</sub>+3)</code>，非黑洞物体 <code>&delta;&lt;3.54&times;10<sup>&minus;3</sup></code>、1 吨 10 m 装置 <code>&delta;&lt;1.36&times;10<sup>&minus;15</sup></code>，彻底排除早期软壳方案（<code>E<sub>grad</sub>&ge;7.22&times;10<sup>47</sup> J</code>）。</li>
   <li data-lang="en"><strong>Exact 8&pi; Schwarzschild No-Horizon Ceiling &amp; Crustal Stress Limits:</strong> Exact <code>R<sub>max</sub>=&radic;[3c<sup>4</sup>/(8&pi;G&Delta;&rho;)]</code> (correcting earlier conservative <code>32&pi;</code> by <code>2&times;</code>) yields <code>5.59&times;10<sup>&minus;36</sup> m</code> (Planck), <code>8.32 cm</code> (EW), and <code>39.59 km</code> (QCD; 10 m mass <code>4.30&times;10<sup>20</sup> kg</code>). Static-weight bounds at <code>R=10 m</code> cap &Lambda;<sub>phase</sub> at <code>8.48 keV</code> (air), <code>45.56 keV</code> (seawater), <strong><code>265–301 keV (0.27–0.30 MeV)</code> for realistic granite (150–250 MPa)</strong>, and <code>430.9 keV</code> at 1 GPa.</li>
   <li data-lang="zh"><strong>精确 8&pi; Schwarzschild 无视界截断与地壳承压上限：</strong> 精确 <code>8&pi;</code> 系数给出电弱 <code>8.32 cm</code>、QCD <code>39.59 km</code>（10 m 腔体重 <code>4.30&times;10<sup>20</sup> kg</code>）；静力学承压限制大气 <code>8.48 keV</code>、海水 <code>45.56 keV</code>、<strong>真实花岗岩（150–250 MPa）<code>0.27–0.30 MeV</code></strong>、1 GPa 参考上限 <code>0.431 MeV</code>。</li>
-  <li data-lang="en"><strong>Palatini &omega;&rarr;&minus;3/2 Limit &amp; Flanagan (2004) Tree-Level Contact Bound:</strong> SymPy verifies <code>&minus;2(2&omega;+3)&equiv;0</code> at <code>&omega;=&minus;3/2</code> (<code>S<sub>h</sub>(f)&equiv;0</code>), but algebraic elimination induces <code>L<sub>eff</sub>=+(T<sub>SM</sub>)<sup>2</sup>/(2&Lambda;<sub>&delta;</sub><sup>4</sup>)</code> (Flanagan, <em>PRL</em> 92, 071101). Unitary-gauge Higgs quartic shift (<code>16m<sub>H</sub><sup>2</sup>v<sup>2</sup>/&Lambda;<sub>&delta;</sub><sup>4</sup></code>), longitudinal <code>WW/hh</code> unitarity (<code>&radic;s&approx;2.24&Lambda;<sub>&delta;</sub></code>), and 4-top scale (<code>&radic;2&Lambda;<sub>&delta;</sub><sup>2</sup>/m<sub>t</sub></code>) force <strong><code>&Lambda;<sub>&delta;</sub> &ge; 1 TeV</code></strong>, elevating pinning energy density <code>u<sub>pin</sub></code> by <code>10<sup>12</sup>&times;</code> to <code>&ge;1.04&times;10<sup>17</sup> J/m<sup>3</sup></code> even at <code>&delta;<sub>*</sub>=10<sup>&minus;16</sup></code> (tuning ratio <code>1.03&times;10<sup>&minus;16</sup></code>).</li>
-  <li data-lang="zh"><strong>Palatini &omega;&rarr;&minus;3/2 极限定理与 Flanagan (2004) 树图接触算符：</strong> 虽然 <code>&omega;=&minus;3/2</code> 下无传播引力波（<code>S<sub>h</sub>(f)&equiv;0</code>），但消去代数场产生的 <code>(T<sub>SM</sub>)<sup>2</sup>/(2&Lambda;<sub>&delta;</sub><sup>4</sup>)</code> 经幺正规范 LHC 物理（希格斯四次耦合、<code>WW/hh</code> 幺正性、四顶夸克）强制要求 <strong><code>&Lambda;<sub>&delta;</sub> &ge; 1 TeV</code></strong>，使陡曲率钉扎能量密度底板提高 <code>10<sup>12</sup>&times;</code>（即使 <code>&delta;<sub>*</sub>=10<sup>&minus;16</sup></code> 亦需 <code>1.04&times;10<sup>17</sup> J/m<sup>3</sup></code>）。</li>
+<li data-lang="en">At ω = −3/2 the scalar kinetic coefficient vanishes in the assumed decomposition. Tensor modes are a separate question. In a tree-level contact model the 1 TeV sample passes <a href="unified-synthesis.html#tree">an illustrative test</a>. For δ* = 10⁻¹⁶ its assigned pinning density is 1.04 × 10¹⁷ J/m³. A collider limit would require an experimental analysis.</li>
+<li data-lang="zh">在给定分解中，ω = −3/2 使标量动能系数为零，张量模式需另行讨论。树级接触模型中，1 TeV 样点通过<a href="unified-synthesis.html?lang=zh#tree">示例判据</a>。当 δ* = 10⁻¹⁶ 时，其设定的钉扎能量密度为 1.04 × 10¹⁷ J/m³。碰撞实验限值需另行分析。</li>
   <li data-lang="en"><strong>A3 QFT Renormalization Trilemma &amp; I<sub>h</sub> Quadrupole Immunity:</strong> True Weyl invariance is unobservable; fixed Jordan <code>&mu;<sub>J</sub></code> breaks Sakharov cutoffs and leaves <code>e<sup>4&delta;</sup>&Delta;&Lambda;<sub>J</sub></code>; fixed Einstein <code>&mu;<sub>E</sub></code> triggers the QCD trace anomaly (MICROSCOPE &amp; atomic-clock bounds). All-loop protection is retired as a theorem and deferred as a long-term conditional 1-loop EFT audit. Exact 12-vertex <code>I<sub>h</sub></code> cancellation (<code>l=1..5</code>, <code>&sum;Y<sub>6</sub>=8.0961</code>) suppresses leading <code>l=2</code> dynamical quadrupole coupling.</li>
   <li data-lang="zh"><strong>A3 重整化三难与 I<sub>h</sub> 动态四极免疫：</strong> 公开披露 Weyl 不可观测 / <code>&mu;<sub>J</sub></code> 破 Sakharov / <code>&mu;<sub>E</sub></code> 触发 QCD 迹反常三难，放弃全圈图保护宣称并调为长期条件单圈 EFT 审计项；保留 12 顶点 <code>I<sub>h</sub></code> 抑制 <code>l=2</code> 动态四极辐射的精确代数定理。</li>
 </ul>
 
-<h2 data-lang="en">2. Pillar II — Embodied FTQC Three-Stage Bounds &amp; Pure-Physics Solar-System Frontier</h2>
-<h2 data-lang="zh">二、支柱 II：具身容错量子计算三阶段边界与太阳系纯物理前沿（标准物理框架）</h2>
-
-<p data-lang="en">Externally anchored to <strong>Litinski (<em>Quantum</em> 3, 205 (2019), Table 1)</strong> (verified <code>2&times;39.8&times;49<sup>3</sup>=9.365&times;10<sup>6</sup></code> vs. <code>9.37&times;10<sup>6</sup></code>, <code>&lt;0.05%</code>; conservative envelope <code>63.0 d<sup>3</sup></code> physical qubit-cycles/T-gate) and <strong>Fellous-Asiani et al. (<em>PRX Quantum</em> 2, 040335 (2021))</strong> Carnot–Landauer cooling (<code>E<sub>bit</sub>=k<sub>B</sub>T<sub>env</sub> ln 2/&eta;<sub>C</sub></code>), <code>verify_embodied_observer_bounds.py</code> decomposes embodied T-gate ceilings across 8 real Solar-System sinks (<code>M=10<sup>3</sup> kg, &eta;<sub>C</sub>=0.20, p<sub>phys</sub>=10<sup>&minus;3</sup>, p<sub>th</sub>=10<sup>&minus;2</sup></code>):</p>
-<p data-lang="zh">本支柱完全不依赖任何未证实新物理，直接锚定 <strong>Litinski (<em>Quantum</em> 2019, Table 1)</strong>（复算误差 <code>&lt;0.05%</code>，保守下包络 <code>63.0 d<sup>3</sup></code> 物理量子比特周期/T 门）与 <strong>Fellous-Asiani 等 (<em>PRX Quantum</em> 2021)</strong> Carnot–Landauer 制冷不变性，对太阳系 8 类实测热沉（<code>M=10<sup>3</sup> kg, &eta;<sub>C</sub>=0.20, p<sub>phys</sub>=10<sup>&minus;3</sup></code>）进行三阶段吞吐分解：</p>
+<div id="capacity"><h2 data-lang="en">2. Historical T-gate estimates · 1 December 2026</h2>
+<h2 data-lang="zh">二、T 门总数的历史估算 · 2026 年 12 月 1 日</h2><div class="question-box">
+<p data-lang="en">These eight calculations assume power, temperature, a continuous code distance and a fixed error model. They cannot certify delivery. The deep-ocean example at 100 MW and 275 K gives 8.18 × 10²⁷ T gates under the script and 2.01 × 10²⁷ under the earlier page. Both energy and failure budgets changed.</p>
+<p data-lang="zh">八个算例均预设功率、温度、连续码距与错误模型。实际可交付门数仍需工程验证。100 MW、275 K 深海算例在脚本中为 8.18 × 10²⁷ 个 T 门，在旧网页中为 2.01 × 10²⁷ 个。能耗与失效预算两项均有差异。</p><p data-lang="en"><a href="unified-synthesis.html#budgets">Equations and eight-row comparison</a> · <a href="replay/budgets.csv">Download CSV</a> · <a href="replay/budgets.py">Independent Python calculation</a></p>
+<p data-lang="zh"><a href="unified-synthesis.html?lang=zh#budgets">两套方程与八行对照</a> · <a href="replay/budgets.csv">下载 CSV</a> · <a href="replay/budgets.py">独立复算程序</a></p>
+</div></div>
 
 <div class="table-wrap">
 <table>
@@ -139,7 +150,7 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
   <tbody>
     <tr><td>1a. Lunar PSR Passive (10 mW, 18.1 K)</td><td>1.82&times;10<sup>27</sup></td><td>4.40&times;10<sup>21</sup></td><td><strong>3.30&times;10<sup>19</sup></strong></td><td>4.36&times;10<sup>17</sup></td><td>44.3</td><td>129.7 / 186.0 q</td></tr>
     <tr><td>1b. Lunar PSR Diviner +1 K (112.6 W, 20 K)</td><td>1.86&times;10<sup>31</sup></td><td>2.88&times;10<sup>25</sup></td><td><strong>2.08&times;10<sup>23</sup></strong></td><td>2.63&times;10<sup>21</sup></td><td>52.1</td><td>154.9 / 211.7 q</td></tr>
-    <tr><td>2. East Antarctica Zero-Melt (32 kW, 263 K)</td><td>4.02&times;10<sup>32</sup></td><td>5.44&times;10<sup>26</sup></td><td><strong>3.89&times;10<sup>24</sup></strong></td><td>4.87&times;10<sup>22</sup></td><td>54.7</td><td>163.4 / 213.9 q</td></tr>
+    <tr><td>2. East Antarctica Zero-Melt (32.04 kW, 263 K)</td><td>4.02&times;10<sup>32</sup></td><td>5.44&times;10<sup>26</sup></td><td><strong>3.89&times;10<sup>24</sup></strong></td><td>4.87&times;10<sup>22</sup></td><td>54.7</td><td>163.4 / 213.9 q</td></tr>
     <tr><td>3. Aristarchus Lava Tube (360 W @ 1,000 m<sup>2</sup>)</td><td>4.75&times;10<sup>30</sup></td><td>7.83&times;10<sup>24</sup></td><td><strong>5.68&times;10<sup>22</sup></strong></td><td>7.23&times;10<sup>20</sup></td><td>50.9</td><td>151.2 / 208.1 q</td></tr>
     <tr><td>4. Earth Deep Ocean (100 MW, 275 K)</td><td>1.20&times;10<sup>36</sup></td><td>1.17&times;10<sup>30</sup></td><td><strong>8.18&times;10<sup>27</sup></strong></td><td>1.00&times;10<sup>26</sup></td><td>61.4</td><td>185.4 / 214.0 q*</td></tr>
     <tr><td>5. Europa Ocean* (10 GW, 273 K; unfalsif.)</td><td>1.21&times;10<sup>38</sup></td><td>9.94&times;10<sup>31</sup></td><td><strong>6.85&times;10<sup>29</sup></strong></td><td>8.28&times;10<sup>27</sup></td><td>65.3</td><td>198.2 / 214.0 q*</td></tr>
@@ -149,15 +160,14 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
 </table>
 </div>
 
-<ul>
-  <li data-lang="en"><strong>Symmetric Decoding Audit &amp; Seawater Fix:</strong> By <strong>Bravyi–Suchara–Vargo (<em>PRA</em> 90, 032326, 2014)</strong>, 2D surface-code MLD is polynomial <code>O(n<sup>2</sup>)</code> for independent X/Z noise (Iyer–Poulin 2015 #P-completeness applies to general non-planar/correlated codes). Near-threshold symmetric testing (<code>p<sub>phys</sub>=5&times;10<sup>&minus;3</sup></code>, same <code>c<sub>dec</sub>=10</code>) yields a <code>6.07&times;</code> uplift (still <code>8.42&times;10<sup>8</sup>&times;</code> below Landauer). Williams (STOC 2025) classical workspace is <code>7.73&times;10<sup>9</sup> bits</code> at <code>T=10<sup>18</sup></code>. Exact complex-permittivity seawater 3.3 GHz skin depth is <strong><code>7.30–11.98 mm</code></strong> (<code>tan &delta;=0.27&lt;1</code> invalidating <code>4.38 mm</code>).</li>
-  <li data-lang="zh"><strong>对称解码审计与海水趋肤深度修复：</strong> 严格区分 BSV (2014) 2D 表面码 <code>O(n<sup>2</sup>)</code> 精确解码与 Iyer–Poulin (2015) 非平面/关联码 #P-完全性；近阈值同等 <code>c<sub>dec</sub>=10</code> 检验仅抬升 <code>6.07&times;</code>（仍低于 Landauer 底板 <code>8.42&times;10<sup>8</sup>&times;</code>）。海水 3.3 GHz 损耗角正切 <code>0.27&lt;1</code>，精确复介电常数趋肤深度修正为 <strong><code>7.30–11.98 mm</code></strong>（废止旧版 <code>4.38 mm</code>）。</li>
-</ul>
+<p data-lang="en"><a href="https://arxiv.org/abs/1405.4883">Bravyi, Suchara and Vargo</a> obtain quadratic exact decoding for a surface-code setting with independent X and Z errors and noiseless syndrome extraction. <a href="https://arxiv.org/abs/1310.3235">Iyer and Poulin</a> treat a general stabilizer decoding problem. Worst-case hardness does not classify every correlated instance.</p>
+<p data-lang="zh"><a href="https://arxiv.org/abs/1405.4883">Bravyi、Suchara 和 Vargo</a> 的精确二次解码适用于特定表面码、独立 X/Z 错误与无噪综合征提取。<a href="https://arxiv.org/abs/1310.3235">Iyer 和 Poulin</a> 讨论一般稳定子码的解码困难性。最坏情形不能直接推广到每个关联噪声实例。</p><p data-lang="en">The final column converts the script count C to 2 log₂ C only under an assumed exponential cost. Asterisks on billion-year values indicate the mass–energy cap.</p>
+<p data-lang="zh">末列仅在预设指数成本时按 2 log₂ C 换算。十亿年结果所附星号表示已触及质能上限。</p>
 
 <figure>
   <img src="assets/embodied_observer_complexity_bounds.png" alt="Embodied FTQC Bounds" />
-  <figcaption data-lang="en"><strong>Figure 3.</strong> Three-stage embodied FTQC T-gate ceilings &amp; conditional observer-relative horizon envelopes.</figcaption>
-  <figcaption data-lang="zh"><strong>图 3：</strong> 具身容错量子计算三阶段魔态上限与条件复杂性视界包络。</figcaption>
+<figcaption data-lang="en">Historical Figure 3 · Conditional resource and cost estimates.</figcaption>
+<figcaption data-lang="zh">历史图 3 · 条件性的资源与成本估算。</figcaption>
 </figure>
 
 <h2 data-lang="en">3. Scalar-noise examples from the original model</h2>
@@ -172,19 +182,21 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
   </thead>
   <tbody>
     <tr><td><strong>ULDM Halo + LAGEOS/LLR</strong> (u&le;&rho;<sub>DM,loc</sub>, 2&omega;+3&ge;10<sup>10</sup>)</td><td><strong>1.55&times;10<sup>&minus;20</sup></strong></td><td>1.09&times;10<sup>&minus;31</sup> (nil)</td><td><span data-lang="en"><strong>Withdrawn comparison</strong></span><span data-lang="zh"><strong>已撤下的比较</strong></span><br>Earth 0.109 &rarr; Moon 8.12&times;10<sup>&minus;3</sup> &rarr; Encel. 1.71&times;10<sup>&minus;4</sup> &rarr; DRO 1.09&times;10<sup>&minus;15</sup></td><td>LVK SGWB scalar cross-corr + BMV</td></tr>
-    <tr><td><strong>Massless DR + Cassini</strong> (&Omega;<sub>DR</sub>&le;10<sup>&minus;5</sup>, 2&omega;+3&ge;80,003)</td><td><strong>5.98&times;10<sup>&minus;23</sup></strong></td><td>1.63&times;10<sup>&minus;36</sup> (nil)</td><td>Earth 1.63&times;10<sup>&minus;6</sup> &rarr; Moon 1.21&times;10<sup>&minus;7</sup></td><td>Next-gen SGWB + space interferometry</td></tr>
+    <tr><td><strong>Massless DR + Cassini</strong> (&Omega;<sub>DR</sub>&le;10<sup>&minus;5</sup>, 2&omega;+3&ge;80,003)</td><td><strong>5.98&times;10<sup>&minus;23</sup></strong></td><td>1.63&times;10<sup>&minus;36</sup> (nil)</td><td><span data-lang="en">Withdrawn comparison</span><span data-lang="zh">已撤下的比较</span><br>Earth 1.63&times;10<sup>&minus;6</sup> &rarr; Moon 1.21&times;10<sup>&minus;7</sup></td><td>Next-gen SGWB + space interferometry</td></tr>
   </tbody>
 </table>
 </div>
 
-<p data-lang="en">Stochastic scalar dephasing is Hahn-echo reversible (<code>60–120&times;</code> suppression) and generates no single-shot Everett branching. Verbatim primary benchmarks: GW170817 <code>&minus;3.0&times;10<sup>&minus;15</sup> &le; (c<sub>T</sub>&minus;c)/c &le; +7.0&times;10<sup>&minus;16</sup></code>; optical clock near-field <code>0.942 rad</code> at <code>&delta;=3&times;10<sup>&minus;16</sup></code>; MICROSCOPE <em>PRL</em> 2022; Auger 2025 (<em>PRL</em> 134, 121003, <em>strong disagreement</em>); IceCube 2024 (<em>Nat. Phys.</em> <code>&Gamma;<sub>0</sub>&le;1.17&times;10<sup>&minus;15</sup> eV</code> for <code>n=0</code>, <code>&le;9.48&times;10<sup>&minus;18</sup> eV</code> for <code>n=2</code>).</p>
-<p data-lang="zh">随机标量退相干可被 Hahn 自旋回波逆转（<code>60–120&times;</code> 抑制），本身不触发单次 Everett 分支。严格采信一手实验公报：GW170817 不对称速度区间 <code>[&minus;3.0&times;10<sup>&minus;15</sup>, +7.0&times;10<sup>&minus;16</sup>]</code>；近场光钟相移 <code>0.942 rad</code>；MICROSCOPE 2022；Auger 2025（<code>strong disagreement</code>）；IceCube 2024。</p>
-
-<figure>
-  <img src="assets/ligo_o3b_vmad_bounds.png" alt="LIGO O3b and Energy Budget Exclusion" />
-<figcaption data-lang="en">Original Figure 1. The 1.5 Hz curve illustrates an assumed cutoff. See the <a href="evolution-and-audit.html#corrections">O3b correction</a>.</figcaption>
-<figcaption data-lang="zh">原图 1。1.5 Hz 为假设的截断频率，详见 <a href="evolution-and-audit.html#corrections">O3b 勘误</a>。</figcaption>
-</figure>
+<section id="spectrum"><h3 data-lang="en">How to read the original figure</h3>
+<h3 data-lang="zh">怎样阅读历史图 1</h3><div class="question-box">
+<p data-lang="en"><strong>The Gaussian scale 1.5 Hz is assumed.</strong> The single-detector noise comparison provides no statistical exclusion. Labels on the preserved image have been superseded. The Earth estimate 0.109 and its planetary extrapolations have been withdrawn.</p>
+<p data-lang="zh"><strong>1.5 Hz 是预设的高斯谱尺度。</strong> 单台探测器的噪声谱对照无法给出统计排除限。原图中的排除与存活标签已停用，地球 0.109 及跨天体外推已撤回。</p>
+</div><p data-lang="en">If the envelope and the Gaussian spectrum describe the same stationary process, the derivative variance (2πf<sub>UV</sub>)²σ² differs from σ²/τ<sub>c</sub>² by a factor of 88.83 for f<sub>UV</sub> = 1.5 Hz and τ<sub>c</sub> = 1 s. A joint energy bound requires consistent normalization. Independent examples should be read separately.</p>
+<p data-lang="zh">若包络与高斯谱描述同一平稳过程，f<sub>UV</sub> = 1.5 Hz、τ<sub>c</sub> = 1 秒时，导数方差 (2πf<sub>UV</sub>)²σ² 和 σ²/τ<sub>c</sub>² 相差 88.83 倍。要推导联合能量界，需先统一归一化。若为两个独立算例，应分开解读。</p><details class="archive-figure"><summary><span data-lang="en">View original figure · superseded labels</span><span data-lang="zh">展开历史原图 · 图中旧标签已停用</span></summary><figure><img src="assets/ligo_o3b_vmad_bounds.png" alt="Historical single-detector comparison with superseded labels" /><figcaption data-lang="en">Original Figure 1 · <a href="evolution-and-audit.html#corrections">Read the correction</a></figcaption>
+<figcaption data-lang="zh">历史图 1 · <a href="evolution-and-audit.html?lang=zh#corrections">查看勘误</a></figcaption></figure></details><h3 data-lang="en">A separate echo model</h3>
+<h3 data-lang="zh">独立的回波算例</h3><p data-lang="en">For stationary Gaussian Ornstein–Uhlenbeck dephasing, an ideal Hahn pulse and equal duration, the ratio of free-induction to echo decay <strong>exponents</strong> is about 60.26 at T/τ<sub>c</sub> = 0.1 and 120.25 at 0.05. The original script printed rounded factors. No increase in measured coherence time follows.</p>
+<p data-lang="zh">在平稳高斯 Ornstein–Uhlenbeck 纯退相干、理想 Hahn 脉冲与总时长相同的假设下，自由感应与回波的<strong>衰减指数之比</strong>在 T/τ<sub>c</sub> 为 0.1 和 0.05 时分别约为 60.26 与 120.25。旧脚本直接打印了整数倍数，不能据此推断实测相干时间的延长倍数。</p><p><code>x = T/τ<sub>c</sub>, χ<sub>FID</sub>/χ<sub>echo</sub> = (x−1+e<sup>−x</sup>)/(x−3+4e<sup>−x/2</sup>−e<sup>−x</sup>)</code></p><p data-lang="en"><a href="replay/budgets.py">Recompute</a> · <a href="replay/moments.txt">Numerical checks</a></p>
+<p data-lang="zh"><a href="replay/budgets.py">复算程序</a> · <a href="replay/moments.txt">数值结果</a></p></section>
 
 <h2 data-lang="en">4. Research plan and open questions</h2>
 <h2 data-lang="zh">四、历史研究计划与开放问题</h2>
@@ -202,7 +214,16 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
   function setLang(l){ root.setAttribute('data-language',l); root.setAttribute('lang',l); btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.language===l?'true':'false')); try{localStorage.setItem('vmad_lang',l);}catch(e){} }
   const q=new URLSearchParams(window.location.search).get('lang'); let i=(q==='zh'||q==='en')?q:'en';
   if(!q){try{const s=localStorage.getItem('vmad_lang'); if(s==='zh'||s==='en') i=s;}catch(e){}}
-  setLang(i); btns.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.language)));
+  setLang(i); btns.forEach(b=>b.addEventListener('click',()=>changeLanguage(b.dataset.language)));
+  function changeLanguage(next) {
+    setLang(next);
+    try {
+      const url = new URL(location.href);
+      url.searchParams.set('lang',next);
+      history.replaceState(null,'',url.href);
+    } catch (_) {}
+    document.dispatchEvent(new Event('vmad-language'));
+  }
 })();
 </script>
 </body>

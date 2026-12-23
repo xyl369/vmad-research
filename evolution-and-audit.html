@@ -48,6 +48,14 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
 .archive-note p { margin:0; color:inherit; }
 .archive-note a { color:#174e75; text-decoration:underline; text-underline-offset:3px; }
 .archive-note strong { color:#704609; }
+.wrap {overflow-wrap:anywhere}
+.table-wrap {max-width:100%}
+.table-wrap table {min-width:min(730px,150vw)}
+.question-box a, .archive-note a {text-underline-offset:3px}
+.question-box code {white-space:normal}
+.bib-controls input,.bib-controls select {min-width:0;max-width:100%}
+details.archive-figure summary {color:#1d4e78;font-weight:600;cursor:pointer}
+:target {scroll-margin-top:15px}
 </style>
 </head>
 <body>
@@ -56,7 +64,7 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
   <nav class="topnav">
     <a href="index.html"><span data-lang="en">Current papers</span><span data-lang="zh">近期论文</span></a>
     <a href="research-statement.html"><span data-lang="en">Research Statement</span><span data-lang="zh">研究说明</span></a>
-    <a href="unified-synthesis.html"><span data-lang="en">Full Theory</span><span data-lang="zh">完整理论</span></a>
+    <a href="unified-synthesis.html"><span data-lang="en">Model &amp; scope</span><span data-lang="zh">模型与范围</span></a>
     <a href="evolution-and-audit.html" class="active"><span data-lang="en">Evolution &amp; Audit</span><span data-lang="zh">演进与审计</span></a>
     <a href="frontier-outlook.html"><span data-lang="en">Frontier Outlook</span><span data-lang="zh">前沿展望</span></a>
     <a href="bibliography.html"><span data-lang="en">Bibliography (1,247)</span><span data-lang="zh">文献目录 (1,247)</span></a>
@@ -73,15 +81,22 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
 <aside class="archive-note">
   <p data-lang="en"><strong>VMAD archive · 14 Dec 2026 update</strong><br>The estimated decoherence probability of 0.109 on Earth and the planetary comparisons need a new derivation. The 1.5 Hz cutoff was a model input. The LIGO O3b sensitivity curves alone do not establish that limit.<br><a href="index.html">Current quantum computing papers and code</a> · <a href="index.html?lang=en#code-selection">Research on code selection</a> · <a href="#corrections">Correction details</a></p>
   <p data-lang="zh"><strong>VMAD 研究档案 · 2026 年 12 月 14 日更新</strong><br>地球退相干概率 0.109 及跨天体比较均需重新推导，现已停用。1.5 Hz 是算例设定的截断频率，单凭 LIGO O3b 灵敏度曲线无法确定这一上限。<br><a href="index.html">查看量子计算论文和代码</a> · <a href="index.html?lang=zh#code-selection">纠错码选择研究进展</a> · <a href="#corrections">勘误详情</a></p>
+<p data-lang="en"><a href="evolution-and-audit.html#scope-20261221">21 Dec 2026 · corrected equations, evidence and reference links</a></p>
+<p data-lang="zh"><a href="evolution-and-audit.html?lang=zh#scope-20261221">2026 年 12 月 21 日 · 方程、证据范围与书目勘误</a></p>
 </aside>
 
-<p data-lang="en">Research archive · 15 October to 1 December 2026</p>
-<p data-lang="zh">研究档案 · 2026 年 10 月 15 日至 12 月 1 日</p>
+<p data-lang="en">Research archive · 15 October to 21 December 2026</p>
+<p data-lang="zh">研究档案 · 2026 年 10 月 15 日至 12 月 21 日</p>
 <h1 data-lang="en">VMAD research history and corrections</h1>
 <h1 data-lang="zh">VMAD 研究历程与勘误</h1>
 
 <div class="question-box">
 <section id="corrections">
+<section id="scope-20261221"><h2 data-lang="en">21 December 2026 · Current scope</h2>
+<h2 data-lang="zh">2026 年 12 月 21 日 · 当前适用范围</h2><p data-lang="en"><strong>Current work.</strong> <a href="index.html#decoding">Decoding</a> and <a href="index.html#code-selection">layout selection</a> use simulations and conditional results. Neither tests vacuum metastability.</p>
+<p data-lang="zh"><strong>近期研究。</strong> <a href="index.html?lang=zh#decoding">突发解码</a>与<a href="index.html?lang=zh#code-selection">布局选择</a>使用仿真与条件性结果，均未检验真空亚稳态。</p><p data-lang="en"><strong>Historical models.</strong> The <a href="unified-synthesis.html#budgets">eight calculations</a> used different energy and failure budgets than printed. The <a href="unified-synthesis.html#tree">1 TeV value</a> is a tree-level sample. <a href="research-statement.html#spectrum">1.5 Hz and echo ratios</a> are model assumptions and conditional estimates.</p>
+<p data-lang="zh"><strong>历史模型。</strong> <a href="unified-synthesis.html?lang=zh#budgets">八行算例</a>在能耗和失效预算上均与旧网页有差异。<a href="unified-synthesis.html?lang=zh#tree">1 TeV</a> 是树级判据的样点。<a href="research-statement.html?lang=zh#spectrum">1.5 Hz 和回波倍数</a>分别属于参数假设和条件性估算。</p><p data-lang="en"><strong>References.</strong> The <a href="bibliography.html">working bibliography</a> retains all 1,247 identifiers. Eight DOI links changed and one was removed. The <a href="README.md">replay guide</a> explains how to run the archived scripts.</p>
+<p data-lang="zh"><strong>书目与复现。</strong> <a href="bibliography.html?lang=zh">工作书目</a>保留 1,247 个编号。8 个 DOI 已更换，1 个错配已解除。<a href="README.md">复算指南</a>说明如何在副本重跑历史脚本。</p></section>
 <h2 data-lang="en">14 December 2026 · Corrections to the 1 December statement</h2>
 <h2 data-lang="zh">2026 年 12 月 14 日 · 对 12 月 1 日研究说明的勘误</h2>
 <ol data-lang="en">
@@ -157,12 +172,11 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
     </tr>
     <tr style="background:#f0f9ff;">
       <td><strong>2026-12-01</strong></td>
-      <td data-lang="en"><strong>Stage 7 (Round 3 · Current) · Cross-Framework Cleanup, Energy-Budget Retraction &amp; Embodied FTQC Pillar II</strong></td>
-      <td data-lang="zh"><strong>第七阶段（第三轮复核 · 现行）· 体系收口、能量预算撤回与具身 FTQC 支柱 II 并轨</strong></td>
-      <td data-lang="en"><strong>Decisive third-round self-verification:</strong> (1) Locked single W2 (&Lambda;&gt;0 dS/closed-universe) primary background, retiring Jacobson &amp; Three-Channel Division; (2) Added Flanagan (2004) tree-level <strong>&Lambda;<sub>&delta;</sub>&ge;1 TeV</strong> bound (+10<sup>12</sup>&times; pinning floor) &amp; A3 renormalization trilemma; (3) Fixed exact 8&pi; <code>R<sub>max</sub></code>, realistic granite (0.27–0.30 MeV), exact seawater 3.3 GHz skin depth (7.30–11.98 mm), and exact GW170817 interval; (4) <strong>Formally retracted Nov-26 &sigma;<sub>&epsilon;</sub>=1.52&times;10<sup>&minus;17</sup> curve</strong> (<code>717–5.74&times;10<sup>7</sup> &rho;<sub>c</sub></code>) &rarr; surviving ULDM+LAGEOS (<code>&le;1.55&times;10<sup>&minus;20</sup></code>) &amp; DR+Cassini (<code>&le;5.98&times;10<sup>&minus;23</sup></code>); (5) Elevated standard-physics <strong>Pillar II Embodied FTQC</strong> (Litinski 2019 Table-1 &lt;0.05%, BSV 2014 vs Iyer–Poulin, Fig. 3) + decoupled pure-physics Fig. 2; (6) Downgraded <code>G01–G24</code> to <strong>3 closed / 11 active / 10 open</strong>; isolated speculative outlook to <code>frontier-outlook.html</code>.</td>
-      <td data-lang="zh"><strong>第三轮深度自查与定量增量并轨：</strong>（1）锁定唯一 W2 主背景，退役 Jacobson 与“三路同源”；（2）补齐 Flanagan (2004) 树图 <strong>&Lambda;<sub>&delta;</sub>&ge;1 TeV</strong> 约束（钉扎底板提高 10<sup>12</sup>&times;）与 A3 重整化三难；（3）修正精确 8&pi; 无视界截断、0.27–0.30 MeV 花岗岩上限、7.30–11.98 mm 海水趋肤深度与 GW170817 精确区间；（4）<strong>公开撤回 11-26 版 &sigma;<sub>&epsilon;</sub>=1.52&times;10<sup>&minus;17</sup> 曲线</strong>（<code>717–5.74&times;10<sup>7</sup> &rho;<sub>c</sub></code>），重建双通道能量自洽包络；（5）并轨标准物理 <strong>支柱 II 具身 FTQC</strong>（Litinski Table 1 + BSV 2014 + 图 3）及解耦图 2；（6）<code>G01–G24</code> 诚实降级为 <strong>3 闭合 / 11 活跃 / 10 开放</strong>，条件推演隔离至 <code>frontier-outlook.html</code>。</td>
-      <td><a href="https://github.com/xyl369/vmad-research/commits/main" target="_blank" rel="noopener"><code>main</code> (v2026.12.01) ↗</a></td>
+<td><span data-lang="en">Stage 7 · December model</span><span data-lang="zh">第七阶段 · 12 月模型</span></td><td><span data-lang="en">W2 assumptions and three-stage computation estimates. The November amplitude was withdrawn. The 1 TeV example is conditional.</span><span data-lang="zh">提出 W2 假设和三阶段计算估算。撤回 11 月振幅，1 TeV 算例仅在模型条件下成立。</span></td><td><a href="https://github.com/xyl369/vmad-research/tree/a3d74056eae10a0f1cbd9e3fbe10b94f6d68d378">a3d7405</a></td>
     </tr>
+<tr><td>2026-12-14</td><td><span data-lang="en">Corrections</span><span data-lang="zh">勘误</span></td><td><span data-lang="en">Planetary estimates withdrawn. Spectral inputs and energy conventions clarified.</span><span data-lang="zh">撤回跨天体估算，解释频谱参数与能量约定。</span></td><td><a href="#corrections"><span data-lang="en">Read</span><span data-lang="zh">查阅</span></a></td></tr>
+<tr><td>2026-12-17</td><td><span data-lang="en">Two preprints</span><span data-lang="zh">两篇预印本</span></td><td><span data-lang="en">Surface-code decoding v1.4.0 and erasure statistics v1.0.0.</span><span data-lang="zh">表面码解码 v1.4.0 与擦除统计 v1.0.0。</span></td><td><a href="https://doi.org/10.5281/zenodo.25320725">25320725</a> · <a href="https://doi.org/10.5281/zenodo.25320659">25320659</a></td></tr>
+<tr><td>2026-12-21</td><td><span data-lang="en">Scope and methods</span><span data-lang="zh">范围与方法</span></td><td><span data-lang="en">Accounting, reference links and replay environment.</span><span data-lang="zh">核对预算、书目链接与复现环境。</span></td><td><a href="#scope-20261221"><span data-lang="en">Read</span><span data-lang="zh">查阅</span></a></td></tr>
   </tbody>
 </table>
 </div>
@@ -196,13 +210,13 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
       <td data-lang="zh">试探钉扎标度 <code>&Lambda;<sub>&delta;</sub>=1 GeV</code>；宣称全圈图标度不变保护 WEP 与精细结构常数。</td>
       <td data-lang="en">Flanagan (2004) <code>+(T<sub>SM</sub>)<sup>2</sup>/(2&Lambda;<sub>&delta;</sub><sup>4</sup>)</code> gives <code>|&Delta;&lambda;<sub>h4</sub>/&lambda;<sub>SM</sub>|=1.51&times;10<sup>10</sup></code> at 1 GeV &amp; WW/hh unitarity break at 2.24&Lambda;<sub>&delta;</sub>; QCD trace anomaly explicitly breaks scale symmetry.</td>
       <td data-lang="zh">Flanagan (2004) 树图接触算符在 1 GeV 处致希格斯四次耦合偏差 <code>1.51&times;10<sup>10</sup></code>；QCD 迹反常显式破坏标度不变。</td>
-      <td data-lang="en">Tree-level LHC bounds force <strong><code>&Lambda;<sub>&delta;</sub>&ge;1 TeV</code></strong> (<code>u<sub>pin</sub></code> raised <code>10<sup>12</sup>&times;</code>); A3 QFT renormalization trilemma transparently documented as a long-term conditional 1-loop EFT audit item.</td>
-      <td data-lang="zh">LHC 树图物理锁定 <strong><code>&Lambda;<sub>&delta;</sub>&ge;1 TeV</code></strong>（钉扎底板提高 <code>10<sup>12</sup>&times;</code>）；公开 A3 重整化三难，列为长期条件单圈 EFT 审计项。</td>
+<td data-lang="en">The 1 TeV sample passes the <a href="unified-synthesis.html#tree">assumed tree-level test</a>. Collider constraints and radiative corrections remain to be derived.</td>
+<td data-lang="zh">1 TeV 样点通过<a href="unified-synthesis.html?lang=zh#tree">预设树级判据</a>。仍需推导碰撞实验约束与辐射修正。</td>
     </tr>
     <tr>
       <td><strong>3. Branch B&prime; Energy Budget</strong></td>
-      <td data-lang="en">Nov-26 benchmark <code>&sigma;<sub>&epsilon;</sub>=1.52&times;10<sup>&minus;17</sup></code> with headline LIGO cutoff <code>f<sub>UV</sub>&le;1.5 Hz</code>.</td>
-      <td data-lang="zh">11-26 基准振幅 <code>&sigma;<sub>&epsilon;</sub>=1.52&times;10<sup>&minus;17</sup></code> 与不加限定的 <code>f<sub>UV</sub>&le;1.5 Hz</code> 口径。</td>
+      <td data-lang="en">Nov-26 benchmark <code>&sigma;<sub>&epsilon;</sub>=1.52&times;10<sup>&minus;17</sup></code> with a former, withdrawn interpretation of the assumed scale <code>f<sub>UV</sub>&le;1.5 Hz</code>.</td>
+      <td data-lang="zh">11-26 基准振幅 <code>&sigma;<sub>&epsilon;</sub>=1.52&times;10<sup>&minus;17</sup></code> 与已撤回的旧表述 <code>f<sub>UV</sub>&le;1.5 Hz</code> 口径。</td>
       <td data-lang="en">Scalar energy density reaches <strong><code>716.9–5.74&times;10<sup>7</sup> &rho;<sub>c</sub></code></strong> (violating Friedmann/CMB &Delta;N<sub>eff</sub>/local DM); <code>g<sup>2</sup></code> calibration mismatched vs. <code>R<sup>2</sup></code> tidal regime at <code>&tau;<sub>c</sub>=1 s</code> (<code>3.25&times;10<sup>5</sup>&times;</code>).</td>
       <td data-lang="zh">标量场总能量密度高达 <strong><code>716.9–5.74&times;10<sup>7</sup> &rho;<sub>c</sub></code></strong> 直接违背宇宙学能量预算，且误用 <code>g<sup>2</sup></code> 标定（应落入 <code>R<sup>2</sup></code> 潮汐区）。</td>
 <td data-lang="en">The 26 November curve was withdrawn. The later 0.109 example also requires a new derivation. <a href="#corrections">Details</a></td>
@@ -212,10 +226,9 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
       <td><strong>4. Embodied FTQC &amp; Decoding</strong></td>
       <td data-lang="en">Conflated 2D surface-code decoding with <code>P&ne;NP</code> (claiming 153.6&times; complexity penalty); absent from the Nov-26 working-paper baseline.</td>
       <td data-lang="zh">早期将 2D 表面码解码混同于 <code>P&ne;NP</code> 叙事（宣称 153.6&times; 惩罚），且未并入 11-26 基线工作稿。</td>
-      <td data-lang="en">Bravyi–Suchara–Vargo (<em>PRA</em> 2014) gives exact <code>O(n<sup>2</sup>)</code> MLD for 2D surface codes; Iyer–Poulin (2015) #P-completeness applies only to general non-planar/correlated codes.</td>
-      <td data-lang="zh">BSV (2014) 证明 2D 表面码独立 X/Z 噪声存在精确 <code>O(n<sup>2</sup>)</code> 解码，Iyer–Poulin (2015) 仅适用于一般非平面/关联码。</td>
-      <td data-lang="en"><strong>Elevated to Pillar II (standard physics):</strong> Litinski (2019) Table-1 (&lt;0.05%) 3-stage bounds (-33.3 to -41.7 orders vs. Lloyd); symmetric near-threshold test <code>6.07&times;</code>; subsequently spun out into two standalone <code>Stim + PyMatching</code> preprints (<code>v1.3.0</code> &amp; <code>v2.2.0</code>).</td>
-      <td data-lang="zh"><strong>升格为核心支柱 II（标准物理）：</strong> 锚定 Litinski Table 1，三阶段压缩 33.3–41.7 数量级；对称检验 <code>6.07&times;</code>；后续已拆分落地两篇独立 <code>Stim + PyMatching</code> 预印本（<code>v1.3.0</code> 与 <code>v2.2.0</code>）。</td>
+<td data-lang="en"><a href="https://arxiv.org/abs/1405.4883">Bravyi, Suchara and Vargo</a> obtain quadratic exact decoding for a surface-code setting with independent X and Z errors and noiseless syndrome extraction. <a href="https://arxiv.org/abs/1310.3235">Iyer and Poulin</a> treat a general stabilizer decoding problem. Worst-case hardness does not classify every correlated instance.</td>
+<td data-lang="zh"><a href="https://arxiv.org/abs/1405.4883">Bravyi、Suchara 和 Vargo</a> 的精确二次解码适用于特定表面码、独立 X/Z 错误与无噪综合征提取。<a href="https://arxiv.org/abs/1310.3235">Iyer 和 Poulin</a> 讨论一般稳定子码的解码困难性。最坏情形不能直接推广到每个关联噪声实例。</td><td data-lang="en">Earlier versions include the surface-code simulation v1.3.0 and the separate resource estimates v2.2.0. The new erasure statistics study has its own record.</td>
+<td data-lang="zh">解码仿真早期版本为 v1.3.0，资源估算为单独的 v2.2.0。新擦除统计研究独立登记。</td>
     </tr>
     <tr>
       <td><strong>5. Exact Bounds &amp; Seawater</strong></td>
@@ -239,8 +252,8 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
       <td><strong>7. Gate Honesty &amp; Scope</strong></td>
       <td data-lang="en"><code>5 closed / 11 progress / 8 open</code> (counting Python's Lunch <code>G21</code> and Everett branching <code>G22</code> as closed).</td>
       <td data-lang="zh"><code>5 闭合 / 11 进展 / 8 开放</code>（曾将 <code>G21</code> Python's Lunch 与 <code>G22</code> Everett 标为闭合）。</td>
-      <td data-lang="en">Python's Lunch is an AdS conjecture unproven in &Lambda;&gt;0 dS; stochastic dephasing is Hahn-echo reversible and does not generate single-shot Everett branching.</td>
-      <td data-lang="zh">Python's Lunch 属 AdS 未证猜想；随机标量退相干可被自旋回波逆转，本身不产生不可逆多世界分支。</td>
+<td data-lang="en">The AdS analogy remains conjectural. Hahn echoes test reversible dephasing components only.</td>
+<td data-lang="zh">AdS 类比仍是猜想。Hahn 回波只能检验退相干中的可逆成分。</td>
       <td data-lang="en"><strong><code>3 closed (G12, G15, G20) / 11 active / 10 open-or-conditional</code></strong>; speculative cosmology quarantined to <code>frontier-outlook.html</code>.</td>
       <td data-lang="zh">诚实下调为 <strong><code>3 闭合（G12, G15, G20）/ 11 活跃 / 10 开放或条件</code></strong>；大胆宇宙学推演隔离至 <code>frontier-outlook.html</code>。</td>
     </tr>
@@ -248,18 +261,19 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
 </table>
 </div>
 
-<h2 data-lang="en">3. Complete Proof-Obligation Ledger (<code>G01–G24</code>: 3 Closed · 11 Active · 10 Open/Conditional)</h2>
-<h2 data-lang="zh">三、全部二十四项证明义务诚实台账（<code>G01–G24</code>：3 闭合 · 11 推进中 · 10 开放/条件）</h2>
+<h2 data-lang="en">3. Historical internal assessment · 1 Dec 2026</h2>
+<h2 data-lang="zh">三、2026 年 12 月 1 日的内部复核记录</h2><p data-lang="en">G01–G24 retain the original classifications of 3 closed, 11 active and 10 open or conditional items. These are internal labels. The dated corrections above take precedence.</p>
+<p data-lang="zh">G01–G24 沿用当时的内部分类，3 项标为闭合，11 项继续推进，10 项开放或附条件。当前适用范围以上方勘误为准。</p>
 
 <div class="table-wrap">
 <table>
   <thead>
-    <tr><th>ID</th><th>Proof Obligation</th><th>Status</th><th>Audited 1 Dec 2026 Ground Truth</th></tr>
+    <tr><th>ID</th><th>Proof Obligation</th><th>Status</th><th>Internal notes on the December model</th></tr>
   </thead>
   <tbody>
     <tr><td><code>G01</code></td><td>Microscopic discrete system &amp; W2 UV origin</td><td><span class="badge b-info">PROGRESS</span></td><td>Single W2 3-tier hierarchy locked (Harlow–Usatyuk–Zhao 2026 + CLPW); Three-Channel lattice/causal-set mix retired due to Collins (2004).</td></tr>
     <tr><td><code>G02</code></td><td>Operational probe in pre-geometric limit</td><td><span class="badge b-open">OPEN</span></td><td>Manifold-free operational distance/angle probe without prior metric remains open.</td></tr>
-    <tr><td><code>G03</code></td><td>Effective gravity dictionary, Flanagan bound &amp; 1-loop EFT</td><td><span class="badge b-info">PROGRESS</span></td><td>Jordan&harr;Einstein closed; <strong>Flanagan tree-level <code>&Lambda;<sub>&delta;</sub>&ge;1 TeV</code> added</strong>; A3 renormalization trilemma &amp; 1-loop <code>Z<sub>&delta;</sub>(&mu;)</code> deferred as a long-term conditional EFT audit.</td></tr>
+    <tr><td><code>G03</code></td><td>Effective gravity dictionary, Flanagan bound &amp; 1-loop EFT</td><td><span class="badge b-info">PROGRESS</span></td><td>Jordan&harr;Einstein closed; 1 TeV tree-level example only; A3 renormalization trilemma &amp; 1-loop <code>Z<sub>&delta;</sub>(&mu;)</code> deferred as a long-term conditional EFT audit.</td></tr>
     <tr><td><code>G04</code></td><td>Finite-T interface nucleation &amp; growth</td><td><span class="badge b-info">PROGRESS</span></td><td>Static endothermic attractor &amp; thin-wall bounds proven; non-equilibrium real-time nucleation open.</td></tr>
     <tr><td><code>G05</code></td><td>Full angular perturbation stability in curved GR</td><td><span class="badge b-info">PROGRESS</span></td><td>Flat-space crystalline shell stability checked; full GR nonlinear elastic-shell stability open.</td></tr>
     <tr><td><code>G06</code></td><td>3D anisotropic I<sub>h</sub> ridge nonlinear gradients</td><td><span class="badge b-info">PROGRESS</span></td><td>FvK &gamma;&gt;154.8 buckling &amp; S<sub>6</sub>=8.09607 verified; 30-edge nonlinear FEM solution pending.</td></tr>
@@ -272,12 +286,12 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
     <tr><td><code>G13</code></td><td>Nat&aacute;rio divergence-free shear vs rigidity wall</td><td><span class="badge b-no">EXCLUDED</span></td><td><strong>Main line excluded</strong> by Dirichlet gradient wall (&ge;7.22&times;10<sup>47</sup> J); 5/7 shear integral retained purely as exact geometry.</td></tr>
     <tr><td><code>G14</code></td><td>Cross-media fluid–thermodynamic–metric coupling</td><td><span class="badge b-open">OPEN</span></td><td>Moving curved-boundary multi-physics fluid coupling equations remain unclosed.</td></tr>
     <tr><td><code>G15</code></td><td>Causal no-signaling across distributed nodes</td><td><span class="badge b-ok">CLOSED</span></td><td>Exact GW170817 interval [<code>&minus;3.0&times;10<sup>&minus;15</sup>, +7.0&times;10<sup>&minus;16</sup></code>], linear unitarity, Tsirelson |S|&le;2&radic;2 &amp; Earth–Moon 2.564 s RTT verified.</td></tr>
-    <tr><td><code>G16</code></td><td>Energy-consistent scalar-noise exclusion formulas</td><td><span class="badge b-info">PROGRESS</span></td><td><strong>Round-3 revision:</strong> Nov-26 <code>1.52&times;10<sup>&minus;17</sup></code> retracted; ULDM+LAGEOS (<code>&le;1.55&times;10<sup>&minus;20</sup></code>) &amp; DR+Cassini (<code>&le;5.98&times;10<sup>&minus;23</sup></code>) recorded as historical examples. <a href="#corrections">See corrections</a>.</td></tr>
-    <tr><td><code>G17</code></td><td>Pure-physics Solar-System frontier &amp; Embodied FTQC</td><td><span class="badge b-info">PROGRESS</span></td><td><strong>Pillar II upgraded:</strong> Decoupled 3D Fig. 2, Litinski Table-1 3-stage FTQC bounds &amp; BSV symmetric audit done; standalone <code>Stim + PyMatching</code> burst-decoding &amp; cryogenic-bound preprints archived (<code>24884881</code>, <code>24885016</code>).</td></tr>
+    <tr><td><code>G16</code></td><td>Scalar-noise examples</td><td><span class="badge b-info">PROGRESS</span></td><td>Earlier amplitude withdrawn. A single-detector comparison gives no statistical exclusion. See <a href="#corrections">scope</a>.</td></tr>
+    <tr><td><code>G17</code></td><td>Pure-physics Solar-System frontier &amp; Embodied FTQC</td><td><span class="badge b-info">PROGRESS</span></td><td><strong>Pillar II upgraded:</strong> Decoupled 3D Fig. 2, conditional three-stage FTQC examples; earlier burst-decoding simulation and separate resource preprint archived (<code>24884881</code>, <code>24885016</code>).</td></tr>
     <tr><td><code>G18</code></td><td>Deep-time solid-state, seawater &amp; cryogenic preservation</td><td><span class="badge b-info">PROGRESS</span></td><td>18 K Arrhenius (<code>1.15&times;10<sup>&minus;91</sup></code>), exact 3.3 GHz seawater skin depth (<code>7.30–11.98 mm</code>) &amp; muon/KREEP floor verified; superconducting PCB/stress lockout &amp; sub-4 K wiring archived in companion preprint <code>24885016</code>.</td></tr>
     <tr><td><code>G19</code></td><td>Cosmological relic &amp; screening unification</td><td><span class="badge b-info">PROGRESS</span></td><td>Non-evaporating <code>55 g–10<sup>17</sup> g</code> macro-DM window defined; dark-energy / Main-Branch bridge remains open.</td></tr>
     <tr><td><code>G20</code></td><td>Conformal centrifugal &amp; exact 8&pi; no-horizon barrier</td><td><span class="badge b-ok">CLOSED</span></td><td>U<sub>E</sub>=(&eta;<sub>0</sub>/&eta;)<sup>2</sup>V<sub>eff</sub>&rarr;+&infin; plus exact <code>8&pi;</code> Schwarzschild truncation (EW 8.32 cm, QCD 39.59 km) &amp; granite weight ceiling (0.27–0.30 MeV) verified.</td></tr>
-    <tr style="background:#fffbeb;"><td><code>G21</code></td><td>Pocket-space decoding complexity barrier</td><td><span class="badge b-open">DOWNGRADED</span></td><td><strong>Demoted from CLOSED (Round 3):</strong> AdS Python's Lunch conjecture is heuristic for &Lambda;&gt;0 dS; embodied FTQC bounds are rigorously proven in Pillar II, while white-box lower bounds remain conditional.</td></tr>
+    <tr style="background:#fffbeb;"><td><code>G21</code></td><td>Pocket-space decoding complexity barrier</td><td><span class="badge b-open">DOWNGRADED</span></td><td><strong>Demoted from CLOSED (Round 3):</strong> AdS Python's Lunch conjecture is heuristic for &Lambda;&gt;0 dS; Pillar II uses a continuous-distance approximation, while white-box lower bounds remain conditional.</td></tr>
     <tr style="background:#fffbeb;"><td><code>G22</code></td><td>Global unitarity vs macroscopic records / branching</td><td><span class="badge b-open">DOWNGRADED</span></td><td><strong>Demoted from CLOSED (Round 3):</strong> Harlow–Usatyuk–Zhao <code>dim H<sub>closed</sub>=1</code> + non-isometric map resolves Banks paradoxes conceptually, while dynamical Everett branching &amp; finite-<code>G<sub>N</sub></code> Type I<sub>n</sub> remain open.</td></tr>
     <tr><td><code>G23</code></td><td>SM gauge/chiral fermions &amp; dark U(1)<sub>D</sub> embedding</td><td><span class="badge b-info">PROGRESS</span></td><td>Lattice SMG retired from main causal-set narrative due to Collins (2004); continuum UV chiral embedding remains open.</td></tr>
     <tr><td><code>G24</code></td><td>Multi-band null-hypothesis &amp; data hygiene</td><td><span class="badge b-open">OPEN / ONGOING</span></td><td>Three rounds of false-positive retractions logged; open Python SGWB/radiometric exclusion pipeline scheduled for Months 5–6.</td></tr>
@@ -305,18 +319,19 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
   <div class="card"><h3><a href="bibliography.html?group=13">Group 13 · 66 records ↗</a></h3><p>Information Thermodynamics, Landauer, Lloyd &amp; Cryo Computing</p></div>
 </div>
 
-<h2 data-lang="en">5. Verification Logs &amp; Archived Zenodo Baseline</h2>
-<h2 data-lang="zh">五、实机验证日志与已归档 Zenodo 基线存证</h2>
+<h2 data-lang="en">5. Script results and archived records</h2>
+<h2 data-lang="zh">五、脚本复算记录与历史存档</h2>
 <ul>
   <li><strong>Archived <code>v2026.12.01</code> Deliverables:</strong> <a href="VMAD_Research_Statement_2026-12-01.pdf">4-Page Research Statement PDF</a> &middot; <a href="verification/verification_output_2026-12-01.txt">6+1 Verification Output Log (EXIT 0)</a> &middot; <a href="frontier-outlook.html">Isolated Speculative Outlook</a></li>
-  <li><strong>Standalone QEC/FTQC Preprints (<code>2026-12</code>):</strong> Surface-Code Burst Decoding <a href="https://doi.org/10.5281/zenodo.24884881" target="_blank" rel="noopener"><code>10.5281/zenodo.24884881</code> ↗</a> (<code>v1.3.0</code>) &middot; Superconducting FTQC Bounds <a href="https://doi.org/10.5281/zenodo.24885016" target="_blank" rel="noopener"><code>10.5281/zenodo.24885016</code> ↗</a> (<code>v2.2.0</code>)</li>
+  <li><strong>Earlier QEC and resource studies (<code>2026-12</code>):</strong> Surface-Code Burst Decoding <a href="https://doi.org/10.5281/zenodo.24884881" target="_blank" rel="noopener"><code>10.5281/zenodo.24884881</code> ↗</a> (<code>v1.3.0</code>) &middot; Superconducting FTQC Bounds <a href="https://doi.org/10.5281/zenodo.24885016" target="_blank" rel="noopener"><code>10.5281/zenodo.24885016</code> ↗</a> (<code>v2.2.0</code>)</li>
+<li><span data-lang="en">Current preprints</span><span data-lang="zh">近期预印本</span> · <a href="index.html#decoding"><span data-lang="en">Decoding</span><span data-lang="zh">解码</span> v1.4.0</a> · <a href="index.html#code-selection"><span data-lang="en">Erasure statistics</span><span data-lang="zh">擦除统计</span> v1.0.0</a></li>
   <li><strong>Archived VMAD Baseline (<code>v2026.11.26</code>):</strong> Working Paper <a href="https://doi.org/10.5281/zenodo.24553100" target="_blank" rel="noopener"><code>10.5281/zenodo.24553100</code> ↗</a> (concept <code>24553099</code>) &middot; Software <a href="https://doi.org/10.5281/zenodo.24553243" target="_blank" rel="noopener"><code>10.5281/zenodo.24553243</code> ↗</a> (concept <code>24553242</code>)</li>
 </ul>
 
 </main>
 <footer>
-  <p data-lang="en">Xiaoyi Li · ORCID: <a href="https://orcid.org/0009-0000-0482-2376">0009-0000-0482-2376</a> · Historical edition <code>v2026.12.01</code> (corrections added 14 December 2026).</p>
-  <p data-lang="zh">李小毅 · ORCID：<a href="https://orcid.org/0009-0000-0482-2376">0009-0000-0482-2376</a> · 历史版本 <code>v2026.12.01</code>（2026 年 12 月 14 日补充勘误）。</p>
+  <p data-lang="en">Xiaoyi Li · ORCID: <a href="https://orcid.org/0009-0000-0482-2376">0009-0000-0482-2376</a> · Historical edition <code>v2026.12.01</code> (corrections dated 14 and 21 December 2026).</p>
+  <p data-lang="zh">李小毅 · ORCID：<a href="https://orcid.org/0009-0000-0482-2376">0009-0000-0482-2376</a> · 历史版本 <code>v2026.12.01</code>（2026 年 12 月 14 日、21 日补充勘误）。</p>
 </footer>
 <script>
 (function(){
@@ -324,7 +339,16 @@ html[data-language="zh"] [data-lang="en"] { display:none !important; }
   function setLang(l){ root.setAttribute('data-language',l); root.setAttribute('lang',l); btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.language===l?'true':'false')); try{localStorage.setItem('vmad_lang',l);}catch(e){} }
   const q=new URLSearchParams(window.location.search).get('lang'); let i=(q==='zh'||q==='en')?q:'en';
   if(!q){try{const s=localStorage.getItem('vmad_lang'); if(s==='zh'||s==='en') i=s;}catch(e){}}
-  setLang(i); btns.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.language)));
+  setLang(i); btns.forEach(b=>b.addEventListener('click',()=>changeLanguage(b.dataset.language)));
+  function changeLanguage(next) {
+    setLang(next);
+    try {
+      const url = new URL(location.href);
+      url.searchParams.set('lang',next);
+      history.replaceState(null,'',url.href);
+    } catch (_) {}
+    document.dispatchEvent(new Event('vmad-language'));
+  }
 })();
 </script>
 </body>

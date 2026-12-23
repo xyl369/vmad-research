@@ -10,9 +10,9 @@ How should a decoder use an uncertain burst location? In one distance-9 simulati
 
 [Preprint PDF](https://zenodo.org/records/25320725/files/Spatial_Reweighting_SurfaceCode_Bursts.pdf) · [Verification package](https://zenodo.org/records/25320725/files/Spatial_Reweighting_SurfaceCode_Bursts_verification.zip) · [Zenodo 10.5281/zenodo.25320725](https://doi.org/10.5281/zenodo.25320725)
 
-**表面码突发错误解码 · v1.4.0**　修订版增加了定位偏差和空间重赋权的对照分析。主页交互图沿用 v1.3.0 的仿真数据。
+**表面码突发错误解码 · v1.4.0**　修订版增加了定位偏差和空间重赋权的对照分析。主页首图为 v1.4.0 的方向对照，下方可展开 v1.3.0 的对角偏移测试。
 
-The [interactive chart](https://xyl369.github.io/vmad-research/#decoding) shows a separate diagonal-offset test from [v1.3.0](https://doi.org/10.5281/zenodo.24884881). See the [earlier paper](https://zenodo.org/records/24884881/files/SurfaceCode_Burst_Decoding_v1.3.0.pdf), [simulation code](https://github.com/xyl369/surface-code-burst-decoding) and [archived counts](https://github.com/xyl369/surface-code-burst-decoding/blob/6a73b8b561585914bdf69df1df485f10a5cd39ff/data/paper_a_burst_results.json#L1373-L1462).
+The [interactive chart](https://xyl369.github.io/vmad-research/#diagonal) shows a separate diagonal-offset test from [v1.3.0](https://doi.org/10.5281/zenodo.24884881). See the [earlier paper](https://zenodo.org/records/24884881/files/SurfaceCode_Burst_Decoding_v1.3.0.pdf), [simulation code](https://github.com/xyl369/surface-code-burst-decoding) and [archived counts](https://github.com/xyl369/surface-code-burst-decoding/blob/6a73b8b561585914bdf69df1df485f10a5cd39ff/data/paper_a_burst_results.json#L1373-L1462).
 
 ## Erasure statistics for layout and code selection · v1.0.0
 
@@ -38,9 +38,13 @@ This companion study estimates how radiation, mechanical stress, modular error r
 
 This repository hosts the bilingual website and earlier **Vacuum Metastability and Anomalous Decoherence (VMAD)** material. Each quantum computing study has its own citation record and accompanying files on Zenodo. The computing studies do not assume the scalar-noise hypothesis.
 
-**Correction · 14 December 2026**
+**Corrections · 14 and 21 December 2026**
 
-The earlier Earth estimate of 0.109 and related planetary comparisons need a consistent derivation of field correlations and detector response. The 1.5 Hz cutoff was an input to a Gaussian example. The O3b sensitivity comparison alone cannot establish this limit. The [correction log](https://xyl369.github.io/vmad-research/evolution-and-audit.html#corrections) also explains the energy convention in the December calculation.
+The [scope notes](https://xyl369.github.io/vmad-research/evolution-and-audit.html#scope-20261221) supersede claims on the original figures and in the historical programs. The [eight-row comparison](https://xyl369.github.io/vmad-research/unified-synthesis.html#budgets) reconciles two different energy and failure budgets. The 1 TeV example passes a model criterion. The echo ratios refer to decay exponents under an assumed noise process. None of these calculations reports a device measurement.
+
+中文勘误见[证据范围](https://xyl369.github.io/vmad-research/evolution-and-audit.html?lang=zh#scope-20261221)与[八行预算对照](https://xyl369.github.io/vmad-research/unified-synthesis.html?lang=zh#budgets)。原图、原脚本与日志保留了历史措辞。
+
+The earlier Earth estimate of 0.109 and related planetary extrapolations were withdrawn. They need a consistent derivation of field correlations and detector response. The 1.5 Hz cutoff was an input to a Gaussian example. The O3b sensitivity comparison alone cannot establish this limit. The [correction log](https://xyl369.github.io/vmad-research/evolution-and-audit.html#corrections) also explains the energy convention in the December calculation.
 
 | Archive | Contents |
 | --- | --- |
@@ -53,17 +57,20 @@ The earlier Earth estimate of 0.109 and related planetary comparisons need a con
 
 The [scripts](verification/) and [recorded output](verification/verification_output_2026-12-01.txt) preserve the 1 December assumptions, including examples later withdrawn. A successful run checks numerical consistency under those assumptions. The plotting scripts write figures into `assets/`, so use a working copy.
 
-Use Python 3.10 or later with NumPy, SciPy, SymPy and Matplotlib. From the repository root run
+The December archive contains six numerical or symbolic programs and one plotting program. The [26 November baseline](https://github.com/xyl369/vmad-research/releases/tag/v2026.11.26) has five plus one. To reproduce the December figures, run the originals only in a disposable copy with CPython 3.12.12, NumPy 2.5.5, SciPy 1.16.3, SymPy 1.14.0 and Matplotlib 3.11.2.
 
-```bash
-python3 verification/verify_nogo_bounds.py
-python3 verification/verify_planetary_node_bounds.py
-python3 verification/verify_embodied_observer_bounds.py
-python3 verification/plot_ligo_o3b_bounds.py
-python3 verification/verify_closure_theorems.py
-python3 verification/check_Ih_Y6.py
-python3 verification/checks_constants_rates.py
-```
+**Recommended test with SciPy 1.18.1** · From this repository root, use a fresh Python 3.12 environment. The first install requires a package source. The two Python checks themselves run offline.
+
+    python3.12 -m venv .env-replay
+    .env-replay/bin/python -m pip install -r replay/requirements.txt
+    .env-replay/bin/python -IB replay/run.py
+    .env-replay/bin/python -B replay/budgets.py
+
+The [runner](replay/run.py) copies the scripts and data into a temporary folder. It adapts only the obsolete import and wraps [sph_harm_y](https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.sph_harm_y.html) with the old degree, order and angle convention. Two analytic checks use nonzero order and unequal angles. All seven stdout checksums matched the [SciPy 1.16.3 reference](replay/stdout.sha256) on macOS arm64. A formatting or platform difference can change a hash. Generated figures in the temporary directory are discarded, and their pixels are outside the comparison.
+
+The standalone [budget check](replay/budgets.py) uses only the Python standard library. It prints the [eight cases](replay/budgets.csv) on stdout and [spectrum, echo and scale checks](replay/moments.txt) on stderr. The 1 December code remains unchanged. The 21 December compatibility runner and audit are supplementary tools. The CFF entry identifies the 1 December historical programs only.
+
+**中文复算说明**　以上命令在独立环境运行七个程序，适配器仅在临时副本中交换球谐函数参数。旧脚本和图片保留原样。本次比较七个程序的标准输出，不比较图片像素。单独运行 replay/budgets.py 仅需 Python 标准库。它会输出两套口径、两个单项替换和八组结果，并核对历史日志的显示精度。
 
 ## Licensing
 
