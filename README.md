@@ -2,7 +2,21 @@
 
 [Research homepage](https://xyl369.github.io/vmad-research/) · [中文主页](https://xyl369.github.io/vmad-research/?lang=zh) · [ORCID](https://orcid.org/0009-0000-0482-2376)
 
-## Surface-code burst decoding · v1.4.0
+## Surface-code burst decoding · v1.5.0
+
+*When does averaging over possible burst locations help surface-code decoding?*
+
+In a distance-9 surface-code simulation, the same 12,000 phase-burst records were decoded using ordinary matching. When the location estimate was correct, averaging over possible centers increased logical failures from 699 to 758 compared with direct placement. With the estimate shifted two lattice pitches along +x, averaging reduced failures from 1,187 to 1,102. With an equal shift along +y, direct placement gave 781 failures and averaging gave 802. The +y difference was inconclusive.
+
+[Preprint PDF](https://zenodo.org/records/25559772/files/Paper-A-v1.5.0.pdf) · [Reproducibility package](https://zenodo.org/records/25559772/files/Reproducibility.zip) · [LaTeX source](https://zenodo.org/records/25559772/files/Manuscript-Source.zip) · [Zenodo 10.5281/zenodo.25559772](https://doi.org/10.5281/zenodo.25559772)
+
+**表面码突发错误解码 · v1.5.0**　码距 9 的相位突发模拟使用同一批 12,000 条记录。定位准确时，空间平均比直接放置多出 59 次逻辑失败。估计位置沿 +x 偏移两个晶格间距时，空间平均减少了 85 次失败。沿 +y 同样偏移时，差异尚未排除零。
+
+**Author contribution and AI use.** Xiaoyi Li defined the research question, requested the comparisons and follow-up checks, and critically reviewed the results and their limitations. OpenAI Codex helped propose and run the experiments, derive the counterexample, analyze results, prepare figures and draft the text. Google Antigravity assisted with physical interpretations, cross-checks and revision. Both tools assisted with literature and reference checks. Li takes responsibility for the manuscript. [Full disclosure, p. 8](https://zenodo.org/records/25559772/files/Paper-A-v1.5.0.pdf#page=8)
+
+**作者贡献与 AI 使用**　李小毅确定研究问题，要求开展对照实验及后续核验，并审阅了实验结果与适用范围。[完整说明见第 8 页](https://zenodo.org/records/25559772/files/Paper-A-v1.5.0.pdf#page=8)。
+
+### Earlier comparison · v1.4.0
 
 *When Spatial Reweighting Helps or Hurts Surface-Code Decoding under Error Bursts*
 
@@ -10,7 +24,7 @@ How should a decoder use an uncertain burst location? In one distance-9 simulati
 
 [Preprint PDF](https://zenodo.org/records/25320725/files/Spatial_Reweighting_SurfaceCode_Bursts.pdf) · [Verification package](https://zenodo.org/records/25320725/files/Spatial_Reweighting_SurfaceCode_Bursts_verification.zip) · [Zenodo 10.5281/zenodo.25320725](https://doi.org/10.5281/zenodo.25320725)
 
-**表面码突发错误解码 · v1.4.0**　修订版增加了定位偏差和空间重赋权的对照分析。主页首图为 v1.4.0 的方向对照，下方可展开 v1.3.0 的对角偏移测试。
+**表面码突发错误解码 · v1.4.0**　修订版增加了定位偏差和空间重赋权的对照分析。主页保留了 v1.4.0 的方向对照和 v1.3.0 的对角偏移测试。
 
 The [interactive chart](https://xyl369.github.io/vmad-research/#diagonal) shows a separate diagonal-offset test from [v1.3.0](https://doi.org/10.5281/zenodo.24884881). See the [earlier paper](https://zenodo.org/records/24884881/files/SurfaceCode_Burst_Decoding_v1.3.0.pdf), [simulation code](https://github.com/xyl369/surface-code-burst-decoding) and [archived counts](https://github.com/xyl369/surface-code-burst-decoding/blob/6a73b8b561585914bdf69df1df485f10a5cd39ff/data/paper_a_burst_results.json#L1373-L1462).
 
