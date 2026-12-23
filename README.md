@@ -24,7 +24,9 @@ The [seven-site example](https://xyl369.github.io/vmad-research/#code-selection)
 
 [Preprint PDF](https://zenodo.org/records/25320659/files/Erasure_Statistics_for_Layout_and_Code_Selection.pdf) · [Reproduction package](https://zenodo.org/records/25320659/files/Erasure_Statistics_Reproducibility.zip) · [Zenodo 10.5281/zenodo.25320659](https://doi.org/10.5281/zenodo.25320659)
 
-**模块布局与纠错码选择 · v1.0.0**　本文用合成输入研究擦除统计量对布局排序和码族选择的影响。它引用了下方独立归档的早期资源估算研究，二者各有自己的 DOI。
+**Author contribution.** Xiaoyi Li defined the question of how the minimum number of linear means for code-family selection depends on the fault model. Li reviewed the manuscript and takes responsibility for the work. [Author contribution and AI assistance](https://xyl369.github.io/vmad-research/#contribution) · [Preprint disclosure, p. 25](https://zenodo.org/records/25320659/files/Erasure_Statistics_for_Layout_and_Code_Selection.pdf#page=25)
+
+**模块布局与纠错码选择 · v1.0.0**　本文用合成输入研究擦除统计量对布局排序和码族选择的影响。它引用了下方独立归档的早期资源估算研究，二者各有自己的 DOI。 [作者贡献与 AI 使用说明](https://xyl369.github.io/vmad-research/?lang=zh#contribution)
 
 ## Earlier resource estimates for superconducting processors · v2.2.0
 
