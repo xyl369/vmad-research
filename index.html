@@ -116,9 +116,9 @@ noscript{font-size:14px}
 #phase-offsets tbody th{color:var(--ink)}
 #phase-offsets td.less{color:var(--accent);font-weight:700}
 #phase-offsets td.more{color:var(--rust)}
-#burst-contribution{border-top:1px solid var(--rule);padding:14px 0;font-size:15px;line-height:1.62}
-#burst-contribution summary{cursor:pointer;color:var(--accent);font-weight:600}
-#burst-contribution p{margin:10px 0 0;max-width:88ch}
+:is(#burst-contribution,#burst-revision){border-top:1px solid var(--rule);padding:14px 0;font-size:15px;line-height:1.62}
+:is(#burst-contribution,#burst-revision) summary{cursor:pointer;color:var(--accent);font-weight:600}
+:is(#burst-contribution,#burst-revision) p{margin:10px 0 0;max-width:88ch}
 #earlier-axial{border-top:1px solid var(--rule);padding:18px 0}
 #earlier-axial summary{cursor:pointer;color:var(--accent);font-size:15px;font-weight:600}
 @media(max-width:420px){#phase-offsets th{font-size:12px}#phase-offsets td{font-size:14px}}
@@ -143,17 +143,17 @@ noscript{font-size:14px}
 <main>
 <section class="lead" id="decoding">
 <div class="intro">
-<p class="kicker" data-en="Quantum error correction  /  Preprint 1.5.0" data-zh="量子纠错  /  预印本 1.5.0">Quantum error correction  /  Preprint 1.5.0</p>
+<p class="kicker" data-en="Quantum error correction  /  Preprint 1.5.1" data-zh="量子纠错  /  预印本 1.5.1">Quantum error correction  /  Preprint 1.5.1</p>
 <h1 data-lang="en">When does averaging over burst locations help?</h1>
 <h1 data-lang="zh">突发位置不确定时，空间平均何时有效？</h1>
-<p data-lang="en" class="description">A surface-code decoder can place a noise profile at the estimated location or average it over nearby locations. In a distance-9 simulation, averaging led to 59 more logical failures with an accurate estimate and 85 fewer when the estimate was two lattice pitches to the right.</p>
-<p data-lang="zh" class="description">表面码解码器可以把噪声分布直接放在估计位置，也可以对附近的可能位置取平均。在码距 9 的模拟中，定位准确时，平均法净增 59 次逻辑失败。估计位置向右偏移两个晶格间距时，平均法净减少 85 次失败。</p>
+<p data-lang="en" class="description">In a distance-9 surface-code simulation, we compared averaging over possible burst centers with placing the noise profile at the estimated center. For phase bursts, averaging produced 59 more logical failures at alignment and 85 fewer when the estimate was shifted two lattice pitches along +x.</p>
+<p data-lang="zh" class="description">在码距 9 的表面码相位突发模拟中，我们比较了对候选中心做空间平均和在估计位置直接放置噪声分布两种方法。定位准确时，平均法多出 59 次逻辑失败。估计位置沿 +x 偏移两个晶格间距时，平均法减少了 85 次失败。</p>
 <div class="links">
-<a class="primary" title="When does averaging over possible burst locations help surface-code decoding?" href="https://zenodo.org/records/25559772/files/Paper-A-v1.5.0.pdf"><span data-en="Read paper · PDF" data-zh="预印本 · PDF">Read paper · PDF</span> ↗</a>
-<a href="https://zenodo.org/records/25559772/files/Reproducibility.zip" data-en="Reproduce · ZIP" data-zh="复算包 · ZIP">Reproduce · ZIP</a>
-<a href="https://doi.org/10.5281/zenodo.25559772">Zenodo DOI</a>
+<a class="primary" title="When does averaging over possible burst locations help surface-code decoding?" href="https://zenodo.org/records/25595026/files/Paper-A-v1.5.1.pdf"><span data-en="Read paper · PDF" data-zh="预印本 · PDF">Read paper · PDF</span> ↗</a>
+<a href="https://zenodo.org/records/25595026/files/Reproducibility.zip" data-en="Reproduce · ZIP" data-zh="复算包 · ZIP">Reproduce · ZIP</a>
+<a href="https://doi.org/10.5281/zenodo.25595026">Zenodo DOI</a>
 </div>
-<p class="meta" data-en="Xiaoyi Li  ·  Independent researcher  ·  23 Dec 2026" data-zh="李小毅  ·  独立研究者  ·  2026 年 12 月 23 日">Xiaoyi Li  ·  Independent researcher  ·  23 Dec 2026</p>
+<p class="meta" data-en="Xiaoyi Li  ·  Independent researcher  ·  24 Dec 2026" data-zh="李小毅  ·  独立研究者  ·  2026 年 12 月 24 日">Xiaoyi Li  ·  Independent researcher  ·  24 Dec 2026</p>
 </div>
 <figure id="phase-offsets" aria-labelledby="phase-title">
 <div class="legend"><h3 id="phase-title" data-en="Logical failures · phase burst" data-zh="相位突发下的逻辑失败次数">Logical failures · phase burst</h3><small data-en="12,000 paired shots" data-zh="12,000 条配对记录">12,000 paired shots</small></div>
@@ -167,14 +167,21 @@ noscript{font-size:14px}
 </table>
 <p class="note" data-lang="en">Each row uses the same records and ordinary matching. Offsets are in lattice pitches. A negative change means fewer failures after averaging.</p>
 <p class="note" data-lang="zh">三行均在相同记录上使用普通匹配。偏移量以晶格间距为单位。净变化为负，表示平均法减少了失败次数。</p>
-<figcaption data-lang="en">v1.5.0 · Selected rows from Table I. The +y difference remains uncertain. Long-term performance also depends on false alarms during quiet periods.</figcaption>
-<figcaption data-lang="zh">v1.5.0 · 摘自表 I。沿 +y 偏移时，差异尚未排除零。长期净收益还取决于安静时段的误触发代价。</figcaption>
+<figcaption data-lang="en">v1.5.1 · Selected rows from Table I. The +y difference remains uncertain. Long-term performance also depends on false alarms during quiet periods.</figcaption>
+<figcaption data-lang="zh">v1.5.1 · 摘自表 I。沿 +y 偏移时，差异尚未排除零。长期净收益还取决于安静时段的误触发代价。</figcaption>
 </figure>
 </section>
+<details id="burst-revision">
+<summary data-en="Offsets and sampling · v1.5.1" data-zh="偏移量与抽样方式 · v1.5.1">Offsets and sampling · v1.5.1</summary>
+<p data-lang="en">A separate distance-9 simulation held the location estimate and elementary channel marginals fixed across two sampling models. When each channel drew its center independently, averaging increased the logical failure rate for phase bursts by 0.210 percentage points at a one-pitch offset and reduced it by 0.330 percentage points at two pitches. For a one-round disk at two pitches, direct placement gave fewer failures with a shared center and averaging gave fewer with independent draws.</p>
+<p data-lang="zh">另一组码距 9 的模拟比较了两种中心抽样方式。两种方式下，估计位置和各基本通道的边缘概率保持相同。各通道独立抽取中心时，平均法相较直接放置使相位突发的逻辑失败率在偏移一格时增加 0.210 个百分点，在偏移两格时降低 0.330 个百分点。对于偏移两格的单轮圆盘噪声，共享中心时直接放置的失败次数较少，独立抽取中心时平均法的失败次数较少。</p>
+<p data-lang="en">Version 1.5.1 clarifies the offsets in Table II and distinguishes the number of nonzero contrasts in Table V from the total number of shots. The simulation data, numerical results and reproducibility package are unchanged from <a href="https://doi.org/10.5281/zenodo.25559772">v1.5.0</a>. <a href="https://zenodo.org/records/25595026/files/Manuscript-Source.zip">LaTeX source · v1.5.1</a></p>
+<p data-lang="zh">v1.5.1 明确了表 II 的偏移条件，并在表 V 中区分非零对比记录数与总样本量。模拟数据、数值结果和复算包均沿用 <a href="https://doi.org/10.5281/zenodo.25559772">v1.5.0</a>。<a href="https://zenodo.org/records/25595026/files/Manuscript-Source.zip">LaTeX 源码 · v1.5.1</a></p>
+</details>
 <details id="burst-contribution">
-<summary data-en="Author contribution and AI use · v1.5.0" data-zh="作者贡献与 AI 使用 · v1.5.0">Author contribution and AI use · v1.5.0</summary>
-<p data-lang="en">Xiaoyi Li defined the research question, requested the comparisons and follow-up checks, and critically reviewed the results and their limitations. OpenAI Codex helped propose and run the experiments, derive the counterexample, analyze results, prepare figures and draft the text. Google Antigravity assisted with physical interpretations, cross-checks and revision. Both tools assisted with literature and reference checks. Li takes responsibility for the manuscript. <a href="https://zenodo.org/records/25559772/files/Paper-A-v1.5.0.pdf#page=8">Full disclosure, p. 8</a></p>
-<p data-lang="zh">李小毅确定研究问题，要求开展对照实验及后续核验，并审阅了实验结果与适用范围。OpenAI Codex 协助提出和实施实验、推导反例、分析数据、制图和撰写正文。Google Antigravity 协助提出物理解释、交叉核验和修订。两种工具均参与文献检索及引文核对。作者对论文内容负责。<a href="https://zenodo.org/records/25559772/files/Paper-A-v1.5.0.pdf#page=8">完整说明见第 8 页</a>。</p>
+<summary data-en="Author contribution and AI use · v1.5.1" data-zh="作者贡献与 AI 使用 · v1.5.1">Author contribution and AI use · v1.5.1</summary>
+<p data-lang="en">Xiaoyi Li defined the research question and critically reviewed the arguments, results and limitations. At his request, the study compared decoding rules under uncertain localization and included further checks of the physical interpretation and numerical results. OpenAI Codex helped propose and run the simulations, derive the counterexample, analyze results, prepare figures and draft and revise the text. Google Antigravity assisted with physical interpretations, cross-checks and revision. Both tools assisted with literature searches and reference checks. Li takes responsibility for the manuscript. <a href="https://zenodo.org/records/25595026/files/Paper-A-v1.5.1.pdf#page=8">Full disclosure, p. 8</a></p>
+<p data-lang="zh">李小毅确定研究问题，审阅了论证、结果和局限，并要求比较定位不确定时的解码规则，进一步核查物理解释和数值结果。OpenAI Codex 协助提出并实施模拟、推导反例、分析结果、制图、起草和修订正文。Google Antigravity 协助提出物理解释、交叉核验和修订。两种工具均参与文献检索及引文核对。作者对论文内容负责。<a href="https://zenodo.org/records/25595026/files/Paper-A-v1.5.1.pdf#page=8">完整说明见第 8 页</a>。</p>
 </details>
 <details id="earlier-axial"><summary><span data-lang="en">Earlier comparison · padded disk · v1.4.0</span><span data-lang="zh">早期对照 · 圆盘扩圈 · v1.4.0</span></summary>
 <div class="methods" style="padding-top:20px">
