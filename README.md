@@ -88,6 +88,12 @@ This companion study estimates how radiation, mechanical stress, modular error r
 
 This repository hosts the bilingual website and earlier **Vacuum Metastability and Anomalous Decoherence (VMAD)** material. Each quantum computing study has its own citation record and accompanying files on Zenodo. The computing studies do not assume the scalar-noise hypothesis.
 
+**25 December 2026 · Scope of the historical results**
+
+The [correction log](https://xyl369.github.io/vmad-research/evolution-and-audit.html#scope-20261225) gives the numbering used in the original table. G12 covers heat rejection and G15 covers causality. The 1 December PDF interchanges these labels on page 4. G20 gives a static compactness test. Dynamical collapse remains open. See the [assumptions for the energy and symmetry estimates](https://xyl369.github.io/vmad-research/research-statement.html#local-limits), the [proposed clock and acceleration test](https://xyl369.github.io/vmad-research/frontier-outlook.html#common-potential) and the [comparison of two quantum record tasks](https://xyl369.github.io/vmad-research/bibliography.html#bennett-eorae).
+
+**2026 年 12 月 25 日 · 历史结论的适用范围**　[编号勘误](https://xyl369.github.io/vmad-research/evolution-and-audit.html?lang=zh#scope-20261225)按原表明确 G12 为散热、G15 为因果性。12 月 1 日 PDF 第 4 页将两者写反。G20 给出静态紧致度条件，动态坍缩仍待研究。另见[能量与对称性假设](https://xyl369.github.io/vmad-research/research-statement.html?lang=zh#local-limits)、[钟差与加速度检验方案](https://xyl369.github.io/vmad-research/frontier-outlook.html?lang=zh#common-potential)及[两种量子记录任务对照](https://xyl369.github.io/vmad-research/bibliography.html?lang=zh#bennett-eorae)。
+
 **Corrections · 14 and 21 December 2026**
 
 The [scope notes](https://xyl369.github.io/vmad-research/evolution-and-audit.html#scope-20261221) supersede claims on the original figures and in the historical programs. The [eight-row comparison](https://xyl369.github.io/vmad-research/unified-synthesis.html#budgets) reconciles two different energy and failure budgets. The 1 TeV example passes a model criterion. The echo ratios refer to decay exponents under an assumed noise process. None of these calculations reports a device measurement.

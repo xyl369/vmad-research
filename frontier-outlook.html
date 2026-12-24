@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Exploratory Hypotheses | VMAD Archive · Xiaoyi Li</title>
-  <meta name="description" content="Four conjectures from the VMAD research archive, separate from the quantum computing studies." />
+  <meta name="description" content="Four conditional conjectures and a proposal to compare clock phases with independently measured acceleration." />
   <style>
 :root { --ink:#1e293b; --muted:#475569; --line:#dbe3ec; --accent:#1d4e78; --soft:#f8fafc; }
 * { box-sizing: border-box; }
@@ -66,17 +66,19 @@ details.archive-figure summary {color:#1d4e78;font-weight:600;cursor:pointer}
 </header>
 <main class="wrap">
 <aside class="archive-note">
-  <p data-lang="en"><strong>VMAD archive · 14 Dec 2026 update</strong><br>These conjectures are separate from the surface-code simulations and superconducting hardware models.<br><a href="index.html">Current quantum computing papers and code</a> · <a href="index.html?lang=en#code-selection">Research on code selection</a> · <a href="evolution-and-audit.html#corrections">Corrections</a></p>
-  <p data-lang="zh"><strong>VMAD 研究档案 · 2026 年 12 月 14 日更新</strong><br>这里保留早期理论猜想。表面码模拟和超导量子计算资源模型均不依赖这些猜想。<br><a href="index.html">查看量子计算论文和代码</a> · <a href="index.html?lang=zh#code-selection">纠错码选择研究进展</a> · <a href="evolution-and-audit.html#corrections">勘误说明</a></p>
-<p data-lang="en"><a href="evolution-and-audit.html#scope-20261221">21 Dec 2026 · corrected equations, evidence and reference links</a></p>
-<p data-lang="zh"><a href="evolution-and-audit.html?lang=zh#scope-20261221">2026 年 12 月 21 日 · 方程、证据范围与书目勘误</a></p>
+<p data-lang="en"><strong><a href="evolution-and-audit.html#scope-20261225">25 Dec 2026 · VMAD corrections</a></strong> · <a href="index.html?lang=en">Current papers and code</a></p>
+<p data-lang="zh"><strong><a href="evolution-and-audit.html?lang=zh#scope-20261225">2026 年 12 月 25 日 · VMAD 勘误</a></strong> · <a href="index.html?lang=zh">当前论文与代码</a></p>
+<p data-lang="en">The quantum computing studies use independent error and resource models. The proposed tests below still require measurements.</p>
+<p data-lang="zh">量子计算研究采用独立的误差和资源模型。下文的检验方案仍需实测。</p>
+<p data-lang="en"><a href="evolution-and-audit.html#scope-20261221">21 Dec · equations, budgets and references</a> · <a href="evolution-and-audit.html#scope-20261214">14 Dec · spectrum and normalization</a></p>
+<p data-lang="zh"><a href="evolution-and-audit.html?lang=zh#scope-20261221">12 月 21 日 · 方程、预算与书目</a> · <a href="evolution-and-audit.html?lang=zh#scope-20261214">12 月 14 日 · 频谱与归一化</a></p>
 </aside>
 
 <p data-lang="en">Exploratory notes · December 2026</p>
 <p data-lang="zh">探索性笔记 · 2026 年 12 月</p>
 
-<h1 data-lang="en">Four conjectures about observers and computational limits</h1>
-<h1 data-lang="zh">关于观察者与计算极限的四项猜想</h1>
+<h1 data-lang="en">Four conjectures and a proposed physical test</h1>
+<h1 data-lang="zh">观察者与计算极限的四项猜想及一项物理检验方案</h1>
 
 <div class="warn-banner">
 <p data-lang="en">These notes explore consequences of the W2 framework under additional assumptions. The <a href="research-statement.html">archived research statement</a> and its <a href="VMAD_Research_Statement_2026-12-01.pdf">original PDF</a> document the narrower model considered at the time.</p>
@@ -111,6 +113,23 @@ details.archive-figure summary {color:#1d4e78;font-weight:600;cursor:pointer}
 <p data-lang="zh">回波可以检验退相干中的可逆成分。仅凭回波无法判定宏观记录不可逆或分支存在。先用独立标定的噪声谱预报不同脉冲间隔下的衰减，再检验残差。<a href="research-statement.html?lang=zh#spectrum">条件回波算例</a>。</p>
 </div>
 
+<p data-lang="en">The <a href="bibliography.html#bennett-eorae">record comparison</a> distinguishes the visibility recovered with a finite set of phase corrections from the probability of a correct binary decision with a delayed label.</p>
+<p data-lang="zh">参看<a href="bibliography.html?lang=zh#bennett-eorae">记录任务对照</a>。使用有限种相位校正所恢复的可见度，与标签迟到时的二元判别正确率，衡量的是两种不同的任务。</p>
+<section class="card" id="common-potential">
+<span data-lang="en" class="badge">Proposed test · 25 December 2026</span>
+<span data-lang="zh" class="badge">待检验方案 · 2026 年 12 月 25 日</span>
+<h2 data-lang="en">Can a clock pair predict the acceleration along its baseline?</h2>
+<h2 data-lang="zh">两只钟能否预报沿基线的加速度？</h2>
+<p data-lang="en">Assume two fixed clocks of nominal frequency ν and nearby test masses respond to the same weak, slowly varying potential Φ. Use a = −∇Φ and define Δφ as the phase at B minus the phase at A, accumulated over T after correcting for motion, signal transfer and known backgrounds. The <a href="https://doi.org/10.1007/s00190-021-01548-y">weak-field clock relation</a> then gives a direct consistency test.</p>
+<p data-lang="zh">假设两只标称频率为 ν 的固定钟和沿线试验质量都响应同一个缓变弱势 Φ。约定 a = −∇Φ，扣除运动、信号传输和已知背景后，以 Δφ 表示时窗 T 内 B 钟相对 A 钟积累的相位差。由<a href="https://doi.org/10.1007/s00190-021-01548-y">弱场钟差关系</a>可得下列一致性条件。</p>
+<p style="font-size:1.1em;line-height:1.8;overflow-wrap:anywhere"><b>∫₀ᵀ dt ∫<sub>A→B</sub> a · dℓ = −c² Δφ / (2πν)</b></p>
+<p data-lang="en"><strong>Illustration.</strong> Set ν = 430 THz, T = 40 ms and the straight baseline to 10 m. If Δφ = +π/2 comes entirely from Φ, the acceleration component from A to B, averaged over the line and the time window, must be about −130.6 m/s². This is a conditional mean. A single accelerometer samples only its own location.</p>
+<p data-lang="zh"><strong>条件算例。</strong>取 ν = 430 THz、T = 40 ms、直线基线长 10 m。若 +π/2 的相位差全部来自 Φ，沿 A 到 B 方向的加速度分量在这段路径和时窗内的平均值应约为 −130.6 m/s²。单台加速度计只采样所在位置，无法直接给出这个平均值。</p>
+<p data-lang="en"><strong>Independent check.</strong> Use the clocks to predict the signed integral before examining the test-mass data. Establish timing, spatial sampling, supports, bandwidth and uncertainty independently. A discrepancy beyond those uncertainties rejects this common-potential explanation for that signal. Agreement would still allow ordinary gravity and other backgrounds.</p>
+<p data-lang="zh"><strong>独立检验。</strong>先用钟差预报积分的符号与大小，再查看试验质量数据。须独立校准时基、空间采样、支撑运动和带宽，并评估不确定度。若偏差超出误差范围，就排除用这一共同势解释该信号。即使符合，也要检验常规引力和其他背景。</p>
+<p data-lang="en"><strong>Connection to coherence.</strong> As a separate test, assume a single shift of angular frequency Ω starts at the trigger and lasts for a random time L. Estimate its distribution independently and predict the complex coherence factor χ = E[exp(iΩ min(L,T))] for a held-out run. Ordinary random switching gives the same expression. Identifying a vacuum mechanism would require a source model that predicts the shift, lifetime and spatial correlations together.</p>
+<p data-lang="zh"><strong>与相干性的联系。</strong>另一项检验假设触发时出现一次角频移 Ω，持续随机时长 L。用独立记录估计时长分布，再预报未参与拟合的实验中复相干因子 χ = E[exp(iΩ min(L,T))]。普通随机开关过程也给出相同表达式。要辨认真空机制，还需从同一源模型导出频移、寿命及空间关联。</p>
+</section>
 </main>
 <footer>
   <p data-lang="en">Xiaoyi Li · Conditional Frontier Outlook (Decoupled from Core Claims) · Return to <a href="research-statement.html">Quantitative Research Statement</a> · <code>v2026.12.01</code>.</p>
@@ -119,7 +138,10 @@ details.archive-figure summary {color:#1d4e78;font-weight:600;cursor:pointer}
 <script>
 (function(){
   const root=document.documentElement, btns=document.querySelectorAll('.languages button[data-language]');
-  function setLang(l){ root.setAttribute('data-language',l); root.setAttribute('lang',l); btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.language===l?'true':'false')); try{localStorage.setItem('vmad_lang',l);}catch(e){} }
+  const englishTitle = document.title;
+  function setLang(l){
+    document.title = l === 'zh' ? '前沿猜想与检验方案 | VMAD 研究档案 · 李小毅' : englishTitle;
+    root.setAttribute('data-language',l); root.setAttribute('lang',l); btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.language===l?'true':'false')); try{localStorage.setItem('vmad_lang',l);}catch(e){} }
   const q=new URLSearchParams(window.location.search).get('lang'); let i=(q==='zh'||q==='en')?q:'en';
   if(!q){try{const s=localStorage.getItem('vmad_lang'); if(s==='zh'||s==='en') i=s;}catch(e){}}
   setLang(i); btns.forEach(b=>b.addEventListener('click',()=>changeLanguage(b.dataset.language)));

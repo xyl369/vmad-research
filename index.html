@@ -400,6 +400,8 @@ noscript{font-size:14px}
 <li><a href="bibliography.html" data-en="Bibliography" data-zh="文献目录">Bibliography</a></li>
 <li><a href="VMAD_Research_Statement_2026-12-01.pdf" data-en="Original PDF · 1 Dec" data-zh="12 月 1 日原版 PDF">Original PDF · 1 Dec</a></li>
 </ul>
+<p data-lang="en" class="footnote"><strong>25 Dec 2026</strong> · <a href="evolution-and-audit.html#scope-20261225">Corrected problem labels and scope</a> · <a href="frontier-outlook.html#common-potential">Clock and acceleration test</a> · <a href="bibliography.html#bennett-eorae">Quantum records</a></p>
+<p data-lang="zh" class="footnote"><strong>2026 年 12 月 25 日</strong> · <a href="evolution-and-audit.html?lang=zh#scope-20261225">编号与适用范围勘误</a> · <a href="frontier-outlook.html?lang=zh#common-potential">钟差与加速度检验</a> · <a href="bibliography.html?lang=zh#bennett-eorae">量子记录对照</a></p>
 <p class="footnote" data-lang="en"><strong>14 Dec 2026 update.</strong> The earlier Earth estimate of 0.109 and its planetary extrapolations are withdrawn as predictions. The 1.5 Hz cutoff was an illustrative input. The archive preserves the original files and explains these revisions.</p>
 <p class="footnote" data-lang="zh"><strong>2026 年 12 月 14 日勘误。</strong> 地球算例 0.109 及其跨天体外推已撤出定量预测。1.5 Hz 是示例输入参数。档案保留原始文件并说明修订依据。</p>
 <p data-lang="en" class="footnote"><a href="unified-synthesis.html#budgets">21 Dec · energy and failure budgets for eight historical scenarios</a></p>
@@ -482,7 +484,9 @@ noscript{font-size:14px}
     byId('ci').textContent = (zh ? '盲解码与边缘化的失败率之比为 ' : 'Blind / marginalized failure ratio ') + row.ratio + (zh ? '，配对自助法 95% 区间为 ' : ' · 95% paired bootstrap interval ') + row.ci + (zh ? '。' : '.');
     byId('source').hash = row.lines;
   }
+  const englishTitle = document.title;
   function setLanguage(value) {
+    document.title = value === 'zh' ? '李小毅 | 量子记忆、纠错与容错计算' : englishTitle;
     lang = value === 'zh' ? 'zh' : 'en';
     document.documentElement.lang = lang;
     document.documentElement.dataset.language = lang;
