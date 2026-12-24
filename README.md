@@ -1,4 +1,4 @@
-# Xiaoyi Li · Quantum error correction and fault-tolerant quantum computing
+# Xiaoyi Li · Quantum memory, error correction and fault-tolerant quantum computing
 
 [Research homepage](https://xyl369.github.io/vmad-research/) · [中文主页](https://xyl369.github.io/vmad-research/?lang=zh) · [ORCID](https://orcid.org/0009-0000-0482-2376)
 
@@ -35,6 +35,32 @@ How should a decoder use an uncertain burst location? In one distance-9 simulati
 **表面码突发错误解码 · v1.4.0**　修订版增加了定位偏差和空间重赋权的对照分析。主页保留了 v1.4.0 的方向对照和 v1.3.0 的对角偏移测试。
 
 The [interactive chart](https://xyl369.github.io/vmad-research/#diagonal) shows a separate diagonal-offset test from [v1.3.0](https://doi.org/10.5281/zenodo.24884881). See the [earlier paper](https://zenodo.org/records/24884881/files/SurfaceCode_Burst_Decoding_v1.3.0.pdf), [simulation code](https://github.com/xyl369/surface-code-burst-decoding) and [archived counts](https://github.com/xyl369/surface-code-burst-decoding/blob/6a73b8b561585914bdf69df1df485f10a5cd39ff/data/paper_a_burst_results.json#L1373-L1462).
+
+## EORAE-I · Qubit memory and delayed information · v1.0.0
+
+*Optimal storage and readout of a dephasing qubit with delayed classical information*
+
+A receiver must record a path estimate before learning which phase quadrature to measure. With only one qubit of memory, how much does the order of disclosure matter? For two equally likely orthogonal axes, Table I gives the following theoretical optima at a common deadline. With a path accuracy target of 80%, contrast 0.9 and cumulative retention factors 0.9 and 0.35, the receiver succeeds with probability 67.1237% if the axis arrives first and 63.4850% if the sign arrives first. Learning the axis first lets the receiver measure the qubit immediately and save the result in a classical record. The sign can arrive later. At the deadline, disclosing the axis first raises the success probability by 3.639 percentage points compared with disclosing the sign first.
+
+In Table II the entire label arrives at one of two possible times. In the second example, with a path accuracy target of 80%, a timing cue during storage raises the success probability by 0.040658 percentage points over the optimum without advance notice.
+
+For the general timing problem, an independent clock releases the entire label at one of N possible times. For a single qubit undergoing independent dephasing, with fixed retention per interval and a path accuracy target below unity, at most N − 1 scheduled logical rotations after the initial alignment attain the optimum over finite adaptive strategies with any finite classical record. This holds for finite planar signal sets that fit within a closed 90° sector after sign choices.
+
+[Preprint PDF](https://zenodo.org/records/25596851/files/EORAE-I-v1.0.0.pdf) · [LaTeX source](https://zenodo.org/records/25596851/files/Manuscript-Source.zip) · [Preprint DOI 10.5281/zenodo.25596851](https://doi.org/10.5281/zenodo.25596851)
+
+[Reproducibility package](https://zenodo.org/records/25596775/files/Reproducibility.zip) · [Software DOI 10.5281/zenodo.25596775](https://doi.org/10.5281/zenodo.25596775) · [GitHub](https://github.com/xyl369/eorae-i)
+
+**经典信息延迟到达时单量子位的最优存储与读出 · v1.0.0**　接收者必须先记录路径估计，随后才得知应该测量哪个相位分量。只能存储一枚量子位时，先得到哪条信息会影响最终判断吗？在表 I 的理论算例中，两个测量轴正交且等可能。路径正确率目标为 80%，对比度为 0.9，两个时刻的累计保留率为 0.9 和 0.35。先给测量轴时，最终判别正确率为 67.1237%，先给符号时为 63.4850%。先知道测量轴，接收者就能立即测量量子位，把结果存入经典记录，等符号送达后再判断。在这个算例中，先给测量轴比先给符号的最终正确率高 3.639 个百分点。
+
+表 II 考察完整标签在两个候选时刻之一送达的情形。第二个算例中，路径正确率目标为 80%。中途告知标签何时送达，能使判别正确率比无预告时的最优值高 0.040658 个百分点。
+
+一般情形下，独立时钟在 N 个候选时刻之一送达完整标签。接收者可保留任意有限的经典记录和一枚量子位。各段独立退相位，每段保留率固定。若路径正确率目标低于 1，且有限个平面信号向量经符号选择后落在同一闭直角扇区内，初始对齐后至多 N − 1 次预排逻辑旋转就能达到所有允许的有限自适应策略中的最优值。
+
+**EORAE-I licenses** · The article, figures, documentation and numerical results are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The Python code is available under the [MIT License](https://opensource.org/license/mit). 论文、图件、文档及数值结果采用 CC BY 4.0，Python 代码采用 MIT 许可。
+
+**Author contribution and AI use.** Xiaoyi Li set the research direction, directed the comparison of alternative arguments and reviewed the revised manuscript. OpenAI Codex assisted with the model, proofs, counterexamples, literature search, code, calculations, figures, writing and Chinese translation. Google Antigravity assisted with critical review of the mathematics, prior work and experimental interpretation. Anthropic Claude, accessed through Antigravity, reviewed terminology and consistency between the two languages. Li takes responsibility for the scientific claims and the use of these tools. [Full disclosure, pp. 22–23](https://zenodo.org/records/25596851/files/EORAE-I-v1.0.0.pdf#page=22)
+
+**作者贡献与 AI 使用**　李小毅确定研究方向，指导不同论证的比较并审阅了修订稿。OpenAI Codex 协助建模、论证、构造反例、检索文献、编程、计算、制图、写作及中文翻译。Google Antigravity 协助审查数学论证、既有研究和实验解释。通过 Antigravity 使用的 Anthropic Claude 协助审校术语和中英文表述的一致性。作者对科学主张和工具使用负责。[完整说明见英文稿第 22–23 页](https://zenodo.org/records/25596851/files/EORAE-I-v1.0.0.pdf#page=22)。
 
 ## Erasure statistics for layout and code selection · v1.0.0
 
